@@ -1,0 +1,4 @@
+{# Campo con línea inferior y rótulo en mayúsculas; paso numerado para encabezar grupos. #}
+{% macro paso(n, titulo) %}<legend class="ar-step"><span class="ar-num">{{ n }}</span><span>{{ titulo }}</span></legend>{% endmacro %}
+{% macro campo(id, rotulo, hint=none) %}<label class="ar-field" for="{{ id }}">{{ rotulo }}{{ caller() }}{% if hint %}<span class="ar-hint">{{ hint }}</span>{% endif %}</label>{% endmacro %}
+{% macro casilla(id, name, texto, checked=false) %}<label class="ar-check" for="{{ id }}"><input id="{{ id }}" name="{{ name }}" type="checkbox"{% if checked %} checked{% endif %}>{{ texto }}</label>{% endmacro %}

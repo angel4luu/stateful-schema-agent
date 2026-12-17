@@ -1,0 +1,90 @@
+{
+  "confirmación": {
+    "bootstrap": {
+      "ratio": 0.512661,
+      "ratio_low": 0.493643,
+      "ratio_high": 0.532865,
+      "ratio_se": 0.010005,
+      "reduction_pct": 48.7339,
+      "ex": {
+        "diff_pp": 1.8519,
+        "low_pp": 0.3574,
+        "high_pp": 3.403,
+        "se_pp": 0.7763,
+        "n_dialogues": 829,
+        "level": 0.95
+      },
+      "n_dialogues": 829,
+      "level": 0.95
+    },
+    "columnas_A": {
+      "menos": "6.3",
+      "igual": "88.9",
+      "más": "4.8"
+    },
+    "columnas_B": {
+      "menos": "6.4",
+      "igual": "88.2",
+      "más": "5.4"
+    }
+  },
+  "rescate": {
+    "bootstrap": {
+      "ratio": 0.47691,
+      "ratio_low": 0.457549,
+      "ratio_high": 0.497065,
+      "ratio_se": 0.010062,
+      "reduction_pct": 52.309,
+      "ex": {
+        "diff_pp": 0.3796,
+        "low_pp": -1.2994,
+        "high_pp": 2.053,
+        "se_pp": 0.8558,
+        "n_dialogues": 815,
+        "level": 0.95
+      },
+      "n_dialogues": 815,
+      "level": 0.95
+    },
+    "columnas_A": {
+      "menos": "4.2",
+      "igual": "89.6",
+      "más": "6.1"
+    },
+    "columnas_B": {
+      "menos": "4.7",
+      "igual": "90.1",
+      "más": "5.2"
+    }
+  },
+  "agrupado": {
+    "bootstrap": {
+      "ratio": 0.494292,
+      "ratio_low": 0.480334,
+      "ratio_high": 0.508672,
+      "ratio_se": 0.007139,
+      "reduction_pct": 50.5708,
+      "ex": {
+        "diff_pp": 1.0802,
+        "low_pp": -0.0566,
+        "high_pp": 2.2304,
+        "se_pp": 0.5854,
+        "n_dialogues": 1644,
+        "level": 0.95
+      },
+      "n_dialogues": 1644,
+      "level": 0.95
+    },
+    "columnas_A": {
+      "menos": "5.2",
+      "igual": "89.3",
+      "más": "5.5"
+    },
+    "columnas_B": {
+      "menos": "5.5",
+      "igual": "89.2",
+      "más": "5.3"
+    },
+    "turnos_t2": 3518
+  }
+}

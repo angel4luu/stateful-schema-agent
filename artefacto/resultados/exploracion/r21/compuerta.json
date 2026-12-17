@@ -1,0 +1,72 @@
+{
+  "registro_previo": {
+    "path": "artefacto/specs/005-esquemas-grandes/preregistro_r21.md",
+    "sha256": "09b173b682e8fad09fe6c6eb511d443c431d3c3100f5f747c5d839972d52d9a2",
+    "commit": "8a07ba25b35522eaf7cde2095650cf3343891cd4"
+  },
+  "agrupado": {
+    "ratio": 0.509793,
+    "ratio_low": 0.488721,
+    "ratio_high": 0.531446,
+    "ratio_se": 0.010858,
+    "reduction_pct": 49.0207,
+    "ex": {
+      "diff_pp": 1.1431,
+      "low_pp": -0.2726,
+      "high_pp": 2.5513,
+      "se_pp": 0.7215,
+      "n_dialogues": 900,
+      "level": 0.95
+    },
+    "n_dialogues": 900,
+    "level": 0.95
+  },
+  "criterios": {
+    "eficiencia": {
+      "valor": 0.531446,
+      "umbral": "< 0,70",
+      "cumple": true
+    },
+    "no_inferioridad": {
+      "valor": -0.2726,
+      "umbral": "> −2 pp",
+      "cumple": true
+    },
+    "g1b": {
+      "valor": 99.04,
+      "umbral": "≥ 95 %",
+      "cumple": true
+    },
+    "procedencia": {
+      "valor": 100.0,
+      "umbral": "100 %",
+      "cumple": true
+    }
+  },
+  "partes": {
+    "cosql": {
+      "a": "20261204-141158_A-min_train_s2026",
+      "b": "20261206-173146_A-min-estado-col_train_s2026",
+      "bootstrap": {
+        "ratio": 0.509793,
+        "ratio_low": 0.488721,
+        "ratio_high": 0.531446,
+        "ratio_se": 0.010858,
+        "reduction_pct": 49.0207,
+        "ex": {
+          "diff_pp": 1.1431,
+          "low_pp": -0.2726,
+          "high_pp": 2.5513,
+          "se_pp": 0.7215,
+          "n_dialogues": 900,
+          "level": 0.95
+        },
+        "n_dialogues": 900,
+        "level": 0.95
+      },
+      "g1b_pct": 99.039780521262,
+      "procedencia_pct": 100.0
+    }
+  },
+  "veredicto": "superada"
+}

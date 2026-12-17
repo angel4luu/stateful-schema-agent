@@ -1,0 +1,13 @@
+{# Cabecera: marca centrada y navegación repartida con puntos; `actual` marca la página. #}
+<header class="ar-header">
+  <div class="ar-brand"><span class="ar-logo" title="Logo provisional" aria-hidden="true"></span><span>ARNÉS</span></div>
+  <nav class="ar-nav" aria-label="Principal">
+    <a href="/" {% if actual == "runs" %}aria-current="page"{% endif %}>Ejecuciones</a>
+    <span class="ar-sep" aria-hidden="true"></span>
+    <a href="/compare" {% if actual == "compare" %}aria-current="page"{% endif %}>Con y sin estado</a>
+    <span class="ar-sep" aria-hidden="true"></span>
+    <a href="/new" {% if actual == "new" %}aria-current="page"{% endif %}>Nueva ejecución</a>
+    <span class="ar-sep" aria-hidden="true"></span>
+    <a href="/_componentes" {% if actual == "components" %}aria-current="page"{% endif %}>Componentes</a>
+  </nav>
+</header>

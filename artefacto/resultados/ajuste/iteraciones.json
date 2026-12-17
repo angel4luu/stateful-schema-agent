@@ -1,0 +1,44 @@
+{
+  "iterations": [
+    {
+      "id": "0",
+      "stage": "baseline",
+      "annotation_commit": "",
+      "run_ids": [
+        "20261201-152745_A0_train_s2026",
+        "20261201-153148_B1-min_train_s2026",
+        "20261201-153554_B2-min_train_s2026",
+        "20261201-154114_C-min_train_s2026"
+      ],
+      "value": 58.7912,
+      "reference": null,
+      "valid": true,
+      "kept": false
+    },
+    {
+      "id": "B1",
+      "stage": "B",
+      "annotation_commit": "4c44dc3",
+      "run_ids": [
+        "20261201-160316_B1-min_train_s2026",
+        "20261201-160727_B2-min_train_s2026"
+      ],
+      "value": 61.5385,
+      "reference": 58.7912,
+      "valid": true,
+      "kept": true
+    },
+    {
+      "id": "C0",
+      "stage": "baseline",
+      "annotation_commit": "",
+      "run_ids": [
+        "20261201-161649_C-min_train_s2026"
+      ],
+      "value": 60.989,
+      "reference": null,
+      "valid": true,
+      "kept": false
+    }
+  ]
+}

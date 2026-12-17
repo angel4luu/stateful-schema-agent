@@ -1,0 +1,37 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Portada</title>
+<style>
+body{margin:0;background:var(--bg)}
+.cv{position:relative;width:960px;height:288px;overflow:hidden;background:var(--bg);font-family:var(--font-sans)}
+.cv svg{position:absolute;inset:0}
+.b-accent{fill:var(--accent)}.b-ink{fill:var(--ink)}.b-strong{fill:var(--line-strong)}.b-grid{fill:var(--bg);stroke:var(--grid);stroke-width:1}
+.r-grid{stroke:var(--grid);stroke-width:1}.r-line{stroke:var(--line-strong);stroke-width:1}
+.pill{fill:none;stroke:var(--accent);stroke-width:1}
+.name{position:absolute;left:40px;bottom:64px;max-width:440px;margin:0;font-size:120px;line-height:.92;font-weight:500;letter-spacing:-0.04em;color:var(--ink)}
+.tag{position:absolute;left:44px;bottom:36px;max-width:440px;margin:0;font-size:13px;color:var(--muted)}
+</style></head>
+<body>
+<div class="cv">
+<svg viewBox="0 0 960 288" width="960" height="288" aria-hidden="true">
+<!-- blocks: accent 168×288 (bleeds top/bottom), line-strong 120×144, ink 192×72, grid field 312×216 on bg; all radius-none
+     arrangement: one tall malva slab with satellites, flush right, square corners like the UI's buttons and panels
+     pattern: editorial / hairline system → the titular's square grid at grid-step (18px) in grid, inside one field only, plus three line-strong hairlines
+     steps: grid-step 18px, space-6 32px, space-7 48px; radius-none, radius-pill for the one tag outline -->
+<rect class="b-grid" x="480" y="36" width="288" height="216"></rect>
+<g class="r-grid">
+<line x1="480" y1="54" x2="768" y2="54"/><line x1="480" y1="72" x2="768" y2="72"/><line x1="480" y1="90" x2="768" y2="90"/><line x1="480" y1="108" x2="768" y2="108"/><line x1="480" y1="126" x2="768" y2="126"/><line x1="480" y1="144" x2="768" y2="144"/><line x1="480" y1="162" x2="768" y2="162"/><line x1="480" y1="180" x2="768" y2="180"/><line x1="480" y1="198" x2="768" y2="198"/><line x1="480" y1="216" x2="768" y2="216"/><line x1="480" y1="234" x2="768" y2="234"/>
+<line x1="498" y1="36" x2="498" y2="252"/><line x1="534" y1="36" x2="534" y2="252"/><line x1="570" y1="36" x2="570" y2="252"/><line x1="606" y1="36" x2="606" y2="252"/><line x1="642" y1="36" x2="642" y2="252"/><line x1="678" y1="36" x2="678" y2="252"/><line x1="714" y1="36" x2="714" y2="252"/><line x1="750" y1="36" x2="750" y2="252"/>
+</g>
+<rect class="pill" x="552" y="132" width="144" height="24" rx="12"></rect>
+<rect class="b-accent" x="768" y="0" width="192" height="288"></rect>
+<rect class="b-strong" x="672" y="0" width="96" height="36"></rect>
+<rect class="b-ink" x="864" y="216" width="96" height="72"></rect>
+<g class="r-line"><line x1="480" y1="270" x2="768" y2="270"/></g>
+</svg>
+<h1 class="name">Arnés</h1>
+<p class="tag">Interfaz local del arnés de evaluación multiturno · Malva gris</p>
+</div>
+</body>
+</html>

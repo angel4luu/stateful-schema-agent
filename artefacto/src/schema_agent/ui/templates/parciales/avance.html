@@ -1,0 +1,10 @@
+{% from "componentes/estado.html" import avance %}
+{# Avance de una ejecución en curso; HTMX lo pide cada 2 s y deja de pedirlo al terminar (FR-019). #}
+<section class="ar-advance" aria-label="Avance" id="ar-advance"
+  {% if v.active %}hx-get="/runs/{{ v.run.run_id }}/progress" hx-trigger="every 2s" hx-swap="outerHTML"{% endif %}>
+  <div class="ar-advance-head">
+    <span>{{ v.state_label }}{% if v.run.state == "planned" %} · estimando el coste{% endif %} · se actualiza cada 2 s</span>
+    <span class="ar-mono">turnos {{ v.done_turns }} / {{ v.total_turns or "—" }} · {{ v.run.spent_usd | usd }} / {{ v.run.budget_usd | usd }} USD</span>
+  </div>
+  {{ avance(v.done_turns, v.total_turns) }}
+</section>

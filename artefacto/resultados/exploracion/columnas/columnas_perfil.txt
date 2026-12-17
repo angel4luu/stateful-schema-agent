@@ -1,0 +1,20 @@
+% de turnos t>=2 con menos / igual / más columnas que la referencia
+== ajuste
+  A0             {'menos': '9.7', 'igual': '86.1', 'más': '4.1'}
+  A-min          {'menos': '9.5', 'igual': '86.3', 'más': '4.1'}
+  C-min          {'menos': '12.1', 'igual': '85.9', 'más': '2.0'}
+  A-min-estado   {'menos': '11.7', 'igual': '86.5', 'más': '1.8'}
+  amp            {'menos': '12.3', 'igual': '85.9', 'más': '1.8'}
+  emb            {'menos': '12.1', 'igual': '85.9', 'más': '2.0'}
+== confirmación
+  A-min          {'menos': '6.3', 'igual': '88.9', 'más': '4.8'}
+  A-min-estado   {'menos': '7.6', 'igual': '88.0', 'más': '4.4'}
+== rescate
+  A-min          {'menos': '4.2', 'igual': '89.6', 'más': '6.1'}
+  A-min-estado   {'menos': '5.8', 'igual': '89.1', 'más': '5.0'}
+  esq            {'menos': '5.6', 'igual': '89.3', 'más': '5.1'}
+== ajuste nivel original
+  A0             {'menos': '11.2', 'igual': '86.1', 'más': '2.7'}
+  C-min          {'menos': '11.7', 'igual': '85.9', 'más': '2.3'}
+  A-min          {'menos': '11.2', 'igual': '86.1', 'más': '2.7'}
+  A-min-estado   {'menos': '11.7', 'igual': '85.9', 'más': '2.3'}

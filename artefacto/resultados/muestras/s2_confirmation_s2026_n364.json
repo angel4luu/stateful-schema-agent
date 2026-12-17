@@ -1,0 +1,1830 @@
+{
+  "split": "train",
+  "seed": 2026,
+  "n": 364,
+  "source_sha256": "788ec4e721a67cc496577b68a10f855873cf4580b576fb90a9c3006be011a8a8",
+  "dialogues": [
+    {
+      "index": 2471,
+      "db_id": "manufactory_1",
+      "n_turns": 6
+    },
+    {
+      "index": 966,
+      "db_id": "perpetrator",
+      "n_turns": 4
+    },
+    {
+      "index": 1000,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 528,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 5
+    },
+    {
+      "index": 792,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 2909,
+      "db_id": "bike_1",
+      "n_turns": 4
+    },
+    {
+      "index": 592,
+      "db_id": "school_bus",
+      "n_turns": 4
+    },
+    {
+      "index": 917,
+      "db_id": "city_record",
+      "n_turns": 4
+    },
+    {
+      "index": 1481,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 2591,
+      "db_id": "customers_campaigns_ecommerce",
+      "n_turns": 4
+    },
+    {
+      "index": 1735,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2751,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2319,
+      "db_id": "movie_1",
+      "n_turns": 4
+    },
+    {
+      "index": 780,
+      "db_id": "wine_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2564,
+      "db_id": "protein_institute",
+      "n_turns": 4
+    },
+    {
+      "index": 1647,
+      "db_id": "tracking_orders",
+      "n_turns": 4
+    },
+    {
+      "index": 2895,
+      "db_id": "pilot_record",
+      "n_turns": 4
+    },
+    {
+      "index": 2278,
+      "db_id": "student_1",
+      "n_turns": 4
+    },
+    {
+      "index": 637,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 4
+    },
+    {
+      "index": 2860,
+      "db_id": "local_govt_in_alabama",
+      "n_turns": 4
+    },
+    {
+      "index": 1442,
+      "db_id": "ship_mission",
+      "n_turns": 4
+    },
+    {
+      "index": 1221,
+      "db_id": "decoration_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2148,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 184,
+      "db_id": "college_1",
+      "n_turns": 4
+    },
+    {
+      "index": 903,
+      "db_id": "department_management",
+      "n_turns": 4
+    },
+    {
+      "index": 821,
+      "db_id": "county_public_safety",
+      "n_turns": 4
+    },
+    {
+      "index": 2400,
+      "db_id": "insurance_and_eClaims",
+      "n_turns": 4
+    },
+    {
+      "index": 718,
+      "db_id": "customer_deliveries",
+      "n_turns": 4
+    },
+    {
+      "index": 513,
+      "db_id": "scientist_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2113,
+      "db_id": "school_player",
+      "n_turns": 4
+    },
+    {
+      "index": 1754,
+      "db_id": "behavior_monitoring",
+      "n_turns": 4
+    },
+    {
+      "index": 1316,
+      "db_id": "sports_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2182,
+      "db_id": "roller_coaster",
+      "n_turns": 4
+    },
+    {
+      "index": 2733,
+      "db_id": "match_season",
+      "n_turns": 4
+    },
+    {
+      "index": 1417,
+      "db_id": "film_rank",
+      "n_turns": 4
+    },
+    {
+      "index": 2783,
+      "db_id": "machine_repair",
+      "n_turns": 5
+    },
+    {
+      "index": 2942,
+      "db_id": "riding_club",
+      "n_turns": 4
+    },
+    {
+      "index": 1706,
+      "db_id": "wrestler",
+      "n_turns": 5
+    },
+    {
+      "index": 586,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1247,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2994,
+      "db_id": "climbing",
+      "n_turns": 4
+    },
+    {
+      "index": 809,
+      "db_id": "theme_gallery",
+      "n_turns": 4
+    },
+    {
+      "index": 414,
+      "db_id": "hr_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1640,
+      "db_id": "twitter_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1468,
+      "db_id": "tracking_share_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 2361,
+      "db_id": "customer_complaints",
+      "n_turns": 4
+    },
+    {
+      "index": 2832,
+      "db_id": "icfp_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1535,
+      "db_id": "solvency_ii",
+      "n_turns": 5
+    },
+    {
+      "index": 2594,
+      "db_id": "local_govt_mdm",
+      "n_turns": 4
+    },
+    {
+      "index": 1069,
+      "db_id": "gymnast",
+      "n_turns": 4
+    },
+    {
+      "index": 1553,
+      "db_id": "cinema",
+      "n_turns": 4
+    },
+    {
+      "index": 1530,
+      "db_id": "gas_company",
+      "n_turns": 4
+    },
+    {
+      "index": 1721,
+      "db_id": "local_govt_and_lot",
+      "n_turns": 4
+    },
+    {
+      "index": 1090,
+      "db_id": "election_representative",
+      "n_turns": 4
+    },
+    {
+      "index": 2670,
+      "db_id": "race_track",
+      "n_turns": 4
+    },
+    {
+      "index": 2348,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1965,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2197,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1161,
+      "db_id": "driving_school",
+      "n_turns": 4
+    },
+    {
+      "index": 2713,
+      "db_id": "apartment_rentals",
+      "n_turns": 5
+    },
+    {
+      "index": 997,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 527,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 5
+    },
+    {
+      "index": 791,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 2921,
+      "db_id": "bike_1",
+      "n_turns": 4
+    },
+    {
+      "index": 593,
+      "db_id": "school_bus",
+      "n_turns": 4
+    },
+    {
+      "index": 926,
+      "db_id": "city_record",
+      "n_turns": 4
+    },
+    {
+      "index": 1484,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 2588,
+      "db_id": "customers_campaigns_ecommerce",
+      "n_turns": 4
+    },
+    {
+      "index": 1731,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2774,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2311,
+      "db_id": "movie_1",
+      "n_turns": 4
+    },
+    {
+      "index": 774,
+      "db_id": "wine_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2560,
+      "db_id": "protein_institute",
+      "n_turns": 4
+    },
+    {
+      "index": 2893,
+      "db_id": "pilot_record",
+      "n_turns": 4
+    },
+    {
+      "index": 2277,
+      "db_id": "student_1",
+      "n_turns": 4
+    },
+    {
+      "index": 628,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 4
+    },
+    {
+      "index": 2856,
+      "db_id": "local_govt_in_alabama",
+      "n_turns": 4
+    },
+    {
+      "index": 1220,
+      "db_id": "decoration_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2140,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 208,
+      "db_id": "college_1",
+      "n_turns": 4
+    },
+    {
+      "index": 904,
+      "db_id": "department_management",
+      "n_turns": 4
+    },
+    {
+      "index": 824,
+      "db_id": "county_public_safety",
+      "n_turns": 4
+    },
+    {
+      "index": 2398,
+      "db_id": "insurance_and_eClaims",
+      "n_turns": 4
+    },
+    {
+      "index": 720,
+      "db_id": "customer_deliveries",
+      "n_turns": 4
+    },
+    {
+      "index": 523,
+      "db_id": "scientist_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2111,
+      "db_id": "school_player",
+      "n_turns": 4
+    },
+    {
+      "index": 1757,
+      "db_id": "behavior_monitoring",
+      "n_turns": 4
+    },
+    {
+      "index": 1318,
+      "db_id": "sports_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2180,
+      "db_id": "roller_coaster",
+      "n_turns": 4
+    },
+    {
+      "index": 2723,
+      "db_id": "match_season",
+      "n_turns": 4
+    },
+    {
+      "index": 1423,
+      "db_id": "film_rank",
+      "n_turns": 4
+    },
+    {
+      "index": 2782,
+      "db_id": "machine_repair",
+      "n_turns": 6
+    },
+    {
+      "index": 2956,
+      "db_id": "riding_club",
+      "n_turns": 4
+    },
+    {
+      "index": 1711,
+      "db_id": "wrestler",
+      "n_turns": 4
+    },
+    {
+      "index": 590,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1261,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2988,
+      "db_id": "climbing",
+      "n_turns": 4
+    },
+    {
+      "index": 802,
+      "db_id": "theme_gallery",
+      "n_turns": 4
+    },
+    {
+      "index": 412,
+      "db_id": "hr_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1639,
+      "db_id": "twitter_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1474,
+      "db_id": "tracking_share_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 2359,
+      "db_id": "customer_complaints",
+      "n_turns": 4
+    },
+    {
+      "index": 1068,
+      "db_id": "gymnast",
+      "n_turns": 4
+    },
+    {
+      "index": 1524,
+      "db_id": "gas_company",
+      "n_turns": 4
+    },
+    {
+      "index": 1720,
+      "db_id": "local_govt_and_lot",
+      "n_turns": 4
+    },
+    {
+      "index": 2680,
+      "db_id": "race_track",
+      "n_turns": 4
+    },
+    {
+      "index": 2351,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1969,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2218,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1192,
+      "db_id": "driving_school",
+      "n_turns": 4
+    },
+    {
+      "index": 2705,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1005,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 549,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 788,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 1490,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 1733,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2755,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2303,
+      "db_id": "movie_1",
+      "n_turns": 4
+    },
+    {
+      "index": 759,
+      "db_id": "wine_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2562,
+      "db_id": "protein_institute",
+      "n_turns": 4
+    },
+    {
+      "index": 2894,
+      "db_id": "pilot_record",
+      "n_turns": 4
+    },
+    {
+      "index": 2267,
+      "db_id": "student_1",
+      "n_turns": 4
+    },
+    {
+      "index": 639,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 4
+    },
+    {
+      "index": 2862,
+      "db_id": "local_govt_in_alabama",
+      "n_turns": 5
+    },
+    {
+      "index": 1217,
+      "db_id": "decoration_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2158,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 2399,
+      "db_id": "insurance_and_eClaims",
+      "n_turns": 4
+    },
+    {
+      "index": 512,
+      "db_id": "scientist_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2107,
+      "db_id": "school_player",
+      "n_turns": 4
+    },
+    {
+      "index": 1758,
+      "db_id": "behavior_monitoring",
+      "n_turns": 4
+    },
+    {
+      "index": 1314,
+      "db_id": "sports_competition",
+      "n_turns": 5
+    },
+    {
+      "index": 2178,
+      "db_id": "roller_coaster",
+      "n_turns": 4
+    },
+    {
+      "index": 2725,
+      "db_id": "match_season",
+      "n_turns": 4
+    },
+    {
+      "index": 1418,
+      "db_id": "film_rank",
+      "n_turns": 4
+    },
+    {
+      "index": 2785,
+      "db_id": "machine_repair",
+      "n_turns": 4
+    },
+    {
+      "index": 2945,
+      "db_id": "riding_club",
+      "n_turns": 4
+    },
+    {
+      "index": 1707,
+      "db_id": "wrestler",
+      "n_turns": 4
+    },
+    {
+      "index": 582,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1243,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2995,
+      "db_id": "climbing",
+      "n_turns": 4
+    },
+    {
+      "index": 798,
+      "db_id": "theme_gallery",
+      "n_turns": 4
+    },
+    {
+      "index": 1634,
+      "db_id": "twitter_1",
+      "n_turns": 5
+    },
+    {
+      "index": 1477,
+      "db_id": "tracking_share_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 1076,
+      "db_id": "gymnast",
+      "n_turns": 4
+    },
+    {
+      "index": 1519,
+      "db_id": "gas_company",
+      "n_turns": 4
+    },
+    {
+      "index": 1717,
+      "db_id": "local_govt_and_lot",
+      "n_turns": 5
+    },
+    {
+      "index": 2674,
+      "db_id": "race_track",
+      "n_turns": 4
+    },
+    {
+      "index": 2346,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1968,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2196,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2690,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1009,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 533,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 786,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 1483,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 1734,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2739,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2305,
+      "db_id": "movie_1",
+      "n_turns": 4
+    },
+    {
+      "index": 767,
+      "db_id": "wine_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2891,
+      "db_id": "pilot_record",
+      "n_turns": 4
+    },
+    {
+      "index": 2266,
+      "db_id": "student_1",
+      "n_turns": 4
+    },
+    {
+      "index": 626,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 4
+    },
+    {
+      "index": 2858,
+      "db_id": "local_govt_in_alabama",
+      "n_turns": 4
+    },
+    {
+      "index": 1219,
+      "db_id": "decoration_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2162,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 2401,
+      "db_id": "insurance_and_eClaims",
+      "n_turns": 4
+    },
+    {
+      "index": 514,
+      "db_id": "scientist_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1756,
+      "db_id": "behavior_monitoring",
+      "n_turns": 4
+    },
+    {
+      "index": 1322,
+      "db_id": "sports_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2735,
+      "db_id": "match_season",
+      "n_turns": 4
+    },
+    {
+      "index": 1420,
+      "db_id": "film_rank",
+      "n_turns": 4
+    },
+    {
+      "index": 2955,
+      "db_id": "riding_club",
+      "n_turns": 4
+    },
+    {
+      "index": 583,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1257,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2979,
+      "db_id": "climbing",
+      "n_turns": 4
+    },
+    {
+      "index": 810,
+      "db_id": "theme_gallery",
+      "n_turns": 4
+    },
+    {
+      "index": 1638,
+      "db_id": "twitter_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1476,
+      "db_id": "tracking_share_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 1066,
+      "db_id": "gymnast",
+      "n_turns": 4
+    },
+    {
+      "index": 1714,
+      "db_id": "local_govt_and_lot",
+      "n_turns": 4
+    },
+    {
+      "index": 2673,
+      "db_id": "race_track",
+      "n_turns": 4
+    },
+    {
+      "index": 2354,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1967,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2209,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2701,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 999,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 538,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 795,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 1485,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 1728,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2747,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2320,
+      "db_id": "movie_1",
+      "n_turns": 4
+    },
+    {
+      "index": 783,
+      "db_id": "wine_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2896,
+      "db_id": "pilot_record",
+      "n_turns": 5
+    },
+    {
+      "index": 631,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 4
+    },
+    {
+      "index": 1218,
+      "db_id": "decoration_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2157,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 2394,
+      "db_id": "insurance_and_eClaims",
+      "n_turns": 5
+    },
+    {
+      "index": 518,
+      "db_id": "scientist_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1752,
+      "db_id": "behavior_monitoring",
+      "n_turns": 5
+    },
+    {
+      "index": 1313,
+      "db_id": "sports_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2722,
+      "db_id": "match_season",
+      "n_turns": 4
+    },
+    {
+      "index": 1416,
+      "db_id": "film_rank",
+      "n_turns": 4
+    },
+    {
+      "index": 2949,
+      "db_id": "riding_club",
+      "n_turns": 4
+    },
+    {
+      "index": 588,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1267,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2990,
+      "db_id": "climbing",
+      "n_turns": 4
+    },
+    {
+      "index": 806,
+      "db_id": "theme_gallery",
+      "n_turns": 4
+    },
+    {
+      "index": 1471,
+      "db_id": "tracking_share_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 1070,
+      "db_id": "gymnast",
+      "n_turns": 4
+    },
+    {
+      "index": 1716,
+      "db_id": "local_govt_and_lot",
+      "n_turns": 4
+    },
+    {
+      "index": 2358,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1971,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2195,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2714,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1012,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 546,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 6
+    },
+    {
+      "index": 790,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 1487,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 1726,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2741,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2316,
+      "db_id": "movie_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2890,
+      "db_id": "pilot_record",
+      "n_turns": 4
+    },
+    {
+      "index": 1222,
+      "db_id": "decoration_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2147,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 2392,
+      "db_id": "insurance_and_eClaims",
+      "n_turns": 4
+    },
+    {
+      "index": 516,
+      "db_id": "scientist_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1755,
+      "db_id": "behavior_monitoring",
+      "n_turns": 4
+    },
+    {
+      "index": 1321,
+      "db_id": "sports_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2728,
+      "db_id": "match_season",
+      "n_turns": 4
+    },
+    {
+      "index": 2952,
+      "db_id": "riding_club",
+      "n_turns": 5
+    },
+    {
+      "index": 589,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1245,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2992,
+      "db_id": "climbing",
+      "n_turns": 4
+    },
+    {
+      "index": 1472,
+      "db_id": "tracking_share_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 1075,
+      "db_id": "gymnast",
+      "n_turns": 4
+    },
+    {
+      "index": 2347,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1962,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2184,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2717,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1016,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 555,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 787,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 1480,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 1729,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2757,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2899,
+      "db_id": "pilot_record",
+      "n_turns": 4
+    },
+    {
+      "index": 1216,
+      "db_id": "decoration_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2141,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 2393,
+      "db_id": "insurance_and_eClaims",
+      "n_turns": 4
+    },
+    {
+      "index": 525,
+      "db_id": "scientist_1",
+      "n_turns": 5
+    },
+    {
+      "index": 1311,
+      "db_id": "sports_competition",
+      "n_turns": 4
+    },
+    {
+      "index": 2721,
+      "db_id": "match_season",
+      "n_turns": 5
+    },
+    {
+      "index": 2953,
+      "db_id": "riding_club",
+      "n_turns": 5
+    },
+    {
+      "index": 587,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1263,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2980,
+      "db_id": "climbing",
+      "n_turns": 4
+    },
+    {
+      "index": 1473,
+      "db_id": "tracking_share_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 2343,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1970,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2198,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2710,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1007,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 532,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 794,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 1489,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 1737,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2746,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2889,
+      "db_id": "pilot_record",
+      "n_turns": 4
+    },
+    {
+      "index": 2135,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 2395,
+      "db_id": "insurance_and_eClaims",
+      "n_turns": 4
+    },
+    {
+      "index": 519,
+      "db_id": "scientist_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1320,
+      "db_id": "sports_competition",
+      "n_turns": 5
+    },
+    {
+      "index": 581,
+      "db_id": "manufacturer",
+      "n_turns": 5
+    },
+    {
+      "index": 1266,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2985,
+      "db_id": "climbing",
+      "n_turns": 4
+    },
+    {
+      "index": 2341,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1966,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2192,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2699,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1014,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 550,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 793,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 1482,
+      "db_id": "news_report",
+      "n_turns": 4
+    },
+    {
+      "index": 1732,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2776,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2143,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 584,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1254,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2349,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1963,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2215,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2715,
+      "db_id": "apartment_rentals",
+      "n_turns": 6
+    },
+    {
+      "index": 998,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 551,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 796,
+      "db_id": "company_office",
+      "n_turns": 4
+    },
+    {
+      "index": 1730,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2750,
+      "db_id": "music_1",
+      "n_turns": 5
+    },
+    {
+      "index": 2132,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 585,
+      "db_id": "manufacturer",
+      "n_turns": 4
+    },
+    {
+      "index": 1249,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2342,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1964,
+      "db_id": "flight_company",
+      "n_turns": 4
+    },
+    {
+      "index": 2190,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2706,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1006,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 535,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 1724,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2752,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2150,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1239,
+      "db_id": "baseball_1",
+      "n_turns": 5
+    },
+    {
+      "index": 2350,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2203,
+      "db_id": "dorm_1",
+      "n_turns": 5
+    },
+    {
+      "index": 2698,
+      "db_id": "apartment_rentals",
+      "n_turns": 5
+    },
+    {
+      "index": 1003,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 537,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 1727,
+      "db_id": "product_catalog",
+      "n_turns": 4
+    },
+    {
+      "index": 2773,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2146,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1244,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2356,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2185,
+      "db_id": "dorm_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2685,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1015,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 547,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 5
+    },
+    {
+      "index": 2754,
+      "db_id": "music_1",
+      "n_turns": 5
+    },
+    {
+      "index": 2151,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1251,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2352,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2697,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1002,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 536,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 2770,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2163,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1242,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2353,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2709,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 1001,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 534,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 5
+    },
+    {
+      "index": 2763,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2155,
+      "db_id": "network_2",
+      "n_turns": 5
+    },
+    {
+      "index": 1252,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2344,
+      "db_id": "epinions_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2684,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 531,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 2748,
+      "db_id": "music_1",
+      "n_turns": 5
+    },
+    {
+      "index": 2142,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1255,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2718,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 545,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 2749,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2152,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1271,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2691,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 540,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 5
+    },
+    {
+      "index": 2766,
+      "db_id": "music_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2133,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1264,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2719,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 530,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    },
+    {
+      "index": 2153,
+      "db_id": "network_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1250,
+      "db_id": "baseball_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2696,
+      "db_id": "apartment_rentals",
+      "n_turns": 4
+    },
+    {
+      "index": 542,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    }
+  ],
+  "group": "confirmation",
+  "criteria": "Diálogos de train de las bases del grupo, por rondas sobre las bases en el orden barajado con la semilla: un diálogo por base y ronda, primero los de 4 o más turnos y después los de 3 (R6)."
+}

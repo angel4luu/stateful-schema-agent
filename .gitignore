@@ -1,0 +1,14 @@
+.env
+datos_externos/
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+artefacto/runs/*
+!artefacto/runs/.gitkeep
+artefacto/tests/e2e/test-results/
+artefacto/tests/e2e/salida/

@@ -1,0 +1,26 @@
+{
+  "source_url": {
+    "data.json": "https://github.com/seonhee99/EHR-SeqSQL (data.json)",
+    "mimic_iii.sqlite": "https://github.com/glee4810/EHRSQL (Option 1: mimic_iii.sqlite, Google Drive 17FkHhaQrmSz5-W2b7WEy90duKfvjBn5x)"
+  },
+  "retrieved_at": "2026-12-07",
+  "files": {
+    "data.json": "c16b8823e0068b595e7ecfe6c235988f31be96eb9e9bb8476a3e26a83865c3d6",
+    "mimic_iii.sqlite": "a5d6041a3f6e9d09de7236d763d459b3480de3a10ef058812ab709a9743b908a"
+  },
+  "split": "test",
+  "interactions_split": 649,
+  "interactions_eligible": 596,
+  "min_turns": 2,
+  "excluded_turns": 0,
+  "sql_field": "seqsql",
+  "schema": {
+    "tables": 17,
+    "columns": 113,
+    "foreign_keys": 25
+  },
+  "licenses": {
+    "data.json": "no declarada (solo exploratorio; datos fuera del repositorio)",
+    "mimic_iii.sqlite": "CC BY 4.0"
+  }
+}

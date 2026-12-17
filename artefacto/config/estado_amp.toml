@@ -1,0 +1,10 @@
+# Variante A-min-estado-amp (005, exploración tras la compuerta; research.md, R14). Igual que config/estado.toml salvo
+# neighbour_depth (1 → 2) y candidates_k (3 → 5). config/estado.toml no cambia.
+
+theta = 2                       # edad máxima sin uso antes de retirar un elemento; θ ∈ {1, 2, 3}
+render_variant = "lists_v0"     # representación del bloque de estado (R4)
+instruction = "These elements come from your own earlier answers and may be wrong. Reuse them only when the current question refers back to earlier results, and follow the current question if they conflict."
+fields = ["tables", "columns", "values", "joins"]  # listas del bloque, en este orden
+neighbour_depth = 2             # distancia máxima por claves foráneas en C-min; d ∈ {1, 2}
+candidates_k = 5                # tablas candidatas léxicas en C-min; K ∈ {2, 3, 5}
+fallback = "full_schema"        # respaldo si el subesquema queda vacío: full_schema | candidate_neighbours

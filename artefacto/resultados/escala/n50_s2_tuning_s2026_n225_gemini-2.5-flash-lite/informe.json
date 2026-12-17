@@ -1,0 +1,359 @@
+{
+  "data": {
+    "level": "n50",
+    "root": "datos_externos/sparc_ampliado/n50",
+    "tables_sha256": "3728de8e914e57c404ae465abf8d2cb176265fa6931ae281b2a8c96b43b1fb9f"
+  },
+  "factorial": {
+    "after_previous": {
+      "A-min": {
+        "previous_correct": {
+          "hits": 300,
+          "pct": 75.3769,
+          "total": 398
+        },
+        "previous_wrong": {
+          "hits": 65,
+          "pct": 41.4013,
+          "total": 157
+        }
+      },
+      "A-min-estado": {
+        "previous_correct": {
+          "hits": 297,
+          "pct": 74.0648,
+          "total": 401
+        },
+        "previous_wrong": {
+          "hits": 70,
+          "pct": 45.4545,
+          "total": 154
+        }
+      },
+      "A0": {
+        "previous_correct": {
+          "hits": 285,
+          "pct": 74.8031,
+          "total": 381
+        },
+        "previous_wrong": {
+          "hits": 65,
+          "pct": 37.3563,
+          "total": 174
+        }
+      },
+      "C-min": {
+        "previous_correct": {
+          "hits": 283,
+          "pct": 73.1266,
+          "total": 387
+        },
+        "previous_wrong": {
+          "hits": 72,
+          "pct": 42.8571,
+          "total": 168
+        }
+      }
+    },
+    "corrections": {
+      "A-min": {
+        "by_reason": {
+          "corrected": 19,
+          "first_ok": 715,
+          "kept_first_corrected_empty": 11,
+          "kept_first_corrected_unparsable": 4,
+          "no_change": 31
+        },
+        "by_trigger": {
+          "empty": 47,
+          "error": 18
+        },
+        "changed": 19,
+        "changed_pct": 2.4359,
+        "corrected_turns": 65,
+        "rate_pct": 8.3333,
+        "right_to_wrong": 0,
+        "turns": 780,
+        "wrong_to_right": 15
+      },
+      "A-min-estado": {
+        "by_reason": {
+          "corrected": 18,
+          "first_ok": 714,
+          "kept_first_corrected_empty": 8,
+          "kept_first_corrected_unparsable": 5,
+          "no_change": 35
+        },
+        "by_trigger": {
+          "empty": 49,
+          "error": 17
+        },
+        "changed": 18,
+        "changed_pct": 2.3077,
+        "corrected_turns": 66,
+        "rate_pct": 8.4615,
+        "right_to_wrong": 0,
+        "turns": 780,
+        "wrong_to_right": 15
+      }
+    },
+    "effects": {
+      "agent": {
+        "diff_pp": 2.7027,
+        "high_pp": 4.6346,
+        "level": 0.95,
+        "low_pp": 1.0869,
+        "n_dialogues": 225,
+        "se_pp": 0.9106
+      },
+      "interaction": {
+        "diff_pp": -0.5405,
+        "high_pp": 1.0753,
+        "level": 0.95,
+        "low_pp": -2.3339,
+        "n_dialogues": 225,
+        "se_pp": 0.8579
+      },
+      "state_in_agent": {
+        "diff_pp": 0.3604,
+        "high_pp": 3.442,
+        "level": 0.95,
+        "low_pp": -2.7125,
+        "n_dialogues": 225,
+        "se_pp": 1.5859
+      },
+      "state_single_call": {
+        "diff_pp": 0.9009,
+        "high_pp": 4.0517,
+        "level": 0.95,
+        "low_pp": -2.1622,
+        "n_dialogues": 225,
+        "se_pp": 1.5921
+      }
+    },
+    "g1b": {
+      "complete": 540,
+      "incomplete": [
+        {
+          "dialogue_index": 969,
+          "missing_tables": [
+            "dept_locations"
+          ],
+          "turn": 3
+        },
+        {
+          "dialogue_index": 969,
+          "missing_tables": [
+            "dept_locations"
+          ],
+          "turn": 4
+        },
+        {
+          "dialogue_index": 1452,
+          "missing_tables": [
+            "company"
+          ],
+          "turn": 2
+        },
+        {
+          "dialogue_index": 1455,
+          "missing_tables": [
+            "people"
+          ],
+          "turn": 2
+        },
+        {
+          "dialogue_index": 1455,
+          "missing_tables": [
+            "employment",
+            "people"
+          ],
+          "turn": 3
+        },
+        {
+          "dialogue_index": 1456,
+          "missing_tables": [
+            "company"
+          ],
+          "turn": 2
+        },
+        {
+          "dialogue_index": 1741,
+          "missing_tables": [
+            "festival_detail"
+          ],
+          "turn": 3
+        },
+        {
+          "dialogue_index": 1748,
+          "missing_tables": [
+            "festival_detail"
+          ],
+          "turn": 3
+        },
+        {
+          "dialogue_index": 1812,
+          "missing_tables": [
+            "editor"
+          ],
+          "turn": 2
+        },
+        {
+          "dialogue_index": 2124,
+          "missing_tables": [
+            "district",
+            "store",
+            "store_district"
+          ],
+          "turn": 4
+        },
+        {
+          "dialogue_index": 2512,
+          "missing_tables": [
+            "customers"
+          ],
+          "turn": 2
+        },
+        {
+          "dialogue_index": 2542,
+          "missing_tables": [
+            "albums",
+            "tracks"
+          ],
+          "turn": 2
+        },
+        {
+          "dialogue_index": 2542,
+          "missing_tables": [
+            "tracks"
+          ],
+          "turn": 3
+        },
+        {
+          "dialogue_index": 2547,
+          "missing_tables": [
+            "tracks"
+          ],
+          "turn": 2
+        },
+        {
+          "dialogue_index": 2549,
+          "missing_tables": [
+            "tracks"
+          ],
+          "turn": 2
+        }
+      ],
+      "pct": 97.2973,
+      "turns": 555
+    },
+    "provenance": {
+      "matched": 780,
+      "mismatches": [],
+      "pct": 100.0,
+      "turns": 780
+    }
+  },
+  "fr010": {
+    "g1b_pct": 97.2973,
+    "iterate": false,
+    "threshold_pct": 95.0
+  },
+  "level": "n50",
+  "metrics": {
+    "A-min": {
+      "calls_per_turn": 1.0833,
+      "cost_per_turn_usd": 0.0004349,
+      "dialogues": 225,
+      "distractor_turns": 20,
+      "ex_by_group_pct": {
+        "2": 68.8889,
+        "3": 68.0,
+        "≥4": 54.2857
+      },
+      "ex_t2_pct": 65.7658,
+      "im_pct": 23.1111,
+      "input_tokens_per_turn": 4195.9846,
+      "qm_t2_pct": 47.3874,
+      "turns": 780
+    },
+    "A-min-estado": {
+      "calls_per_turn": 1.0846,
+      "cost_per_turn_usd": 0.00018707,
+      "dialogues": 225,
+      "distractor_turns": 24,
+      "ex_by_group_pct": {
+        "2": 69.3333,
+        "3": 68.0,
+        "≥4": 55.2381
+      },
+      "ex_t2_pct": 66.1261,
+      "im_pct": 24.0,
+      "input_tokens_per_turn": 1722.0705,
+      "qm_t2_pct": 50.8108,
+      "turns": 780
+    },
+    "A0": {
+      "calls_per_turn": 1.0,
+      "cost_per_turn_usd": 0.00040083,
+      "dialogues": 225,
+      "distractor_turns": 21,
+      "ex_by_group_pct": {
+        "2": 65.7778,
+        "3": 66.2222,
+        "≥4": 50.4762
+      },
+      "ex_t2_pct": 63.0631,
+      "im_pct": 22.6667,
+      "input_tokens_per_turn": 3870.291,
+      "qm_t2_pct": 45.5856,
+      "turns": 780
+    },
+    "C-min": {
+      "calls_per_turn": 1.0,
+      "cost_per_turn_usd": 0.00017671,
+      "dialogues": 225,
+      "distractor_turns": 24,
+      "ex_by_group_pct": {
+        "2": 67.1111,
+        "3": 66.2222,
+        "≥4": 52.381
+      },
+      "ex_t2_pct": 63.964,
+      "im_pct": 21.7778,
+      "input_tokens_per_turn": 1633.2872,
+      "qm_t2_pct": 48.4685,
+      "turns": 780
+    }
+  },
+  "model": "gemini-2.5-flash-lite",
+  "runs": {
+    "A-min": "20261202-164325_A-min_train_s2026",
+    "A-min-estado": "20261202-211612_A-min-estado_train_s2026",
+    "A0": "20261202-161655_A0_train_s2026",
+    "C-min": "20261202-163026_C-min_train_s2026"
+  },
+  "sample": {
+    "path": "s2_tuning_s2026_n225.json",
+    "seed": 2026,
+    "sha256": "99f65b186e83922a3f43c444b232402110423492ca635a38ab5741aff0db482b",
+    "split": "train"
+  },
+  "token_ratio": {
+    "ex": {
+      "diff_pp": 0.3604,
+      "high_pp": 3.442,
+      "level": 0.95,
+      "low_pp": -2.7125,
+      "n_dialogues": 225,
+      "se_pp": 1.5859
+    },
+    "level": 0.95,
+    "n_dialogues": 225,
+    "ratio": 0.410409,
+    "ratio_high": 0.420444,
+    "ratio_low": 0.400709,
+    "ratio_se": 0.005043,
+    "reduction_pct": 58.9591
+  }
+}

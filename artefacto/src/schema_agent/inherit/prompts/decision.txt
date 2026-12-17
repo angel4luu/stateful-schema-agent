@@ -1,0 +1,14 @@
+Decide which constraints from the previous SQL are still needed for the current question.
+Previous questions:
+{previous_questions}
+
+Previous SQL:
+{previous_sql}
+
+Current question: {question}
+
+Constraints:
+{constraints}
+
+For each constraint, output exactly one line: Cn: keep, Cn: drop, or Cn: change: <new text>.
+Use the given IDs, including any Rk. prefix. Output no explanation or SQL.

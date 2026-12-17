@@ -1,0 +1,2550 @@
+{
+  "split": "train",
+  "seed": 2026,
+  "n": 508,
+  "source_sha256": "788ec4e721a67cc496577b68a10f855873cf4580b576fb90a9c3006be011a8a8",
+  "dialogues": [
+    {
+      "index": 160,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 164,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 166,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 168,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 170,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 172,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 173,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 174,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 175,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 176,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 177,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 178,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 180,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 182,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 186,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 188,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 191,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 193,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 196,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 200,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 207,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 209,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 219,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 222,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 237,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 239,
+      "db_id": "college_1",
+      "n_turns": 2
+    },
+    {
+      "index": 278,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 279,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 280,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 281,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 282,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 283,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 285,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 287,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 288,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 291,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 292,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 294,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 295,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 296,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 297,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 298,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 299,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 302,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 303,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 305,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 307,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 308,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 311,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 312,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 314,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 315,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 316,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 317,
+      "db_id": "allergy_1",
+      "n_turns": 2
+    },
+    {
+      "index": 327,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 328,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 329,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 330,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 334,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 335,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 336,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 337,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 343,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 344,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 345,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 346,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 348,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 353,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 358,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 359,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 360,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 362,
+      "db_id": "customers_and_addresses",
+      "n_turns": 2
+    },
+    {
+      "index": 371,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 372,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 373,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 374,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 378,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 379,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 380,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 381,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 382,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 383,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 384,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 385,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 386,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 388,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 389,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 390,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 391,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 392,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 393,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 394,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 395,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 397,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 401,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 402,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 403,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 404,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 405,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 406,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 407,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 408,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 410,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 417,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 418,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 421,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 422,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 423,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 424,
+      "db_id": "hr_1",
+      "n_turns": 2
+    },
+    {
+      "index": 425,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 426,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 428,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 429,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 431,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 432,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 433,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 435,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 436,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 437,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 438,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 439,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 440,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 441,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 444,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 449,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 450,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 452,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 453,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 454,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 455,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 457,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 463,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 464,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 467,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 470,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 472,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 475,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 478,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 484,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 486,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 491,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 499,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 502,
+      "db_id": "soccer_2",
+      "n_turns": 2
+    },
+    {
+      "index": 520,
+      "db_id": "scientist_1",
+      "n_turns": 2
+    },
+    {
+      "index": 603,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 604,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 605,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 606,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 607,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 608,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 611,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 613,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 614,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 616,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 617,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 618,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 620,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 621,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 622,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 623,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 624,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 625,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 632,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 634,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 636,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 641,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 642,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 643,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 644,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 645,
+      "db_id": "cre_Doc_Tracking_DB",
+      "n_turns": 2
+    },
+    {
+      "index": 670,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 671,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 672,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 676,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 677,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 678,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 679,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 681,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 682,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 683,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 684,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 685,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 686,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 688,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 689,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 690,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 692,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 693,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 694,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 695,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 696,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 697,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 698,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 699,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 700,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 701,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 702,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 703,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 704,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 705,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 706,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 707,
+      "db_id": "music_2",
+      "n_turns": 2
+    },
+    {
+      "index": 744,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 745,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 746,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 748,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 750,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 751,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 752,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 754,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 756,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 757,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 758,
+      "db_id": "insurance_fnol",
+      "n_turns": 2
+    },
+    {
+      "index": 760,
+      "db_id": "wine_1",
+      "n_turns": 2
+    },
+    {
+      "index": 768,
+      "db_id": "wine_1",
+      "n_turns": 2
+    },
+    {
+      "index": 771,
+      "db_id": "wine_1",
+      "n_turns": 2
+    },
+    {
+      "index": 772,
+      "db_id": "wine_1",
+      "n_turns": 2
+    },
+    {
+      "index": 775,
+      "db_id": "wine_1",
+      "n_turns": 2
+    },
+    {
+      "index": 797,
+      "db_id": "theme_gallery",
+      "n_turns": 2
+    },
+    {
+      "index": 905,
+      "db_id": "department_management",
+      "n_turns": 2
+    },
+    {
+      "index": 907,
+      "db_id": "department_management",
+      "n_turns": 2
+    },
+    {
+      "index": 910,
+      "db_id": "department_management",
+      "n_turns": 2
+    },
+    {
+      "index": 912,
+      "db_id": "department_management",
+      "n_turns": 2
+    },
+    {
+      "index": 914,
+      "db_id": "department_management",
+      "n_turns": 2
+    },
+    {
+      "index": 949,
+      "db_id": "perpetrator",
+      "n_turns": 2
+    },
+    {
+      "index": 950,
+      "db_id": "perpetrator",
+      "n_turns": 2
+    },
+    {
+      "index": 960,
+      "db_id": "perpetrator",
+      "n_turns": 2
+    },
+    {
+      "index": 1018,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1019,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1020,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1021,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1022,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1024,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1027,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1028,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1029,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1030,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1031,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1033,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1035,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1036,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1037,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1039,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1042,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1043,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1045,
+      "db_id": "chinook_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1046,
+      "db_id": "entrepreneur",
+      "n_turns": 2
+    },
+    {
+      "index": 1048,
+      "db_id": "entrepreneur",
+      "n_turns": 2
+    },
+    {
+      "index": 1052,
+      "db_id": "entrepreneur",
+      "n_turns": 2
+    },
+    {
+      "index": 1053,
+      "db_id": "entrepreneur",
+      "n_turns": 2
+    },
+    {
+      "index": 1055,
+      "db_id": "entrepreneur",
+      "n_turns": 2
+    },
+    {
+      "index": 1086,
+      "db_id": "election_representative",
+      "n_turns": 2
+    },
+    {
+      "index": 1096,
+      "db_id": "election_representative",
+      "n_turns": 2
+    },
+    {
+      "index": 1097,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1099,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1100,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1103,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1104,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1106,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1107,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1108,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1109,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1110,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1111,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1112,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1114,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1115,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1118,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1119,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1120,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1121,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1122,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1123,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1126,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1127,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1128,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1134,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1135,
+      "db_id": "formula_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1141,
+      "db_id": "phone_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1142,
+      "db_id": "phone_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1143,
+      "db_id": "phone_1",
+      "n_turns": 2
+    },
+    {
+      "index": 1156,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1157,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1158,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1159,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1160,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1162,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1163,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1164,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1165,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1167,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1170,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1171,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1172,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1173,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1174,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1175,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1176,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1177,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1178,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1179,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1180,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1182,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1184,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1187,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1188,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1189,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1190,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1191,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1193,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1194,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1195,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1196,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1198,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1201,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1202,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1203,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1204,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1205,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1206,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1207,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1208,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1209,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1210,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1211,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1213,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1215,
+      "db_id": "driving_school",
+      "n_turns": 2
+    },
+    {
+      "index": 1288,
+      "db_id": "e_learning",
+      "n_turns": 2
+    },
+    {
+      "index": 1319,
+      "db_id": "sports_competition",
+      "n_turns": 2
+    },
+    {
+      "index": 1324,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1326,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1327,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1328,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1329,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1330,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1331,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1332,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1333,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1334,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1335,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1336,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1337,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1339,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1340,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1343,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1344,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1345,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 1379,
+      "db_id": "architecture",
+      "n_turns": 2
+    },
+    {
+      "index": 1382,
+      "db_id": "architecture",
+      "n_turns": 2
+    },
+    {
+      "index": 1384,
+      "db_id": "architecture",
+      "n_turns": 2
+    },
+    {
+      "index": 1391,
+      "db_id": "architecture",
+      "n_turns": 2
+    },
+    {
+      "index": 1440,
+      "db_id": "ship_mission",
+      "n_turns": 2
+    },
+    {
+      "index": 1441,
+      "db_id": "ship_mission",
+      "n_turns": 2
+    },
+    {
+      "index": 1459,
+      "db_id": "tracking_share_transactions",
+      "n_turns": 2
+    },
+    {
+      "index": 1492,
+      "db_id": "storm_record",
+      "n_turns": 2
+    },
+    {
+      "index": 1502,
+      "db_id": "storm_record",
+      "n_turns": 2
+    },
+    {
+      "index": 1511,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1513,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1514,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1515,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1517,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1518,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1525,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1526,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1528,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1529,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1531,
+      "db_id": "gas_company",
+      "n_turns": 2
+    },
+    {
+      "index": 1538,
+      "db_id": "cinema",
+      "n_turns": 2
+    },
+    {
+      "index": 1539,
+      "db_id": "cinema",
+      "n_turns": 2
+    },
+    {
+      "index": 1541,
+      "db_id": "cinema",
+      "n_turns": 2
+    },
+    {
+      "index": 1542,
+      "db_id": "cinema",
+      "n_turns": 2
+    },
+    {
+      "index": 1545,
+      "db_id": "cinema",
+      "n_turns": 2
+    },
+    {
+      "index": 1548,
+      "db_id": "cinema",
+      "n_turns": 2
+    },
+    {
+      "index": 1549,
+      "db_id": "cinema",
+      "n_turns": 2
+    },
+    {
+      "index": 1550,
+      "db_id": "cinema",
+      "n_turns": 2
+    },
+    {
+      "index": 1557,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1558,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1559,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1560,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1562,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1568,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1571,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1573,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1574,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1575,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1578,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1580,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1581,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1582,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1583,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1584,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1586,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1587,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1588,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1589,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1591,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1592,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1593,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1594,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1595,
+      "db_id": "cre_Drama_Workshop_Groups",
+      "n_turns": 2
+    },
+    {
+      "index": 1651,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1654,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1655,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1658,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1659,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1663,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1664,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1666,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1667,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1668,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1669,
+      "db_id": "tracking_orders",
+      "n_turns": 2
+    },
+    {
+      "index": 1750,
+      "db_id": "behavior_monitoring",
+      "n_turns": 2
+    },
+    {
+      "index": 1799,
+      "db_id": "products_for_hire",
+      "n_turns": 2
+    },
+    {
+      "index": 1935,
+      "db_id": "wedding",
+      "n_turns": 2
+    },
+    {
+      "index": 1936,
+      "db_id": "wedding",
+      "n_turns": 2
+    },
+    {
+      "index": 1938,
+      "db_id": "wedding",
+      "n_turns": 2
+    },
+    {
+      "index": 1939,
+      "db_id": "wedding",
+      "n_turns": 2
+    },
+    {
+      "index": 1940,
+      "db_id": "wedding",
+      "n_turns": 2
+    },
+    {
+      "index": 1948,
+      "db_id": "wedding",
+      "n_turns": 2
+    },
+    {
+      "index": 1949,
+      "db_id": "wedding",
+      "n_turns": 2
+    },
+    {
+      "index": 1951,
+      "db_id": "wedding",
+      "n_turns": 2
+    },
+    {
+      "index": 2095,
+      "db_id": "architecture",
+      "n_turns": 2
+    },
+    {
+      "index": 2099,
+      "db_id": "school_player",
+      "n_turns": 2
+    },
+    {
+      "index": 2100,
+      "db_id": "school_player",
+      "n_turns": 2
+    },
+    {
+      "index": 2112,
+      "db_id": "school_player",
+      "n_turns": 2
+    },
+    {
+      "index": 2179,
+      "db_id": "roller_coaster",
+      "n_turns": 2
+    },
+    {
+      "index": 2183,
+      "db_id": "dorm_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2191,
+      "db_id": "dorm_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2199,
+      "db_id": "dorm_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2202,
+      "db_id": "dorm_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2204,
+      "db_id": "dorm_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2213,
+      "db_id": "dorm_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2219,
+      "db_id": "dorm_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2300,
+      "db_id": "movie_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2302,
+      "db_id": "movie_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2306,
+      "db_id": "movie_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2308,
+      "db_id": "movie_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2314,
+      "db_id": "movie_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2317,
+      "db_id": "movie_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2323,
+      "db_id": "movie_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2332,
+      "db_id": "movie_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2362,
+      "db_id": "customer_complaints",
+      "n_turns": 2
+    },
+    {
+      "index": 2364,
+      "db_id": "customer_complaints",
+      "n_turns": 2
+    },
+    {
+      "index": 2369,
+      "db_id": "customer_complaints",
+      "n_turns": 2
+    },
+    {
+      "index": 2370,
+      "db_id": "customer_complaints",
+      "n_turns": 2
+    },
+    {
+      "index": 2371,
+      "db_id": "customer_complaints",
+      "n_turns": 2
+    },
+    {
+      "index": 2374,
+      "db_id": "customer_complaints",
+      "n_turns": 2
+    },
+    {
+      "index": 2466,
+      "db_id": "manufactory_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2467,
+      "db_id": "manufactory_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2469,
+      "db_id": "manufactory_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2470,
+      "db_id": "manufactory_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2557,
+      "db_id": "protein_institute",
+      "n_turns": 2
+    },
+    {
+      "index": 2561,
+      "db_id": "protein_institute",
+      "n_turns": 2
+    },
+    {
+      "index": 2563,
+      "db_id": "protein_institute",
+      "n_turns": 2
+    },
+    {
+      "index": 2578,
+      "db_id": "customers_campaigns_ecommerce",
+      "n_turns": 2
+    },
+    {
+      "index": 2581,
+      "db_id": "customers_campaigns_ecommerce",
+      "n_turns": 2
+    },
+    {
+      "index": 2582,
+      "db_id": "customers_campaigns_ecommerce",
+      "n_turns": 2
+    },
+    {
+      "index": 2585,
+      "db_id": "customers_campaigns_ecommerce",
+      "n_turns": 2
+    },
+    {
+      "index": 2589,
+      "db_id": "customers_campaigns_ecommerce",
+      "n_turns": 2
+    },
+    {
+      "index": 2599,
+      "db_id": "local_govt_mdm",
+      "n_turns": 2
+    },
+    {
+      "index": 2672,
+      "db_id": "race_track",
+      "n_turns": 2
+    },
+    {
+      "index": 2681,
+      "db_id": "apartment_rentals",
+      "n_turns": 2
+    },
+    {
+      "index": 2692,
+      "db_id": "apartment_rentals",
+      "n_turns": 2
+    },
+    {
+      "index": 2694,
+      "db_id": "apartment_rentals",
+      "n_turns": 2
+    },
+    {
+      "index": 2708,
+      "db_id": "apartment_rentals",
+      "n_turns": 2
+    },
+    {
+      "index": 2711,
+      "db_id": "apartment_rentals",
+      "n_turns": 2
+    },
+    {
+      "index": 2744,
+      "db_id": "music_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2753,
+      "db_id": "music_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2756,
+      "db_id": "music_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2761,
+      "db_id": "music_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2762,
+      "db_id": "music_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2769,
+      "db_id": "music_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2816,
+      "db_id": "icfp_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2817,
+      "db_id": "icfp_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2819,
+      "db_id": "icfp_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2820,
+      "db_id": "icfp_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2836,
+      "db_id": "icfp_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2837,
+      "db_id": "icfp_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2852,
+      "db_id": "local_govt_in_alabama",
+      "n_turns": 2
+    },
+    {
+      "index": 2854,
+      "db_id": "local_govt_in_alabama",
+      "n_turns": 2
+    },
+    {
+      "index": 2855,
+      "db_id": "local_govt_in_alabama",
+      "n_turns": 2
+    },
+    {
+      "index": 2886,
+      "db_id": "pilot_record",
+      "n_turns": 2
+    },
+    {
+      "index": 2888,
+      "db_id": "pilot_record",
+      "n_turns": 2
+    },
+    {
+      "index": 2900,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2905,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2907,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2908,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2914,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2917,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2918,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2923,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2926,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2927,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2928,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2931,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2932,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2933,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2934,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2935,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2940,
+      "db_id": "bike_1",
+      "n_turns": 2
+    },
+    {
+      "index": 2941,
+      "db_id": "riding_club",
+      "n_turns": 2
+    },
+    {
+      "index": 2943,
+      "db_id": "riding_club",
+      "n_turns": 2
+    },
+    {
+      "index": 2977,
+      "db_id": "climbing",
+      "n_turns": 2
+    },
+    {
+      "index": 2981,
+      "db_id": "climbing",
+      "n_turns": 2
+    },
+    {
+      "index": 2986,
+      "db_id": "climbing",
+      "n_turns": 2
+    },
+    {
+      "index": 2987,
+      "db_id": "climbing",
+      "n_turns": 2
+    },
+    {
+      "index": 2991,
+      "db_id": "climbing",
+      "n_turns": 2
+    },
+    {
+      "index": 2993,
+      "db_id": "climbing",
+      "n_turns": 2
+    }
+  ],
+  "group": "r20",
+  "criteria": "Diálogos de train de 2 o más turnos de las bases de los grupos de ajuste y de confirmación, que no están en ninguna muestra anterior (todas de 2 turnos, pues R6 tomó antes los de 3 o más), en el orden del archivo (R20)."
+}

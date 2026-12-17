@@ -1,0 +1,12 @@
+# Variante de 005 (R18): solo cambia la instrucción del bloque de estado.
+# Parámetros del estado explícito del esquema (specs/003-mvp-estado/research.md, R3–R5, R9).
+# Valores de la iteración 0 del ajuste. Solo cambian en una iteración anotada y versionada antes de ejecutarse
+# (research.md, «Registro de ajuste»); la huella SHA-256 de este archivo entra en run.json.
+
+theta = 2                       # edad máxima sin uso antes de retirar un elemento; θ ∈ {1, 2, 3}
+render_variant = "lists_v0"     # representación del bloque de estado (R4)
+instruction = "These elements come from your own earlier answers and may be wrong. When the current question refers back to the same items as before (for example 'these', 'them' or 'their'), keep the columns you selected earlier and add the ones it asks for, unless it asks to replace them; follow the current question if it conflicts with these elements."
+fields = ["tables", "columns", "values", "joins"]  # listas del bloque, en este orden
+neighbour_depth = 1             # distancia máxima por claves foráneas en C-min; d ∈ {1, 2}
+candidates_k = 3                # tablas candidatas léxicas en C-min; K ∈ {2, 3, 5}
+fallback = "full_schema"        # respaldo si el subesquema queda vacío: full_schema | candidate_neighbours

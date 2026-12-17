@@ -1,0 +1,35 @@
+{
+  "runs": {
+    "A0": "20261201-152745_A0_train_s2026",
+    "C-min": "20261201-161649_C-min_train_s2026"
+  },
+  "ex_t2_pct": {
+    "A0": 54.9451,
+    "C-min": 60.989
+  },
+  "tuning_interval": {
+    "diff_pp": 6.044,
+    "low_pp": 1.0989,
+    "high_pp": 11.5385,
+    "se_pp": 2.6357,
+    "n_dialogues": 60,
+    "level": 0.95
+  },
+  "power": {
+    "n": 364,
+    "required_n": 364,
+    "se_aj_pp": 2.6357,
+    "n_aj": 60,
+    "mdd_pp": 2.9963,
+    "target_pp": 3.0,
+    "factor": 2.8,
+    "min_n": 200,
+    "capacity": 1193,
+    "feasible": true
+  },
+  "capacity_by_length": {
+    "n4plus": 377,
+    "n3": 816
+  },
+  "groups": "s2_grupos_s2026.json"
+}

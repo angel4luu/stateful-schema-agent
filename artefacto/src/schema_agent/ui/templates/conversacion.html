@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% from "componentes/titular.html" import titular %}
+{% block title %}Conversación #{{ index }} · Arnés{% endblock %}
+{% set na = c.a.run.config | config_name %}{% set nb = c.b.run.config | config_name %}
+{% macro filas(e) %}{% if not e.rows %}sin filas{% else %}<b class="ar-mono">{% for row in e.rows[:3] %}{{ row | join(", ") }}{% if not loop.last %} · {% endif %}{% endfor %}</b>{% if e.rows | length > 3 %} … ({{ e.rows | length }} filas){% endif %}{% endif %}{% endmacro %}
+{% macro lado(s, cls, name, otro) %}
+<div class="ar-side-card ar-side-card--{{ cls }}" data-side="{{ cls }}" data-calls='{{ s.calls | map(attribute="latency_s") | list | tojson }}'>
+  <div class="ar-side-head"><strong>{{ name }}</strong><span>lee <b class="ar-mono">{{ s.tables }}{% if s.agentic and s.agentic.escalated %}<span data-step="escalated"> → {{ otro.tables }}</span>{% endif %}</b> tablas</span></div>
+  <div class="ar-read"><div class="ar-track">{% for k in s.calls %}<span class="ar-bar ar-bar--{{ cls }}" data-bar style="width: {{ k.width }}%"></span>{% endfor %}</div>
+    <span class="ar-mono" data-step="tokens">{{ s.tokens | num }} tokens</span></div>
+  {% if s.chips %}<div class="ar-chips"><span class="ar-label">Recuerda</span>{% for x in s.chips %}<span class="ar-chip ar-mono">{{ x }}</span>{% endfor %}</div>
+  {% elif cls == "b" %}<div class="ar-chips"><span class="ar-label">Recuerda</span><span class="ar-muted">nada todavía: primer turno</span></div>
+  {% else %}<div class="ar-chips"><span class="ar-label">Recuerda</span><span class="ar-muted">{{ "nada todavía: primer turno" if s.rec.turn == 1 else "solo la consulta anterior" }}</span></div>{% endif %}
+  {% if s.agentic and s.agentic.escalated %}<p class="ar-fallback" data-step="fallback"><strong>Respaldo.</strong> {{ s.agentic.escalated.trigger | capitalize }} con {{ s.tables }} tablas: se repite con el esquema completo.</p>
+  {% elif s.agentic and s.agentic.corrected %}<p class="ar-fallback" data-step="fallback"><strong>Corrección.</strong> {{ s.agentic.trigger | capitalize }} · {{ s.agentic.reason }}.</p>{% endif %}
+  <code class="ar-code" data-step="sql">{{ s.rec.output.sql or "(vacío)" }}</code>
+  <div class="ar-answer" data-step="result"><span>{% if not s.rec.execution.ok %}<span class="ar-bad">{{ s.rec.execution.error or "Tiempo límite superado" }}</span>
+    {%- else %}Resultado: {{ filas(s.rec.execution) }}{% endif %}</span>
+    <span>{{ "igual que la referencia" if s.rec.ex else "distinto de la referencia" }} · EX <strong class="{{ 'ar-ok' if s.rec.ex else 'ar-bad' }}">{{ "✓" if s.rec.ex else "✗" }}</strong></span></div>
+</div>
+{% endmacro %}
+{% macro ex_change(t) %}{% if t.total_a.ex == t.total_b.ex %}igual{% else %}{{ (t.total_b.ex - t.total_a.ex) | signed }} turnos{% endif %}{% endmacro %}
+{% block content %}
+<a class="ar-back" href="/compare">← Con y sin estado</a>
+{% call titular("Conversación #" ~ index, tag="Base " ~ db_id ~ " · " ~ c.a.run | dataset) %}
+  <p class="ar-hero-meta">Registro del gate, en el orden en que se ejecutó: primero {{ na }}, después {{ nb }} y, al final, la comparación. No llama al modelo; cada respuesta tarda lo que tardó entonces. EX compara el resultado de cada consulta con el de la referencia, no el texto del SQL; el agente no ve la referencia.</p>
+{% endcall %}
+
+<section class="ar-totals" aria-label="Acumulado" aria-live="polite">
+  <div data-cell="a"><span class="ar-label">1 · {{ na }}, sin estado</span><b class="ar-mono"><span data-total="a-tokens">{{ last.total_a.tokens | num }}</span> tokens</b><span class="ar-mono ar-muted"><span data-total="a-usd">{{ last.total_a.usd | usd(6) }}</span> USD</span><span class="ar-mono">EX <span data-total="a-ex">{{ last.total_a.ex }} de {{ last.total_a.turns }}</span></span><span class="ar-muted ar-cell-date">iniciada {{ c.a.run.started_at | when }}</span></div>
+  <div data-cell="b"><span class="ar-label">2 · {{ nb }}, con estado</span><b class="ar-mono"><span data-total="b-tokens">{{ last.total_b.tokens | num }}</span> tokens</b><span class="ar-mono ar-muted"><span data-total="b-usd">{{ last.total_b.usd | usd(6) }}</span> USD</span><span class="ar-mono">EX <span data-total="b-ex">{{ last.total_b.ex }} de {{ last.total_b.turns }}</span></span><span class="ar-muted ar-cell-date">iniciada {{ c.b.run.started_at | when }}</span></div>
+  <div class="ar-totals-saving" data-cell="c"><span class="ar-label">3 · Comparación</span><b class="ar-mono"><span data-total="tokens">{{ last.total_tokens | signed }} %</span> tokens</b><span class="ar-mono"><span data-total="usd">{{ last.total_usd | signed }} %</span> coste</span><span class="ar-mono">EX <span data-total="ex">{{ ex_change(last) }}</span></span><span class="ar-muted ar-cell-date">{{ nb }} frente a {{ na }}</span></div>
+  <button class="ar-btn ar-btn--primary" type="button" id="replay" data-a="Reproducir {{ na }}" data-b="Reproducir {{ nb }}" data-c="Comparar" hidden>Reproducir</button>
+</section>
+
+<ol class="ar-turns" id="conversation">
+  {% for t in turns %}
+  <li class="ar-turn" data-turn data-totals='{{ {"a-tokens": t.total_a.tokens | num, "a-usd": t.total_a.usd | usd(6), "b-tokens": t.total_b.tokens | num, "b-usd": t.total_b.usd | usd(6), "a-ex": t.total_a.ex ~ " de " ~ t.total_a.turns, "b-ex": t.total_b.ex ~ " de " ~ t.total_b.turns, "ex": ex_change(t) | string, "tokens": t.total_tokens | signed ~ " %", "usd": t.total_usd | signed ~ " %"} | tojson }}'>
+    <div class="ar-turn-head"><div class="ar-turn-q"><span class="ar-num">{{ "%02d" | format(t.n) }}</span><p>{{ t.question }}</p></div>
+      <span class="ar-turn-change ar-mono" data-step="change">{{ t.change | signed }} % tokens</span></div>
+    <div class="ar-reference" data-step="reference"><span class="ar-label">Referencia</span><code class="ar-mono">{{ t.gold_sql | trim }}</code>
+      {% if t.gold and t.gold.ok %}<span>Respuesta esperada: {{ filas(t.gold) }}</span>{% endif %}</div>
+    <div class="ar-turn-sql">{{ lado(t.a, "a", na, t.b) }}{{ lado(t.b, "b", nb, t.a) }}</div>
+  </li>
+  {% endfor %}
+</ol>
+<script src="{{ url_for('static', path='reproducir.js') }}" defer></script>
+{% endblock %}

@@ -1,0 +1,2120 @@
+{
+  "split": "dev",
+  "seed": 2026,
+  "n": 422,
+  "source_sha256": "b49be00974a2b87f6f306a3001957afb28510c9a5ffc928f27fe995b25d690bb",
+  "dialogues": [
+    {
+      "index": 0,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 1,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 2,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 3,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 4,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 5,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 6,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 7,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 8,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 9,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 10,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 11,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 12,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 13,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 14,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 15,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 16,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 17,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 18,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 19,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 20,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 21,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 22,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 23,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 24,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 25,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 26,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 27,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 28,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 29,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 30,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 31,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 32,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 33,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 34,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 35,
+      "db_id": "flight_2",
+      "n_turns": 2
+    },
+    {
+      "index": 36,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 37,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 38,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 39,
+      "db_id": "flight_2",
+      "n_turns": 3
+    },
+    {
+      "index": 40,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 41,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 42,
+      "db_id": "pets_1",
+      "n_turns": 2
+    },
+    {
+      "index": 43,
+      "db_id": "pets_1",
+      "n_turns": 2
+    },
+    {
+      "index": 44,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 45,
+      "db_id": "pets_1",
+      "n_turns": 2
+    },
+    {
+      "index": 46,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 47,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 48,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 49,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 50,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 51,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 52,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 53,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 54,
+      "db_id": "pets_1",
+      "n_turns": 2
+    },
+    {
+      "index": 55,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 56,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 57,
+      "db_id": "pets_1",
+      "n_turns": 2
+    },
+    {
+      "index": 58,
+      "db_id": "pets_1",
+      "n_turns": 2
+    },
+    {
+      "index": 59,
+      "db_id": "pets_1",
+      "n_turns": 3
+    },
+    {
+      "index": 60,
+      "db_id": "pets_1",
+      "n_turns": 2
+    },
+    {
+      "index": 61,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 62,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 63,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 64,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 65,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 66,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 67,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 68,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 69,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 70,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 71,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 72,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 73,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 74,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 75,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 76,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 77,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 78,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 79,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 80,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 81,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 82,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 83,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 84,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 85,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 86,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 87,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 88,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 89,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 90,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 91,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 92,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 93,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 94,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 95,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 96,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 97,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 98,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 99,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 100,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 101,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 102,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 103,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 104,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 105,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 106,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 107,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 108,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 109,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 110,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 111,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 112,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 113,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 114,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 115,
+      "db_id": "world_1",
+      "n_turns": 3
+    },
+    {
+      "index": 116,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 117,
+      "db_id": "world_1",
+      "n_turns": 2
+    },
+    {
+      "index": 118,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 119,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 120,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 121,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 122,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 123,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 124,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 125,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 126,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 127,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 128,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 129,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 130,
+      "db_id": "tvshow",
+      "n_turns": 2
+    },
+    {
+      "index": 131,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 132,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 133,
+      "db_id": "tvshow",
+      "n_turns": 3
+    },
+    {
+      "index": 134,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 135,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 136,
+      "db_id": "poker_player",
+      "n_turns": 3
+    },
+    {
+      "index": 137,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 138,
+      "db_id": "poker_player",
+      "n_turns": 3
+    },
+    {
+      "index": 139,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 140,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 141,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 142,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 143,
+      "db_id": "poker_player",
+      "n_turns": 3
+    },
+    {
+      "index": 144,
+      "db_id": "poker_player",
+      "n_turns": 3
+    },
+    {
+      "index": 145,
+      "db_id": "poker_player",
+      "n_turns": 3
+    },
+    {
+      "index": 146,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 147,
+      "db_id": "poker_player",
+      "n_turns": 3
+    },
+    {
+      "index": 148,
+      "db_id": "poker_player",
+      "n_turns": 3
+    },
+    {
+      "index": 149,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 150,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 151,
+      "db_id": "poker_player",
+      "n_turns": 2
+    },
+    {
+      "index": 152,
+      "db_id": "poker_player",
+      "n_turns": 3
+    },
+    {
+      "index": 153,
+      "db_id": "battle_death",
+      "n_turns": 4
+    },
+    {
+      "index": 154,
+      "db_id": "battle_death",
+      "n_turns": 3
+    },
+    {
+      "index": 155,
+      "db_id": "battle_death",
+      "n_turns": 3
+    },
+    {
+      "index": 156,
+      "db_id": "battle_death",
+      "n_turns": 2
+    },
+    {
+      "index": 157,
+      "db_id": "battle_death",
+      "n_turns": 3
+    },
+    {
+      "index": 158,
+      "db_id": "battle_death",
+      "n_turns": 3
+    },
+    {
+      "index": 159,
+      "db_id": "battle_death",
+      "n_turns": 4
+    },
+    {
+      "index": 160,
+      "db_id": "battle_death",
+      "n_turns": 3
+    },
+    {
+      "index": 161,
+      "db_id": "battle_death",
+      "n_turns": 3
+    },
+    {
+      "index": 162,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 163,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 164,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 165,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 166,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 167,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 168,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 169,
+      "db_id": "car_1",
+      "n_turns": 3
+    },
+    {
+      "index": 170,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 171,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 172,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 173,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 174,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 175,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 176,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 177,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 178,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 179,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 180,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 181,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 182,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 183,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 184,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 185,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 186,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 187,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 188,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 189,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 190,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 191,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 192,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 193,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 194,
+      "db_id": "car_1",
+      "n_turns": 3
+    },
+    {
+      "index": 195,
+      "db_id": "car_1",
+      "n_turns": 4
+    },
+    {
+      "index": 196,
+      "db_id": "wta_1",
+      "n_turns": 4
+    },
+    {
+      "index": 197,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 198,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 199,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 200,
+      "db_id": "wta_1",
+      "n_turns": 4
+    },
+    {
+      "index": 201,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 202,
+      "db_id": "wta_1",
+      "n_turns": 4
+    },
+    {
+      "index": 203,
+      "db_id": "wta_1",
+      "n_turns": 4
+    },
+    {
+      "index": 204,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 205,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 206,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 207,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 208,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 209,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 210,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 211,
+      "db_id": "wta_1",
+      "n_turns": 4
+    },
+    {
+      "index": 212,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 213,
+      "db_id": "wta_1",
+      "n_turns": 3
+    },
+    {
+      "index": 214,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 215,
+      "db_id": "orchestra",
+      "n_turns": 3
+    },
+    {
+      "index": 216,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 217,
+      "db_id": "orchestra",
+      "n_turns": 3
+    },
+    {
+      "index": 218,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 219,
+      "db_id": "orchestra",
+      "n_turns": 3
+    },
+    {
+      "index": 220,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 221,
+      "db_id": "orchestra",
+      "n_turns": 3
+    },
+    {
+      "index": 222,
+      "db_id": "orchestra",
+      "n_turns": 3
+    },
+    {
+      "index": 223,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 224,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 225,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 226,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 227,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 228,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 229,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 230,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 231,
+      "db_id": "orchestra",
+      "n_turns": 4
+    },
+    {
+      "index": 232,
+      "db_id": "orchestra",
+      "n_turns": 2
+    },
+    {
+      "index": 233,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 234,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 4
+    },
+    {
+      "index": 235,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 236,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 237,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 4
+    },
+    {
+      "index": 238,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 239,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 4
+    },
+    {
+      "index": 240,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 241,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 242,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 243,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 244,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 245,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 246,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 247,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 248,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 249,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 250,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 251,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 252,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 253,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 254,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 255,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 4
+    },
+    {
+      "index": 256,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 257,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 258,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 259,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 260,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 4
+    },
+    {
+      "index": 261,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 262,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 263,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 4
+    },
+    {
+      "index": 264,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 265,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 266,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 267,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 268,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 2
+    },
+    {
+      "index": 269,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 270,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 4
+    },
+    {
+      "index": 271,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 4
+    },
+    {
+      "index": 272,
+      "db_id": "cre_Doc_Template_Mgt",
+      "n_turns": 3
+    },
+    {
+      "index": 273,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 274,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 275,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 276,
+      "db_id": "concert_singer",
+      "n_turns": 4
+    },
+    {
+      "index": 277,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 278,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 279,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 280,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 281,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 282,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 283,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 284,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 285,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 286,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 287,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 288,
+      "db_id": "concert_singer",
+      "n_turns": 4
+    },
+    {
+      "index": 289,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 290,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 291,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 292,
+      "db_id": "concert_singer",
+      "n_turns": 2
+    },
+    {
+      "index": 293,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 294,
+      "db_id": "concert_singer",
+      "n_turns": 3
+    },
+    {
+      "index": 295,
+      "db_id": "singer",
+      "n_turns": 3
+    },
+    {
+      "index": 296,
+      "db_id": "singer",
+      "n_turns": 3
+    },
+    {
+      "index": 297,
+      "db_id": "singer",
+      "n_turns": 4
+    },
+    {
+      "index": 298,
+      "db_id": "singer",
+      "n_turns": 3
+    },
+    {
+      "index": 299,
+      "db_id": "singer",
+      "n_turns": 2
+    },
+    {
+      "index": 300,
+      "db_id": "singer",
+      "n_turns": 2
+    },
+    {
+      "index": 301,
+      "db_id": "singer",
+      "n_turns": 2
+    },
+    {
+      "index": 302,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 3
+    },
+    {
+      "index": 303,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 4
+    },
+    {
+      "index": 304,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 2
+    },
+    {
+      "index": 305,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 4
+    },
+    {
+      "index": 306,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 3
+    },
+    {
+      "index": 307,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 3
+    },
+    {
+      "index": 308,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 3
+    },
+    {
+      "index": 309,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 3
+    },
+    {
+      "index": 310,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 2
+    },
+    {
+      "index": 311,
+      "db_id": "employee_hire_evaluation",
+      "n_turns": 2
+    },
+    {
+      "index": 312,
+      "db_id": "museum_visit",
+      "n_turns": 4
+    },
+    {
+      "index": 313,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 314,
+      "db_id": "museum_visit",
+      "n_turns": 4
+    },
+    {
+      "index": 315,
+      "db_id": "museum_visit",
+      "n_turns": 4
+    },
+    {
+      "index": 316,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 317,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 318,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 319,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 320,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 321,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 322,
+      "db_id": "museum_visit",
+      "n_turns": 4
+    },
+    {
+      "index": 323,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 324,
+      "db_id": "museum_visit",
+      "n_turns": 3
+    },
+    {
+      "index": 325,
+      "db_id": "network_1",
+      "n_turns": 3
+    },
+    {
+      "index": 326,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 327,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 328,
+      "db_id": "network_1",
+      "n_turns": 3
+    },
+    {
+      "index": 329,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 330,
+      "db_id": "network_1",
+      "n_turns": 3
+    },
+    {
+      "index": 331,
+      "db_id": "network_1",
+      "n_turns": 3
+    },
+    {
+      "index": 332,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 333,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 334,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 335,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 336,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 337,
+      "db_id": "network_1",
+      "n_turns": 3
+    },
+    {
+      "index": 338,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 339,
+      "db_id": "network_1",
+      "n_turns": 3
+    },
+    {
+      "index": 340,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 341,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 342,
+      "db_id": "network_1",
+      "n_turns": 4
+    },
+    {
+      "index": 343,
+      "db_id": "course_teach",
+      "n_turns": 2
+    },
+    {
+      "index": 344,
+      "db_id": "course_teach",
+      "n_turns": 2
+    },
+    {
+      "index": 345,
+      "db_id": "course_teach",
+      "n_turns": 2
+    },
+    {
+      "index": 346,
+      "db_id": "course_teach",
+      "n_turns": 3
+    },
+    {
+      "index": 347,
+      "db_id": "course_teach",
+      "n_turns": 4
+    },
+    {
+      "index": 348,
+      "db_id": "course_teach",
+      "n_turns": 3
+    },
+    {
+      "index": 349,
+      "db_id": "course_teach",
+      "n_turns": 3
+    },
+    {
+      "index": 350,
+      "db_id": "course_teach",
+      "n_turns": 3
+    },
+    {
+      "index": 351,
+      "db_id": "course_teach",
+      "n_turns": 3
+    },
+    {
+      "index": 352,
+      "db_id": "course_teach",
+      "n_turns": 2
+    },
+    {
+      "index": 353,
+      "db_id": "course_teach",
+      "n_turns": 3
+    },
+    {
+      "index": 354,
+      "db_id": "course_teach",
+      "n_turns": 3
+    },
+    {
+      "index": 355,
+      "db_id": "course_teach",
+      "n_turns": 2
+    },
+    {
+      "index": 356,
+      "db_id": "course_teach",
+      "n_turns": 3
+    },
+    {
+      "index": 357,
+      "db_id": "real_estate_properties",
+      "n_turns": 2
+    },
+    {
+      "index": 358,
+      "db_id": "real_estate_properties",
+      "n_turns": 2
+    },
+    {
+      "index": 359,
+      "db_id": "real_estate_properties",
+      "n_turns": 2
+    },
+    {
+      "index": 360,
+      "db_id": "voter_1",
+      "n_turns": 2
+    },
+    {
+      "index": 361,
+      "db_id": "voter_1",
+      "n_turns": 4
+    },
+    {
+      "index": 362,
+      "db_id": "voter_1",
+      "n_turns": 3
+    },
+    {
+      "index": 363,
+      "db_id": "voter_1",
+      "n_turns": 4
+    },
+    {
+      "index": 364,
+      "db_id": "voter_1",
+      "n_turns": 3
+    },
+    {
+      "index": 365,
+      "db_id": "voter_1",
+      "n_turns": 3
+    },
+    {
+      "index": 366,
+      "db_id": "voter_1",
+      "n_turns": 3
+    },
+    {
+      "index": 367,
+      "db_id": "voter_1",
+      "n_turns": 4
+    },
+    {
+      "index": 368,
+      "db_id": "voter_1",
+      "n_turns": 4
+    },
+    {
+      "index": 369,
+      "db_id": "voter_1",
+      "n_turns": 3
+    },
+    {
+      "index": 370,
+      "db_id": "voter_1",
+      "n_turns": 3
+    },
+    {
+      "index": 371,
+      "db_id": "voter_1",
+      "n_turns": 4
+    },
+    {
+      "index": 372,
+      "db_id": "voter_1",
+      "n_turns": 3
+    },
+    {
+      "index": 373,
+      "db_id": "voter_1",
+      "n_turns": 3
+    },
+    {
+      "index": 374,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 375,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 376,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 377,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 378,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 379,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 380,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 381,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 382,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 3
+    },
+    {
+      "index": 383,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 384,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 385,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 3
+    },
+    {
+      "index": 386,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 3
+    },
+    {
+      "index": 387,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 388,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 389,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 390,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 391,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 3
+    },
+    {
+      "index": 392,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 393,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 394,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 395,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 2
+    },
+    {
+      "index": 396,
+      "db_id": "student_transcripts_tracking",
+      "n_turns": 3
+    },
+    {
+      "index": 397,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 398,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 399,
+      "db_id": "dog_kennels",
+      "n_turns": 5
+    },
+    {
+      "index": 400,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 401,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 402,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 403,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 404,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 405,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 406,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 407,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 408,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 409,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 410,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 411,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 412,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 413,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 414,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 415,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 416,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 417,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 418,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 419,
+      "db_id": "dog_kennels",
+      "n_turns": 4
+    },
+    {
+      "index": 420,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    },
+    {
+      "index": 421,
+      "db_id": "dog_kennels",
+      "n_turns": 3
+    }
+  ],
+  "group": "r20",
+  "criteria": "Todos los diálogos de SParC dev con 2 o más turnos, en el orden del archivo (R20)."
+}

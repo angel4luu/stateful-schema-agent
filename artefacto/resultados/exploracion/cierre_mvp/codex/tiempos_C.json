@@ -1,0 +1,74 @@
+{
+  "fingerprint": "9fa1f60feb5a80b790acd3f7b9971ec69195551d91b5669f0b6005ec85de3581",
+  "method": "Primera medición real de ValueFixer.fix por turno del SQL final, con esquema ya preparado; excluye ejecución SQL y evaluación EX. Se conserva como referencia para este código y estas entradas. No se cachean resultados SQL ni puntuaciones entre ejecuciones.",
+  "runs": {
+    "ag": {
+      "all": {
+        "median_ms": 0.184691,
+        "p95_ms": 0.595895,
+        "turns": 780
+      },
+      "t1": {
+        "median_ms": 0.131603,
+        "p95_ms": 0.536642,
+        "turns": 225
+      },
+      "t_ge_2": {
+        "median_ms": 0.204814,
+        "p95_ms": 0.614717,
+        "turns": 555
+      }
+    },
+    "base": {
+      "all": {
+        "median_ms": 0.189029,
+        "p95_ms": 0.580985,
+        "turns": 780
+      },
+      "t1": {
+        "median_ms": 0.126634,
+        "p95_ms": 0.529098,
+        "turns": 225
+      },
+      "t_ge_2": {
+        "median_ms": 0.20273,
+        "p95_ms": 0.594853,
+        "turns": 555
+      }
+    },
+    "g_ag": {
+      "all": {
+        "median_ms": 0.20298,
+        "p95_ms": 0.65058,
+        "turns": 3087
+      },
+      "t1": {
+        "median_ms": 0.169802,
+        "p95_ms": 0.637084,
+        "turns": 900
+      },
+      "t_ge_2": {
+        "median_ms": 0.215805,
+        "p95_ms": 0.656219,
+        "turns": 2187
+      }
+    },
+    "g_e2": {
+      "all": {
+        "median_ms": 0.224162,
+        "p95_ms": 0.750497,
+        "turns": 3087
+      },
+      "t1": {
+        "median_ms": 0.183237,
+        "p95_ms": 0.719522,
+        "turns": 900
+      },
+      "t_ge_2": {
+        "median_ms": 0.242537,
+        "p95_ms": 0.765852,
+        "turns": 2187
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Comparación que abre la interfaz (`/compare`): el par de ejecuciones del último gate del MVP (R21, 005) y la
+# conversación de ejemplo. Solo se leen registros ya guardados; cambiar este archivo no cambia ningún resultado.
+
+sin_estado = "20261204-141158_A-min_train_s2026"             # Ag
+con_estado = "20261206-173146_A-min-estado-col_train_s2026"  # Ag+E2
+compuerta = "exploracion/r21/compuerta.json"                 # veredicto e intervalos, relativo a resultados/
+parametros = "estado_col.toml"                               # parámetros del estado de Ag+E2, relativo a config/
+
+# Diálogo de ejemplo, elegido a mano: ambas configuraciones aciertan (EX) todos los turnos, resultados cortos y un
+# ahorro algo menor que el del gate (45 % frente a 49 %). Incluye un turno en que el subesquema no basta y el agente
+# vuelve al esquema completo.
+ejemplo = 755

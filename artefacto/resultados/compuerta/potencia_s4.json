@@ -1,0 +1,119 @@
+{
+  "metric": "token-ratio-ex",
+  "runs": {
+    "A-min": "20261202-175141_A-min_train_s2026",
+    "A-min-estado": "20261202-175417_A-min-estado_train_s2026"
+  },
+  "level": "n100",
+  "tuning": {
+    "ratio": 0.34697,
+    "ratio_low": 0.337072,
+    "ratio_high": 0.356945,
+    "ratio_se": 0.005073,
+    "reduction_pct": 65.303,
+    "ex": {
+      "diff_pp": 1.2613,
+      "low_pp": -1.8248,
+      "high_pp": 4.4563,
+      "se_pp": 1.6231,
+      "n_dialogues": 225,
+      "level": 0.95
+    },
+    "n_dialogues": 225,
+    "level": 0.95
+  },
+  "thresholds": {
+    "min_reduction": 0.3,
+    "delta_pp": 2.0,
+    "min_recall_pct": 95.0,
+    "min_provenance_pct": 100.0
+  },
+  "capacity": {
+    "remaining": 829,
+    "excluded_sample": "s2_confirmation_s2026_n364.json"
+  },
+  "table": [
+    {
+      "n": 225,
+      "power": 0.519675,
+      "power_ratio": 1.0,
+      "power_ex": 0.519675,
+      "power_ex_null": 0.233386,
+      "se_ratio": 0.005073,
+      "se_ex_pp": 1.623082
+    },
+    {
+      "n": 300,
+      "power": 0.640643,
+      "power_ratio": 1.0,
+      "power_ex": 0.640643,
+      "power_ex_null": 0.295594,
+      "se_ratio": 0.004393,
+      "se_ex_pp": 1.40563
+    },
+    {
+      "n": 400,
+      "power": 0.763962,
+      "power_ratio": 1.0,
+      "power_ex": 0.763962,
+      "power_ex_null": 0.375622,
+      "se_ratio": 0.003805,
+      "se_ex_pp": 1.217311
+    },
+    {
+      "n": 500,
+      "power": 0.849742,
+      "power_ratio": 1.0,
+      "power_ex": 0.849742,
+      "power_ex_null": 0.451024,
+      "se_ratio": 0.003403,
+      "se_ex_pp": 1.088796
+    },
+    {
+      "n": 600,
+      "power": 0.906785,
+      "power_ratio": 1.0,
+      "power_ex": 0.906785,
+      "power_ex_null": 0.520835,
+      "se_ratio": 0.003106,
+      "se_ex_pp": 0.993931
+    },
+    {
+      "n": 700,
+      "power": 0.943416,
+      "power_ratio": 1.0,
+      "power_ex": 0.943416,
+      "power_ex_null": 0.584521,
+      "se_ratio": 0.002876,
+      "se_ex_pp": 0.920201
+    },
+    {
+      "n": 800,
+      "power": 0.966286,
+      "power_ratio": 1.0,
+      "power_ex": 0.966286,
+      "power_ex_null": 0.641899,
+      "se_ratio": 0.00269,
+      "se_ex_pp": 0.860769
+    },
+    {
+      "n": 829,
+      "power": 0.971078,
+      "power_ratio": 1.0,
+      "power_ex": 0.971078,
+      "power_ex_null": 0.657363,
+      "se_ratio": 0.002643,
+      "se_ex_pp": 0.84558
+    }
+  ],
+  "recommended": {
+    "n": 500,
+    "power": 0.849742,
+    "power_ratio": 1.0,
+    "power_ex": 0.849742,
+    "power_ex_null": 0.451024,
+    "se_ratio": 0.003403,
+    "se_ex_pp": 1.088796
+  },
+  "target_power": 0.8
+}

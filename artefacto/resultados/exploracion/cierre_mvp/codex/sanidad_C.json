@@ -1,0 +1,99 @@
+{
+  "analysis": "C",
+  "provenance": {
+    "ag": {
+      "dialogues": 225,
+      "root": "../datos_externos/sparc_ampliado/n100",
+      "run_json_sha256": "7297a5cf4f201db458fdc22e5012597b2de842322bb30bdb5ed5132727ffbef6",
+      "tables_sha256": "d063ea1bc78323958d50f869a46dea03988d0c7a4f8534c463dc430335127056",
+      "turns": 780,
+      "turns_jsonl_sha256": "e4023f72aa09ad5c30682f61fb8ceb2ddcc76cc2794b9480b1ef1e603ef02263"
+    },
+    "base": {
+      "dialogues": 225,
+      "root": "../datos_externos/sparc_ampliado/n100",
+      "run_json_sha256": "2cc64968e4772182fec3e6130e620539911b4a8306ddabf036cbe5e99a73710f",
+      "tables_sha256": "d063ea1bc78323958d50f869a46dea03988d0c7a4f8534c463dc430335127056",
+      "turns": 780,
+      "turns_jsonl_sha256": "18c0449592df0ce9c927e1d413cab50169e69b05d7cf95b1349bee63175ca7db"
+    },
+    "g_ag": {
+      "dialogues": 900,
+      "root": "../datos_externos/cosql_ampliado/n100",
+      "run_json_sha256": "32b15326fc2a51c29d0c7d0508c06bb081d8fc19dfd20f3b7aff7fe9be82cfa5",
+      "tables_sha256": "4a1272de56edcc910857a5c53a31b78c553986ab5226313f4f645d3dd4a66cd4",
+      "turns": 3087,
+      "turns_jsonl_sha256": "23d2f461a9342ae6c0b1c0112c226dabcd3b79c2b6bc767b6e78397de7b1ef3e"
+    },
+    "g_e2": {
+      "dialogues": 900,
+      "root": "../datos_externos/cosql_ampliado/n100",
+      "run_json_sha256": "7ba3c4d47c024d303968018b2ae5d2eee068aebc4983e3cdca366d38f79c9596",
+      "tables_sha256": "4a1272de56edcc910857a5c53a31b78c553986ab5226313f4f645d3dd4a66cd4",
+      "turns": 3087,
+      "turns_jsonl_sha256": "4c40a5e1f7ef27cafe7cb128c602f2b4de807044407bcabe4889edf0a75b4ca9"
+    }
+  },
+  "runs": {
+    "ag": "20261202-175141_A-min_train_s2026",
+    "base": "20261203-234615_A-min-estado-col_train_s2026",
+    "g_ag": "20261204-141158_A-min_train_s2026",
+    "g_e2": "20261206-173146_A-min-estado-col_train_s2026"
+  },
+  "sanity": {
+    "ag": {
+      "agreement_pct": 100.0,
+      "at_least_99_pct": true,
+      "different_ex": 0,
+      "execution_state_mismatches": {
+        "empty": 0,
+        "ok": 0
+      },
+      "gold_errors": 0,
+      "qm_parse_failed": 43,
+      "same_ex": 780,
+      "turns": 780
+    },
+    "base": {
+      "agreement_pct": 100.0,
+      "at_least_99_pct": true,
+      "different_ex": 0,
+      "execution_state_mismatches": {
+        "empty": 0,
+        "ok": 0
+      },
+      "gold_errors": 0,
+      "qm_parse_failed": 41,
+      "same_ex": 780,
+      "turns": 780
+    },
+    "g_ag": {
+      "agreement_pct": 100.0,
+      "at_least_99_pct": true,
+      "different_ex": 0,
+      "execution_state_mismatches": {
+        "empty": 0,
+        "ok": 0
+      },
+      "gold_errors": 0,
+      "qm_parse_failed": 219,
+      "same_ex": 3087,
+      "turns": 3087
+    },
+    "g_e2": {
+      "agreement_pct": 100.0,
+      "at_least_99_pct": true,
+      "different_ex": 0,
+      "execution_state_mismatches": {
+        "empty": 0,
+        "ok": 0
+      },
+      "gold_errors": 0,
+      "qm_parse_failed": 224,
+      "same_ex": 3087,
+      "turns": 3087
+    }
+  },
+  "sanity_passed": true,
+  "stage": "sanity"
+}

@@ -1,0 +1,74 @@
+{
+  "sample": {
+    "path": "resultados/muestras/s2_tuning_s2026_n60.json",
+    "sha256": "f9d95d93b98d7133a6536f62ebdc69afbed96e37d700ee3a55b1f43f94d37d15",
+    "group": "tuning",
+    "dialogues": 60,
+    "turns": 242
+  },
+  "params": {
+    "theta": 2,
+    "render_variant": "lists_v0",
+    "instruction": "Reuse them when the current question refers back to earlier results; drop them otherwise.",
+    "fields": [
+      "tables",
+      "columns",
+      "values",
+      "joins"
+    ],
+    "neighbour_depth": 1,
+    "candidates_k": 3,
+    "fallback": "full_schema",
+    "sha256": "1f0233dec4efa932b2905c65276830418f97b98e082c38a4f9d81bc5ac3ea905"
+  },
+  "g1a": {
+    "expected": 667,
+    "present": 667,
+    "pct": 100.0,
+    "missing": [],
+    "threshold_pct": 100.0,
+    "passed": true
+  },
+  "table_recall_reference_history": {
+    "turns": 182,
+    "complete": 179,
+    "pct": 98.3516,
+    "incomplete": [
+      {
+        "dialogue_index": 969,
+        "turn": 3,
+        "missing_tables": [
+          "dept_locations"
+        ]
+      },
+      {
+        "dialogue_index": 1741,
+        "turn": 3,
+        "missing_tables": [
+          "festival_detail"
+        ]
+      },
+      {
+        "dialogue_index": 1748,
+        "turn": 3,
+        "missing_tables": [
+          "festival_detail"
+        ]
+      }
+    ],
+    "note": "diagnóstico con el historial de referencia; G1(b) se mide con el subesquema registrado de C-min"
+  },
+  "reference_dependency": {
+    "turns": 182,
+    "inherited": 669,
+    "in_previous": 651,
+    "earlier_only": 18,
+    "earlier_only_pct": 2.6906,
+    "earlier_only_turns": 10,
+    "distances": {
+      "2": 15,
+      "3": 3
+    },
+    "note": "elementos heredados de t ≥ 2 en SQL_{t−1} o solo antes; distancia t − u del último uso (para θ)"
+  }
+}

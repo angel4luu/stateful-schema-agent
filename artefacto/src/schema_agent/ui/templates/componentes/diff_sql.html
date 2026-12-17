@@ -1,0 +1,8 @@
+{# DiffSql: SQL producido (diferencias en bad) y de referencia (diferencias en ok), por palabras. #}
+{% macro bloque(tokens, cls) %}<code class="ar-code">{% for w, changed in tokens %}{% if changed %}<span class="{{ cls }}">{{ w }}</span>{% else %}{{ w }}{% endif %}{% if not loop.last %} {% endif %}{% endfor %}{% if not tokens %}<span class="ar-muted">(vacío)</span>{% endif %}</code>{% endmacro %}
+{% macro diff_sql(pred, gold) %}
+<div class="ar-turn-sql">
+  <div><span class="ar-label">SQL producido</span>{{ bloque(pred, "ar-diff-pred") }}</div>
+  <div><span class="ar-label">SQL de referencia</span>{{ bloque(gold, "ar-diff-gold") }}</div>
+</div>
+{% endmacro %}

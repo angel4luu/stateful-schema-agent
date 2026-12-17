@@ -1,0 +1,31 @@
+# Precios en USD por millón de tokens, por modelo (research.md, R4).
+# Cada entrada lleva la URL de la página oficial de precios y la fecha de consulta.
+# Modelo del MVP fijado en T036 (research.md, R3). Ajustes opcionales por modelo: `max_output_tokens`, `thinking_budget`.
+
+[modelos."simulado"]
+input_usd_per_mtok = 0.10
+output_usd_per_mtok = 0.40
+fuente = "precio ficticio para pruebas con el modelo simulado; no corresponde a ningún proveedor"
+fecha = "2026-11-30"
+
+[modelos."gemini-2.5-flash-lite"]
+input_usd_per_mtok = 0.10   # "$0.10 (text / image / video)", nivel de pago Standard
+output_usd_per_mtok = 0.40  # "$0.40", incluye tokens de razonamiento
+fuente = "https://aistudio.google.com/docs/pricing (redirigida desde ai.google.dev/gemini-api/docs/pricing)"
+fecha = "2026-11-30"
+# Razonamiento interno: desactivado por defecto en este modelo (aistudio.google.com/docs/thinking, «Default Thinking: Off»);
+# no se envía configuración de razonamiento.
+
+[modelos."gemini-3.1-flash-lite"]
+input_usd_per_mtok = 0.25   # "$0.25 (text / image / video)", nivel de pago Standard
+output_usd_per_mtok = 1.50  # "$1.50", "Output price (including thinking tokens)"
+fuente = "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite (y aistudio.google.com/docs/pricing); estable («Stable: gemini-3.1-flash-lite»)"
+fecha = "2026-12-01"
+# Segundo modelo de S2 (robustez, T044). Razonamiento por defecto «minimal» (aistudio.google.com/docs/thinking: «On
+# (minimal)»; no admite «off»); no se envía configuración de razonamiento y sus tokens cuentan como salida.
+
+[modelos."gemini-embedding-001"]
+input_usd_per_mtok = 0.15   # "Input price", nivel de pago Standard
+output_usd_per_mtok = 0.0   # no genera texto
+fuente = "https://aistudio.google.com/docs/pricing (redirigida desde ai.google.dev/gemini-api/docs/pricing)"
+fecha = "2026-12-03"

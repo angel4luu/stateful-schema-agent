@@ -1,0 +1,684 @@
+{
+ "criterios": {
+  "C1": true,
+  "C2": true
+ },
+ "ejecuciones": {
+  "ag": {
+   "casos": {
+    "perdidas": [],
+    "victorias": []
+   },
+   "comprobacion": {
+    "coinciden": 780,
+    "pct": 100.0
+   },
+   "final": {
+    "delta_ex": {
+     "t1": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 79.56,
+      "ex_b_pct": 79.56,
+      "n": 225,
+      "se_pp": 0.0
+     },
+     "t2": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 64.32,
+      "ex_b_pct": 64.32,
+      "n": 555,
+      "se_pp": 0.0
+     },
+     "todos": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 68.72,
+      "ex_b_pct": 68.72,
+      "n": 780,
+      "se_pp": 0.0
+     }
+    },
+    "erroneos_t2_con_literal_no_resuelto": {
+     "ambiguous": 0,
+     "no_match": 14,
+     "no_table": 0,
+     "turnos_erroneos_t2": 198
+    },
+    "errores_de_ejecucion": {
+     "antes": 11,
+     "despues": 11
+    },
+    "errores_de_valor_t2": {
+     "antes": 2,
+     "despues": 2,
+     "turnos_t2": 555
+    },
+    "literales_por_estado": {
+     "ambiguous": 0,
+     "exact": 276,
+     "no_match": 25,
+     "no_table": 0,
+     "replaced": 1,
+     "unparseable": 0
+    },
+    "por_posicion": {
+     "1": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 0,
+      "victorias": 0
+     },
+     "2": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 0,
+      "victorias": 0
+     },
+     "3": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 1,
+      "turnos": 1,
+      "victorias": 0
+     },
+     "≥4": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 0,
+      "victorias": 0
+     }
+    },
+    "por_tipo": {
+     "otro": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 0,
+      "victorias": 0
+     },
+     "solo_mayusculas": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 1,
+      "turnos": 1,
+      "victorias": 0
+     }
+    },
+    "resultado_vacio": {
+     "antes": 47,
+     "despues": 46
+    },
+    "turnos_con_sustitucion": {
+     "perdidas": 0,
+     "sin_cambio_correctos": 0,
+     "sin_cambio_erroneos": 1,
+     "turnos": 1,
+     "victorias": 0
+    },
+    "turnos_por_estado": {
+     "ambiguous": 0,
+     "exact": 225,
+     "no_match": 22,
+     "no_table": 0,
+     "replaced": 1,
+     "sin_literal": 534,
+     "sin_sql": 0,
+     "unparseable": 0
+    }
+   },
+   "flujo": {
+    "delta_ex": {
+     "t1": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 79.56,
+      "ex_b_pct": 79.56,
+      "n": 225,
+      "se_pp": 0.0
+     },
+     "t2": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 64.32,
+      "ex_b_pct": 64.32,
+      "n": 555,
+      "se_pp": 0.0
+     },
+     "todos": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 68.72,
+      "ex_b_pct": 68.72,
+      "n": 780,
+      "se_pp": 0.0
+     }
+    },
+    "perdidas": 0,
+    "turnos_por_camino": {
+     "evita_correccion": 1,
+     "sin_cambio": 779
+    },
+    "victorias": 0
+   },
+   "run_id": "20261202-175141_A-min_train_s2026",
+   "turnos": 780
+  },
+  "base": {
+   "casos": {
+    "perdidas": [],
+    "victorias": []
+   },
+   "comprobacion": {
+    "coinciden": 780,
+    "pct": 100.0
+   },
+   "final": {
+    "delta_ex": {
+     "t1": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 79.56,
+      "ex_b_pct": 79.56,
+      "n": 225,
+      "se_pp": 0.0
+     },
+     "t2": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 65.95,
+      "ex_b_pct": 65.95,
+      "n": 555,
+      "se_pp": 0.0
+     },
+     "todos": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 69.87,
+      "ex_b_pct": 69.87,
+      "n": 780,
+      "se_pp": 0.0
+     }
+    },
+    "erroneos_t2_con_literal_no_resuelto": {
+     "ambiguous": 0,
+     "no_match": 10,
+     "no_table": 1,
+     "turnos_erroneos_t2": 189
+    },
+    "errores_de_ejecucion": {
+     "antes": 5,
+     "despues": 5
+    },
+    "errores_de_valor_t2": {
+     "antes": 3,
+     "despues": 3,
+     "turnos_t2": 555
+    },
+    "literales_por_estado": {
+     "ambiguous": 0,
+     "exact": 284,
+     "no_match": 19,
+     "no_table": 1,
+     "replaced": 1,
+     "unparseable": 0
+    },
+    "por_posicion": {
+     "1": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 0,
+      "victorias": 0
+     },
+     "2": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 0,
+      "victorias": 0
+     },
+     "3": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 1,
+      "turnos": 1,
+      "victorias": 0
+     },
+     "≥4": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 0,
+      "victorias": 0
+     }
+    },
+    "por_tipo": {
+     "otro": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 0,
+      "victorias": 0
+     },
+     "solo_mayusculas": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 1,
+      "turnos": 1,
+      "victorias": 0
+     }
+    },
+    "resultado_vacio": {
+     "antes": 42,
+     "despues": 41
+    },
+    "turnos_con_sustitucion": {
+     "perdidas": 0,
+     "sin_cambio_correctos": 0,
+     "sin_cambio_erroneos": 1,
+     "turnos": 1,
+     "victorias": 0
+    },
+    "turnos_por_estado": {
+     "ambiguous": 0,
+     "exact": 229,
+     "no_match": 17,
+     "no_table": 1,
+     "replaced": 1,
+     "sin_literal": 534,
+     "sin_sql": 0,
+     "unparseable": 0
+    }
+   },
+   "flujo": {
+    "delta_ex": {
+     "t1": {
+      "ci_high_pp": 0.0,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.0,
+      "ex_a_pct": 79.56,
+      "ex_b_pct": 79.56,
+      "n": 225,
+      "se_pp": 0.0
+     },
+     "t2": {
+      "ci_high_pp": 0.55,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.18,
+      "ex_a_pct": 65.95,
+      "ex_b_pct": 66.13,
+      "n": 555,
+      "se_pp": 0.178
+     },
+     "todos": {
+      "ci_high_pp": 0.39,
+      "ci_low_pp": 0.0,
+      "delta_pp": 0.13,
+      "ex_a_pct": 69.87,
+      "ex_b_pct": 70.0,
+      "n": 780,
+      "se_pp": 0.127
+     }
+    },
+    "perdidas": 0,
+    "turnos_por_camino": {
+     "evita_escalado": 1,
+     "sin_cambio": 779
+    },
+    "victorias": 1
+   },
+   "run_id": "20261203-234615_A-min-estado-col_train_s2026",
+   "turnos": 780
+  },
+  "g_ag": {
+   "comprobacion": {
+    "coinciden": 3087,
+    "pct": 100.0
+   },
+   "final": {
+    "delta_ex": {
+     "t1": {
+      "ci_high_pp": 2.67,
+      "ci_low_pp": 0.89,
+      "delta_pp": 1.78,
+      "ex_a_pct": 73.89,
+      "ex_b_pct": 75.67,
+      "n": 900,
+      "se_pp": 0.445
+     },
+     "t2": {
+      "ci_high_pp": 2.81,
+      "ci_low_pp": 1.35,
+      "delta_pp": 2.06,
+      "ex_a_pct": 63.92,
+      "ex_b_pct": 65.98,
+      "n": 2187,
+      "se_pp": 0.374
+     },
+     "todos": {
+      "ci_high_pp": 2.65,
+      "ci_low_pp": 1.35,
+      "delta_pp": 1.98,
+      "ex_a_pct": 66.83,
+      "ex_b_pct": 68.8,
+      "n": 3087,
+      "se_pp": 0.33
+     }
+    },
+    "erroneos_t2_con_literal_no_resuelto": {
+     "ambiguous": 0,
+     "no_match": 143,
+     "no_table": 0,
+     "turnos_erroneos_t2": 744
+    },
+    "errores_de_ejecucion": {
+     "antes": 19,
+     "despues": 19
+    },
+    "errores_de_valor_t2": {
+     "antes": 53,
+     "despues": 36,
+     "turnos_t2": 2187
+    },
+    "literales_por_estado": {
+     "ambiguous": 0,
+     "exact": 917,
+     "no_match": 214,
+     "no_table": 2,
+     "replaced": 94,
+     "unparseable": 0
+    },
+    "por_posicion": {
+     "1": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 3,
+      "turnos": 19,
+      "victorias": 16
+     },
+     "2": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 5,
+      "turnos": 26,
+      "victorias": 21
+     },
+     "3": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 9,
+      "turnos": 25,
+      "victorias": 16
+     },
+     "≥4": {
+      "perdidas": 1,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 8,
+      "turnos": 18,
+      "victorias": 9
+     }
+    },
+    "por_tipo": {
+     "otro": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 5,
+      "victorias": 5
+     },
+     "solo_mayusculas": {
+      "perdidas": 1,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 25,
+      "turnos": 83,
+      "victorias": 57
+     }
+    },
+    "resultado_vacio": {
+     "antes": 294,
+     "despues": 231
+    },
+    "turnos_con_sustitucion": {
+     "perdidas": 1,
+     "sin_cambio_correctos": 0,
+     "sin_cambio_erroneos": 25,
+     "turnos": 88,
+     "victorias": 62
+    },
+    "turnos_por_estado": {
+     "ambiguous": 0,
+     "exact": 802,
+     "no_match": 195,
+     "no_table": 1,
+     "replaced": 88,
+     "sin_literal": 2023,
+     "sin_sql": 0,
+     "unparseable": 0
+    }
+   },
+   "flujo": {
+    "delta_ex": {
+     "t1": {
+      "ci_high_pp": 2.67,
+      "ci_low_pp": 0.89,
+      "delta_pp": 1.78,
+      "ex_a_pct": 73.89,
+      "ex_b_pct": 75.67,
+      "n": 900,
+      "se_pp": 0.445
+     },
+     "t2": {
+      "ci_high_pp": 2.77,
+      "ci_low_pp": 1.3,
+      "delta_pp": 2.01,
+      "ex_a_pct": 63.92,
+      "ex_b_pct": 65.94,
+      "n": 2187,
+      "se_pp": 0.377
+     },
+     "todos": {
+      "ci_high_pp": 2.62,
+      "ci_low_pp": 1.31,
+      "delta_pp": 1.94,
+      "ex_a_pct": 66.83,
+      "ex_b_pct": 68.77,
+      "n": 3087,
+      "se_pp": 0.332
+     }
+    },
+    "perdidas": 2,
+    "turnos_por_camino": {
+     "evita_correccion": 63,
+     "final_corregido": 1,
+     "sin_cambio": 2998,
+     "sql_aceptado_corregido": 25
+    },
+    "victorias": 62
+   },
+   "run_id": "20261204-141158_A-min_train_s2026",
+   "turnos": 3087
+  },
+  "g_e2": {
+   "comprobacion": {
+    "coinciden": 3087,
+    "pct": 100.0
+   },
+   "final": {
+    "delta_ex": {
+     "t1": {
+      "ci_high_pp": 2.67,
+      "ci_low_pp": 0.89,
+      "delta_pp": 1.78,
+      "ex_a_pct": 73.89,
+      "ex_b_pct": 75.67,
+      "n": 900,
+      "se_pp": 0.445
+     },
+     "t2": {
+      "ci_high_pp": 2.69,
+      "ci_low_pp": 1.29,
+      "delta_pp": 1.97,
+      "ex_a_pct": 65.07,
+      "ex_b_pct": 67.03,
+      "n": 2187,
+      "se_pp": 0.357
+     },
+     "todos": {
+      "ci_high_pp": 2.55,
+      "ci_low_pp": 1.3,
+      "delta_pp": 1.91,
+      "ex_a_pct": 67.64,
+      "ex_b_pct": 69.55,
+      "n": 3087,
+      "se_pp": 0.32
+     }
+    },
+    "erroneos_t2_con_literal_no_resuelto": {
+     "ambiguous": 0,
+     "no_match": 123,
+     "no_table": 1,
+     "turnos_erroneos_t2": 721
+    },
+    "errores_de_ejecucion": {
+     "antes": 15,
+     "despues": 15
+    },
+    "errores_de_valor_t2": {
+     "antes": 50,
+     "despues": 30,
+     "turnos_t2": 2187
+    },
+    "literales_por_estado": {
+     "ambiguous": 0,
+     "exact": 936,
+     "no_match": 194,
+     "no_table": 3,
+     "replaced": 87,
+     "unparseable": 0
+    },
+    "por_posicion": {
+     "1": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 3,
+      "turnos": 19,
+      "victorias": 16
+     },
+     "2": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 6,
+      "turnos": 26,
+      "victorias": 20
+     },
+     "3": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 8,
+      "turnos": 22,
+      "victorias": 14
+     },
+     "≥4": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 7,
+      "turnos": 16,
+      "victorias": 9
+     }
+    },
+    "por_tipo": {
+     "otro": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 0,
+      "turnos": 5,
+      "victorias": 5
+     },
+     "solo_mayusculas": {
+      "perdidas": 0,
+      "sin_cambio_correctos": 0,
+      "sin_cambio_erroneos": 24,
+      "turnos": 78,
+      "victorias": 54
+     }
+    },
+    "resultado_vacio": {
+     "antes": 262,
+     "despues": 209
+    },
+    "turnos_con_sustitucion": {
+     "perdidas": 0,
+     "sin_cambio_correctos": 0,
+     "sin_cambio_erroneos": 24,
+     "turnos": 83,
+     "victorias": 59
+    },
+    "turnos_por_estado": {
+     "ambiguous": 0,
+     "exact": 815,
+     "no_match": 176,
+     "no_table": 2,
+     "replaced": 83,
+     "sin_literal": 2033,
+     "sin_sql": 0,
+     "unparseable": 0
+    }
+   },
+   "flujo": {
+    "delta_ex": {
+     "t1": {
+      "ci_high_pp": 2.67,
+      "ci_low_pp": 0.89,
+      "delta_pp": 1.78,
+      "ex_a_pct": 73.89,
+      "ex_b_pct": 75.67,
+      "n": 900,
+      "se_pp": 0.445
+     },
+     "t2": {
+      "ci_high_pp": 2.83,
+      "ci_low_pp": 1.34,
+      "delta_pp": 2.06,
+      "ex_a_pct": 65.07,
+      "ex_b_pct": 67.12,
+      "n": 2187,
+      "se_pp": 0.379
+     },
+     "todos": {
+      "ci_high_pp": 2.66,
+      "ci_low_pp": 1.33,
+      "delta_pp": 1.98,
+      "ex_a_pct": 67.64,
+      "ex_b_pct": 69.61,
+      "n": 3087,
+      "se_pp": 0.339
+     }
+    },
+    "perdidas": 2,
+    "turnos_por_camino": {
+     "evita_correccion": 4,
+     "evita_escalado": 54,
+     "sin_cambio": 2999,
+     "sql_aceptado_corregido": 30
+    },
+    "victorias": 63
+   },
+   "run_id": "20261206-173146_A-min-estado-col_train_s2026",
+   "turnos": 3087
+  }
+ }
+}

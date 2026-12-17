@@ -1,0 +1,129 @@
+{
+  "qm": {
+    "correct": 29,
+    "total": 66,
+    "pct": 43.93939393939394
+  },
+  "im": {
+    "correct": 2,
+    "total": 20,
+    "pct": 10.0
+  },
+  "ex": {
+    "correct": 55,
+    "total": 66,
+    "pct": 83.33333333333333
+  },
+  "by_turn_group": {
+    "1": {
+      "qm": {
+        "correct": 15,
+        "total": 20,
+        "pct": 75.0
+      },
+      "ex": {
+        "correct": 17,
+        "total": 20,
+        "pct": 85.0
+      },
+      "n_turns": 20
+    },
+    "2": {
+      "qm": {
+        "correct": 7,
+        "total": 20,
+        "pct": 35.0
+      },
+      "ex": {
+        "correct": 16,
+        "total": 20,
+        "pct": 80.0
+      },
+      "n_turns": 20
+    },
+    "3": {
+      "qm": {
+        "correct": 5,
+        "total": 17,
+        "pct": 29.41176470588235
+      },
+      "ex": {
+        "correct": 14,
+        "total": 17,
+        "pct": 82.3529411764706
+      },
+      "n_turns": 17
+    },
+    "4": {
+      "qm": {
+        "correct": 2,
+        "total": 9,
+        "pct": 22.22222222222222
+      },
+      "ex": {
+        "correct": 8,
+        "total": 9,
+        "pct": 88.88888888888889
+      },
+      "n_turns": 9
+    },
+    ">4": {
+      "qm": {
+        "correct": 0,
+        "total": 0,
+        "pct": 0.0
+      },
+      "ex": {
+        "correct": 0,
+        "total": 0,
+        "pct": 0.0
+      },
+      "n_turns": 0
+    }
+  },
+  "cost": {
+    "input_tokens": 25577,
+    "output_tokens": 2611,
+    "usd": 0.0036021,
+    "estimated_usd": 0.0038045000000000006
+  },
+  "run": {
+    "run_id": "20261130-153049_P_train_s2026",
+    "config": "P",
+    "config_version": "1",
+    "prompt_sha256": "adde2c67c787c87ab5f1003e1c87c2aff3ab8c8447e65cf2e796c76e75c7a08f",
+    "model": "gemini-2.5-flash-lite",
+    "model_version": "gemini-2.5-flash-lite",
+    "decoding": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "candidate_count": 1,
+      "max_output_tokens": 1024
+    },
+    "sample": {
+      "path": "train_s2026_n20.json",
+      "sha256": "7a7aa8e3f19f49079821084dfd47dfc5af91cc6c666c6b0c8e092cdc7b70954a"
+    },
+    "budget_usd": 1.0,
+    "estimated_cost_usd": 0.0038045000000000006,
+    "estimated_cost_upper_usd": 0.029591300000000004,
+    "spent_usd": 0.003602099999999999,
+    "started_at": "2026-11-30T15:30:49-05:00",
+    "updated_at": "2026-11-30T15:32:10-05:00",
+    "state": "completed",
+    "eval_code": {
+      "repo": "test-suite-sql-eval",
+      "commit": "e97acc5"
+    }
+  },
+  "counts": {
+    "empty_sql": 0,
+    "context_overflow": 0,
+    "exec_errors": 0,
+    "timeouts": 0,
+    "qm_parse_failed": 31
+  },
+  "limitations": [
+    "Posible contaminación: SParC es público desde 2019 y pudo formar parte de los datos de entrenamiento del modelo; las cifras pueden sobrestimar su desempeño."
+  ]
+}

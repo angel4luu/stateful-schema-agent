@@ -1,0 +1,271 @@
+{
+  "after_previous": {
+    "A-min": {
+      "previous_correct": {
+        "hits": 306,
+        "pct": 74.092,
+        "total": 413
+      },
+      "previous_wrong": {
+        "hits": 61,
+        "pct": 42.9577,
+        "total": 142
+      }
+    },
+    "A-min-estado": {
+      "previous_correct": {
+        "hits": 310,
+        "pct": 74.3405,
+        "total": 417
+      },
+      "previous_wrong": {
+        "hits": 65,
+        "pct": 47.1014,
+        "total": 138
+      }
+    },
+    "A0": {
+      "previous_correct": {
+        "hits": 297,
+        "pct": 72.973,
+        "total": 407
+      },
+      "previous_wrong": {
+        "hits": 62,
+        "pct": 41.8919,
+        "total": 148
+      }
+    },
+    "C-min": {
+      "previous_correct": {
+        "hits": 299,
+        "pct": 72.9268,
+        "total": 410
+      },
+      "previous_wrong": {
+        "hits": 65,
+        "pct": 44.8276,
+        "total": 145
+      }
+    }
+  },
+  "corrections": {
+    "A-min": {
+      "by_reason": {
+        "corrected": 7,
+        "first_ok": 734,
+        "kept_first_corrected_empty": 5,
+        "kept_first_corrected_unparsable": 1,
+        "no_change": 33
+      },
+      "by_trigger": {
+        "empty": 39,
+        "error": 7
+      },
+      "changed": 7,
+      "changed_pct": 0.8974,
+      "corrected_turns": 46,
+      "rate_pct": 5.8974,
+      "right_to_wrong": 0,
+      "turns": 780,
+      "wrong_to_right": 4
+    },
+    "A-min-estado": {
+      "by_reason": {
+        "corrected": 9,
+        "first_ok": 735,
+        "kept_first_corrected_empty": 6,
+        "kept_first_corrected_unparsable": 3,
+        "no_change": 27
+      },
+      "by_trigger": {
+        "empty": 37,
+        "error": 8
+      },
+      "changed": 9,
+      "changed_pct": 1.1538,
+      "corrected_turns": 45,
+      "rate_pct": 5.7692,
+      "right_to_wrong": 0,
+      "turns": 780,
+      "wrong_to_right": 6
+    }
+  },
+  "effects": {
+    "agent": {
+      "diff_pp": 1.4414,
+      "high_pp": 2.9413,
+      "level": 0.95,
+      "low_pp": 0.1828,
+      "n_dialogues": 225,
+      "se_pp": 0.7042
+    },
+    "interaction": {
+      "diff_pp": 0.5405,
+      "high_pp": 1.9678,
+      "level": 0.95,
+      "low_pp": -0.7326,
+      "n_dialogues": 225,
+      "se_pp": 0.6967
+    },
+    "state_in_agent": {
+      "diff_pp": 1.4414,
+      "high_pp": 4.8043,
+      "level": 0.95,
+      "low_pp": -1.9928,
+      "n_dialogues": 225,
+      "se_pp": 1.7299
+    },
+    "state_single_call": {
+      "diff_pp": 0.9009,
+      "high_pp": 4.2478,
+      "level": 0.95,
+      "low_pp": -2.3766,
+      "n_dialogues": 225,
+      "se_pp": 1.6873
+    }
+  },
+  "g1b": {
+    "complete": 548,
+    "incomplete": [
+      {
+        "dialogue_index": 969,
+        "missing_tables": [
+          "dept_locations"
+        ],
+        "turn": 3
+      },
+      {
+        "dialogue_index": 969,
+        "missing_tables": [
+          "dept_locations"
+        ],
+        "turn": 4
+      },
+      {
+        "dialogue_index": 1452,
+        "missing_tables": [
+          "company"
+        ],
+        "turn": 2
+      },
+      {
+        "dialogue_index": 1455,
+        "missing_tables": [
+          "people"
+        ],
+        "turn": 2
+      },
+      {
+        "dialogue_index": 1456,
+        "missing_tables": [
+          "company"
+        ],
+        "turn": 2
+      },
+      {
+        "dialogue_index": 1741,
+        "missing_tables": [
+          "festival_detail"
+        ],
+        "turn": 3
+      },
+      {
+        "dialogue_index": 1748,
+        "missing_tables": [
+          "festival_detail"
+        ],
+        "turn": 3
+      }
+    ],
+    "pct": 98.7387,
+    "turns": 555
+  },
+  "metrics": {
+    "A-min": {
+      "calls_per_turn": 1.059,
+      "cost_per_turn_usd": 7.204e-05,
+      "dialogues": 225,
+      "ex_by_group_pct": {
+        "2": 70.2222,
+        "3": 66.6667,
+        "≥4": 56.1905
+      },
+      "ex_t2_pct": 66.1261,
+      "im_pct": 22.2222,
+      "qm_t2_pct": 46.1261,
+      "turns": 780
+    },
+    "A-min-estado": {
+      "calls_per_turn": 1.0577,
+      "cost_per_turn_usd": 7.262e-05,
+      "dialogues": 225,
+      "ex_by_group_pct": {
+        "2": 70.2222,
+        "3": 69.3333,
+        "≥4": 58.0952
+      },
+      "ex_t2_pct": 67.5676,
+      "im_pct": 22.6667,
+      "qm_t2_pct": 50.8108,
+      "turns": 780
+    },
+    "A0": {
+      "calls_per_turn": 1.0,
+      "cost_per_turn_usd": 6.696e-05,
+      "dialogues": 225,
+      "ex_by_group_pct": {
+        "2": 68.8889,
+        "3": 65.7778,
+        "≥4": 53.3333
+      },
+      "ex_t2_pct": 64.6847,
+      "im_pct": 21.7778,
+      "qm_t2_pct": 45.2252,
+      "turns": 780
+    },
+    "C-min": {
+      "calls_per_turn": 1.0,
+      "cost_per_turn_usd": 6.772e-05,
+      "dialogues": 225,
+      "ex_by_group_pct": {
+        "2": 68.0,
+        "3": 68.0,
+        "≥4": 55.2381
+      },
+      "ex_t2_pct": 65.5856,
+      "im_pct": 21.7778,
+      "qm_t2_pct": 49.3694,
+      "turns": 780
+    }
+  },
+  "model": "gemini-2.5-flash-lite",
+  "provenance": {
+    "matched": 780,
+    "mismatches": [],
+    "pct": 100.0,
+    "turns": 780
+  },
+  "rescue": {
+    "activate": false,
+    "effect_pp": 1.4414,
+    "high_pp": 4.8043,
+    "low_pp": -1.9928,
+    "thresholds": {
+      "low_pp_above": 0.0,
+      "min_effect_pp": 4.0
+    }
+  },
+  "runs": {
+    "A-min": "20261202-105516_A-min_train_s2026",
+    "A-min-estado": "20261202-111324_A-min-estado_train_s2026",
+    "A0": "20261202-102726_A0_train_s2026",
+    "C-min": "20261202-104220_C-min_train_s2026"
+  },
+  "sample": {
+    "path": "s2_tuning_s2026_n225.json",
+    "seed": 2026,
+    "sha256": "99f65b186e83922a3f43c444b232402110423492ca635a38ab5741aff0db482b",
+    "split": "train"
+  }
+}

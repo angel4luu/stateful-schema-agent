@@ -1,0 +1,17 @@
+{# Pestañas de configuración, con los códigos de la tesis; las no construidas, desactivadas con su sprint, y las
+   variantes descartadas (`extra`), en un grupo plegado. #}
+{% macro pestana(t) %}
+  <button class="ar-tab" role="tab" type="button" aria-selected="{{ 'true' if t.selected else 'false' }}"{% if t.title %} title="{{ t.title }}"{% endif %}
+    {% if t.disabled %}disabled{% else %}hx-get="/?config={{ t.value }}" hx-target="#ar-runs" hx-swap="outerHTML" hx-push-url="true"{% endif %}>{{ t.label }}</button>
+{% endmacro %}
+{% macro pestanas(tabs) %}
+{% set extra = tabs | selectattr("extra") | list %}
+<div class="ar-tabs" role="tablist" aria-label="Configuración">
+  {% for t in tabs if not t.extra %}{{ pestana(t) }}{% endfor %}
+</div>
+{% if extra %}
+<details class="ar-more"{% if extra | selectattr("selected") | list %} open{% endif %}><summary>Otras variantes probadas ({{ extra | length }})</summary>
+  <div class="ar-tabs" role="tablist" aria-label="Otras variantes">{% for t in extra %}{{ pestana(t) }}{% endfor %}</div>
+</details>
+{% endif %}
+{% endmacro %}

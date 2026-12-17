@@ -1,0 +1,48 @@
+== 1. Turnos t>=2 en que cambia el acierto (EX)
+ P idéntica repetida (4 ejecuciones, 46 turnos): 0.0–15.2 %
+ A-min n20 vs n50 (cambian solo tablas de distracción): 10.6 %
+ A-min n50 vs n100 (cambian solo tablas de distracción): 9.4 %
+ A-min n20 vs n100 (cambian solo tablas de distracción): 12.1 %
+ A-min vs A-min-estado: 11.0 %
+ A-min vs A-min-estado-amp: 11.5 %
+ A-min vs A-min-estado-emb: 10.1 %
+ A-min-estado vs A-min-estado-emb: 7.0 %
+ EX t>=2 de A-min por nivel: {'orig': 66.1, 'n20': 64.5, 'n50': 65.8, 'n100': 64.3}
+
+== 2. Cascada: ¿el historial ya era distinto?
+ perdidos 29: {'historial distinto': 10, 'historial igual': 19} | {'emb acertó todo antes': 19, 'emb falló antes': 10}
+ ganados 27: {'historial igual': 11, 'historial distinto': 16} | {'emb acertó todo antes': 16, 'emb falló antes': 11}
+
+== 3. En qué difiere el SQL de los perdidos (emb mal, A-min bien)
+  {'where': 4, 'cols': 14, 'join': 2, 'limit': 1, 'otra (valores, tablas o condición distinta)': 9, 'distinct': 1}
+
+== 4. Turnos escalados al esquema completo
+ 64 turnos {'empty': 45, 'error': 19}: EX emb 53.1 %, A-min 54.7 %
+   por cero filas (45): EX emb 53.3 %, A-min 55.6 %, ¿la referencia da 0 filas? ver nota
+ no escalados t>=2 (512): EX emb 65.0 %, A-min 65.2 %, A-min-estado 66.0 %
+
+== 5. Ejemplos de perdidos con historial igual
+ #(1739, 2) P: When did these festivals occur?
+   ref : SELECT festival_name, year FROM festival_detail
+   Amin: SELECT T1.Festival_Name, T1.Year FROM festival_detail AS T1
+   emb : SELECT T1.Year FROM festival_detail AS T1
+ #(1063, 3) P: Which of the cities are not towns?
+   ref : SELECT official_name FROM city WHERE status != "Town"
+   Amin: SELECT T1.Official_Name FROM city AS T1 WHERE T1.Status != 'Town'
+   emb : SELECT T1.Official_Name FROM city AS T1 JOIN city_record__city AS T2 ON T1.City_ID = T2.City_ID WHERE T1.Status != 'town'
+ #(1747, 2) P: Show me the corresponding year for these festivals.
+   ref : SELECT festival_name, year FROM festival_detail
+   Amin: SELECT T1.Festival_Name, T1.Year FROM festival_detail AS T1
+   emb : SELECT Year FROM festival_detail
+ #(2126, 2) P: Tell me the page per minute color of these products.
+   ref : SELECT product, pages_per_minute_color FROM product
+   Amin: SELECT T1.product, T1.pages_per_minute_color FROM product AS T1
+   emb : SELECT T1.pages_per_minute_color FROM product AS T1
+ #(1749, 2) P: Show the year for each of them.
+   ref : SELECT festival_name, year FROM festival_detail
+   Amin: SELECT T1.Festival_Name, T1.Year FROM festival_detail AS T1
+   emb : SELECT T1.Year FROM festival_detail AS T1
+ #(1745, 2) P: Show me the names as well.
+   ref : SELECT festival_id, festival_name FROM festival_detail
+   Amin: SELECT Festival_ID, Festival_Name FROM festival_detail
+   emb : SELECT Festival_Name FROM festival_detail

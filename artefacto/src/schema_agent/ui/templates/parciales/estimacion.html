@@ -1,0 +1,22 @@
+{# Panel de coste estimado: misma función que `arnes estimate` (FR-010). Sin estimación aún, la pide al cargar. #}
+<aside class="ar-panel" id="ar-cost" aria-label="Coste estimado"
+  {% if est is none and not est_error and has_key %}hx-post="/estimate" hx-include="#ar-new-form" hx-trigger="load" hx-swap="outerHTML"{% endif %}>
+  <span class="ar-label">Coste estimado</span>
+  {% if est %}
+  <span class="ar-panel-value">{{ est.usd | usd }}<small> USD</small></span>
+  {% set top = [est.upper_usd, budget or 0] | max %}
+  <div class="ar-meter" aria-hidden="true"><span style="width: {{ (100 * est.usd / top) | round(1) if top else 0 }}%"></span>{% if budget %}<i style="left: {{ [100 * budget / top, 99.5] | min | round(1) }}%"></i>{% endif %}</div>
+  <div class="ar-meter-legend ar-mono"><span>est. {{ est.usd | usd }}</span><span>cota {{ est.upper_usd | usd }}</span><span>límite {{ budget | usd if budget else "—" }}</span></div>
+  <dl>
+    <dt>Turnos</dt><dd class="ar-mono">{{ est.turns }}</dd>
+    <dt>Entrada</dt><dd class="ar-mono">{{ est.input_tokens | num }} tokens · contados</dd>
+    <dt>Salida</dt><dd class="ar-mono">{{ est.output_tokens | num }} tokens · estimados</dd>
+    <dt>Precio</dt><dd class="ar-mono">config/precios.toml</dd>
+  </dl>
+  {% if est.approximated_history %}<span class="ar-hint">La entrada usa el SQL de referencia como aproximación del historial.</span>{% endif %}
+  <span class="ar-hint">Se recalcula al cambiar configuración, muestra o modelo.</span>
+  {% elif est_error %}<span class="ar-error">No se pudo estimar: {{ est_error }}</span>
+  {% elif has_key %}<span class="ar-hint">Contando tokens de entrada…</span>
+  {% else %}<span class="ar-hint">Sin clave del proveedor no se puede estimar.</span>{% endif %}
+</aside>
+{% if partial %}{% with oob=true %}{% include "parciales/lanzar.html" %}{% endwith %}{% endif %}

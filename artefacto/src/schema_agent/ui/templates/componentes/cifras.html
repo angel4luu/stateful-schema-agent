@@ -1,0 +1,8 @@
+{# Cifras: banda entre dos líneas; IM siempre primera. `items`: lista de {label, value, note}. #}
+{% macro cifras(items) %}
+<section class="ar-figures" aria-label="Métricas">
+  {% for it in items %}
+  <div class="ar-figure"><span class="ar-label">{{ it.label }}</span><span class="ar-figure-value">{{ it.value }}</span><span class="ar-figure-note">{{ it.note }}</span></div>
+  {% endfor %}
+</section>
+{% endmacro %}

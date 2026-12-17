@@ -1,0 +1,387 @@
+{
+  "posthoc": true,
+  "etiqueta": "análisis posterior de los fallos (sin veredicto); heurística por componentes con sqlglot",
+  "runs": {
+    "Ag": "20261204-141158_A-min_train_s2026",
+    "Ag+E2": "20261206-173146_A-min-estado-col_train_s2026"
+  },
+  "turnos": 3087,
+  "Ag": {
+    "todos": {
+      "errores": 1024,
+      "principal": {
+        "error": {
+          "n": 19,
+          "pct": 1.86
+        },
+        "distraccion": {
+          "n": 57,
+          "pct": 5.57
+        },
+        "herencia": {
+          "n": 213,
+          "pct": 20.8
+        },
+        "tabla_faltante": {
+          "n": 108,
+          "pct": 10.55
+        },
+        "tabla_extra": {
+          "n": 85,
+          "pct": 8.3
+        },
+        "seleccion": {
+          "n": 267,
+          "pct": 26.07
+        },
+        "condicion": {
+          "n": 144,
+          "pct": 14.06
+        },
+        "agrupacion_orden": {
+          "n": 43,
+          "pct": 4.2
+        },
+        "otros": {
+          "n": 88,
+          "pct": 8.59
+        }
+      },
+      "multiple": {
+        "error": {
+          "n": 19,
+          "pct": 1.86
+        },
+        "distraccion": {
+          "n": 57,
+          "pct": 5.57
+        },
+        "herencia": {
+          "n": 232,
+          "pct": 22.66
+        },
+        "tabla_faltante": {
+          "n": 187,
+          "pct": 18.26
+        },
+        "tabla_extra": {
+          "n": 276,
+          "pct": 26.95
+        },
+        "seleccion": {
+          "n": 281,
+          "pct": 27.44
+        },
+        "condicion": {
+          "n": 295,
+          "pct": 28.81
+        },
+        "agrupacion_orden": {
+          "n": 169,
+          "pct": 16.5
+        },
+        "otros": {
+          "n": 88,
+          "pct": 8.59
+        }
+      },
+      "seleccion_forma": {
+        "asterisco": 40,
+        "omite_columnas": 68,
+        "otras_columnas": 61,
+        "anade_columnas": 36,
+        "conteo_o_distinct": 62
+      }
+    },
+    "t2": {
+      "errores": 789,
+      "principal": {
+        "error": {
+          "n": 12,
+          "pct": 1.52
+        },
+        "distraccion": {
+          "n": 27,
+          "pct": 3.42
+        },
+        "herencia": {
+          "n": 213,
+          "pct": 27.0
+        },
+        "tabla_faltante": {
+          "n": 65,
+          "pct": 8.24
+        },
+        "tabla_extra": {
+          "n": 52,
+          "pct": 6.59
+        },
+        "seleccion": {
+          "n": 213,
+          "pct": 27.0
+        },
+        "condicion": {
+          "n": 109,
+          "pct": 13.81
+        },
+        "agrupacion_orden": {
+          "n": 31,
+          "pct": 3.93
+        },
+        "otros": {
+          "n": 67,
+          "pct": 8.49
+        }
+      },
+      "multiple": {
+        "error": {
+          "n": 12,
+          "pct": 1.52
+        },
+        "distraccion": {
+          "n": 27,
+          "pct": 3.42
+        },
+        "herencia": {
+          "n": 232,
+          "pct": 29.4
+        },
+        "tabla_faltante": {
+          "n": 115,
+          "pct": 14.58
+        },
+        "tabla_extra": {
+          "n": 216,
+          "pct": 27.38
+        },
+        "seleccion": {
+          "n": 227,
+          "pct": 28.77
+        },
+        "condicion": {
+          "n": 244,
+          "pct": 30.93
+        },
+        "agrupacion_orden": {
+          "n": 134,
+          "pct": 16.98
+        },
+        "otros": {
+          "n": 67,
+          "pct": 8.49
+        }
+      },
+      "seleccion_forma": {
+        "asterisco": 23,
+        "otras_columnas": 51,
+        "anade_columnas": 28,
+        "omite_columnas": 63,
+        "conteo_o_distinct": 48
+      }
+    }
+  },
+  "Ag+E2": {
+    "todos": {
+      "errores": 999,
+      "principal": {
+        "error": {
+          "n": 15,
+          "pct": 1.5
+        },
+        "distraccion": {
+          "n": 69,
+          "pct": 6.91
+        },
+        "herencia": {
+          "n": 214,
+          "pct": 21.42
+        },
+        "tabla_faltante": {
+          "n": 110,
+          "pct": 11.01
+        },
+        "tabla_extra": {
+          "n": 73,
+          "pct": 7.31
+        },
+        "seleccion": {
+          "n": 247,
+          "pct": 24.72
+        },
+        "condicion": {
+          "n": 134,
+          "pct": 13.41
+        },
+        "agrupacion_orden": {
+          "n": 42,
+          "pct": 4.2
+        },
+        "otros": {
+          "n": 95,
+          "pct": 9.51
+        }
+      },
+      "multiple": {
+        "error": {
+          "n": 15,
+          "pct": 1.5
+        },
+        "distraccion": {
+          "n": 69,
+          "pct": 6.91
+        },
+        "herencia": {
+          "n": 237,
+          "pct": 23.72
+        },
+        "tabla_faltante": {
+          "n": 200,
+          "pct": 20.02
+        },
+        "tabla_extra": {
+          "n": 263,
+          "pct": 26.33
+        },
+        "seleccion": {
+          "n": 260,
+          "pct": 26.03
+        },
+        "condicion": {
+          "n": 273,
+          "pct": 27.33
+        },
+        "agrupacion_orden": {
+          "n": 169,
+          "pct": 16.92
+        },
+        "otros": {
+          "n": 95,
+          "pct": 9.51
+        }
+      },
+      "seleccion_forma": {
+        "asterisco": 42,
+        "omite_columnas": 66,
+        "otras_columnas": 45,
+        "conteo_o_distinct": 60,
+        "anade_columnas": 34
+      },
+      "tabla_faltante_subesquema": {
+        "dentro_subesquema": 53,
+        "fuera_subesquema": 5
+      }
+    },
+    "t2": {
+      "errores": 764,
+      "principal": {
+        "error": {
+          "n": 8,
+          "pct": 1.05
+        },
+        "distraccion": {
+          "n": 39,
+          "pct": 5.1
+        },
+        "herencia": {
+          "n": 214,
+          "pct": 28.01
+        },
+        "tabla_faltante": {
+          "n": 67,
+          "pct": 8.77
+        },
+        "tabla_extra": {
+          "n": 40,
+          "pct": 5.24
+        },
+        "seleccion": {
+          "n": 193,
+          "pct": 25.26
+        },
+        "condicion": {
+          "n": 99,
+          "pct": 12.96
+        },
+        "agrupacion_orden": {
+          "n": 30,
+          "pct": 3.93
+        },
+        "otros": {
+          "n": 74,
+          "pct": 9.69
+        }
+      },
+      "multiple": {
+        "error": {
+          "n": 8,
+          "pct": 1.05
+        },
+        "distraccion": {
+          "n": 39,
+          "pct": 5.1
+        },
+        "herencia": {
+          "n": 237,
+          "pct": 31.02
+        },
+        "tabla_faltante": {
+          "n": 128,
+          "pct": 16.75
+        },
+        "tabla_extra": {
+          "n": 203,
+          "pct": 26.57
+        },
+        "seleccion": {
+          "n": 206,
+          "pct": 26.96
+        },
+        "condicion": {
+          "n": 222,
+          "pct": 29.06
+        },
+        "agrupacion_orden": {
+          "n": 134,
+          "pct": 17.54
+        },
+        "otros": {
+          "n": 74,
+          "pct": 9.69
+        }
+      },
+      "seleccion_forma": {
+        "asterisco": 25,
+        "otras_columnas": 35,
+        "omite_columnas": 61,
+        "conteo_o_distinct": 46,
+        "anade_columnas": 26
+      },
+      "tabla_faltante_subesquema": {
+        "dentro_subesquema": 53,
+        "fuera_subesquema": 5
+      }
+    }
+  },
+  "perdidos_Ag+E2_frente_a_Ag": {
+    "herencia": 27,
+    "tabla_extra": 7,
+    "tabla_faltante": 6,
+    "error": 1,
+    "distraccion": 13,
+    "otros": 10,
+    "agrupacion_orden": 2,
+    "seleccion": 13,
+    "condicion": 4
+  },
+  "candidatos": {
+    "error": "corrección del primer intento (hoy solo en el respaldo)",
+    "distraccion": "vinculación explícita por el modelo; recuperación por embeddings (PI3)",
+    "herencia": "análisis del discurso y la correferencia: decidir si el turno continúa o cambia de tema (PI1)",
+    "tabla_faltante": "vinculación explícita; inferencia de joins por el grafo de claves foráneas (PI3)",
+    "tabla_extra": "vinculación explícita; edición del SQL previo (PI2, PI3)",
+    "seleccion": "ejemplos en la entrada; edición del SQL previo (PI2)",
+    "condicion": "herramientas de búsqueda de valores; enriquecimiento con el contenido (PI3)",
+    "agrupacion_orden": "ejemplos en la entrada; razonamiento guiado (PI3)",
+    "otros": "revisión manual (formato de valores, referencias discutibles)"
+  }
+}

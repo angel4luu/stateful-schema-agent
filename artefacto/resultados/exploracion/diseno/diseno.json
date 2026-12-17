@@ -1,0 +1,370 @@
+{
+  "posthoc": true,
+  "etiqueta": "análisis de diseño previo al agente completo (sin veredicto)",
+  "runs": {
+    "R21_cosql_n100": {
+      "Ag": "20261204-141158_A-min_train_s2026",
+      "Ag+E2": "20261206-173146_A-min-estado-col_train_s2026"
+    },
+    "S3_sparc_original": {
+      "Ag": "20261202-105516_A-min_train_s2026",
+      "Ag+E1": "20261202-111324_A-min-estado_train_s2026"
+    }
+  },
+  "cota_min_pp": 2.0,
+  "cotas_ag_e2_r21": {
+    "turnos_t2": 2187,
+    "errores_t2": 764,
+    "cota_pp": {
+      "distraccion": 1.78,
+      "vinculacion": 6.68,
+      "herencia_omitida": 5.08,
+      "tabla_faltante": 3.06,
+      "largos": 2.7,
+      "condicion": 4.53,
+      "seleccion": 8.82,
+      "herencia": 9.79,
+      "p1": 1.01,
+      "agrupacion_orden": 1.37,
+      "valores": 2.29,
+      "valores_mayusculas": 0.87,
+      "tabla_extra": 1.83,
+      "error": 0.37,
+      "otros": 3.38
+    },
+    "n": {
+      "distraccion": 39,
+      "vinculacion": 146,
+      "herencia_omitida": 111,
+      "tabla_faltante": 67,
+      "largos": 59,
+      "condicion": 99,
+      "seleccion": 193,
+      "herencia": 214,
+      "p1": 22,
+      "agrupacion_orden": 30,
+      "valores": 50,
+      "valores_mayusculas": 19,
+      "tabla_extra": 40,
+      "error": 8,
+      "otros": 74
+    }
+  },
+  "comportamiento": {
+    "R21_cosql_n100": {
+      "Ag": {
+        "turnos": 3087,
+        "ex_por_grupo": {
+          "1": {
+            "pct": 73.89,
+            "n": 900
+          },
+          "2": {
+            "pct": 65.56,
+            "n": 900
+          },
+          "3": {
+            "pct": 63.35,
+            "n": 783
+          },
+          "4": {
+            "pct": 59.7,
+            "n": 335
+          },
+          ">4": {
+            "pct": 66.27,
+            "n": 169
+          }
+        },
+        "tokens_por_turno": 8884.1,
+        "ex_t2_por_referencia": {
+          "sin_referencia": {
+            "pct": 68.32,
+            "n": 1411
+          },
+          "con_referencia": {
+            "pct": 55.93,
+            "n": 776
+          }
+        },
+        "ex_t2_por_tema": {
+          "continuacion": {
+            "pct": 63.72,
+            "n": 2059
+          },
+          "cambio_de_tema": {
+            "pct": 67.19,
+            "n": 128
+          }
+        }
+      },
+      "Ag+E2": {
+        "turnos": 3087,
+        "ex_por_grupo": {
+          "1": {
+            "pct": 73.89,
+            "n": 900
+          },
+          "2": {
+            "pct": 66.56,
+            "n": 900
+          },
+          "3": {
+            "pct": 65.52,
+            "n": 783
+          },
+          "4": {
+            "pct": 60.9,
+            "n": 335
+          },
+          ">4": {
+            "pct": 63.31,
+            "n": 169
+          }
+        },
+        "tokens_por_turno": 4529.1,
+        "ex_t2_por_referencia": {
+          "sin_referencia": {
+            "pct": 68.96,
+            "n": 1411
+          },
+          "con_referencia": {
+            "pct": 57.99,
+            "n": 776
+          }
+        },
+        "ex_t2_por_tema": {
+          "continuacion": {
+            "pct": 65.13,
+            "n": 2059
+          },
+          "cambio_de_tema": {
+            "pct": 64.06,
+            "n": 128
+          }
+        },
+        "respaldo": {
+          "turnos": 359,
+          "pct_turnos": 11.63,
+          "ex_pct": 27.3,
+          "disparo": {
+            "empty": 307,
+            "error": 52
+          }
+        },
+        "recuerdo_subesquema_t2": {
+          "turnos": 2178,
+          "pct": 99.04
+        }
+      }
+    },
+    "S3_sparc_original": {
+      "Ag": {
+        "turnos": 780,
+        "ex_por_grupo": {
+          "1": {
+            "pct": 87.56,
+            "n": 225
+          },
+          "2": {
+            "pct": 70.22,
+            "n": 225
+          },
+          "3": {
+            "pct": 66.67,
+            "n": 225
+          },
+          "4": {
+            "pct": 56.31,
+            "n": 103
+          },
+          ">4": {
+            "pct": 50.0,
+            "n": 2
+          }
+        },
+        "tokens_por_turno": 571.5,
+        "ex_t2_por_referencia": {
+          "con_referencia": {
+            "pct": 64.17,
+            "n": 321
+          },
+          "sin_referencia": {
+            "pct": 68.8,
+            "n": 234
+          }
+        },
+        "ex_t2_por_tema": {
+          "continuacion": {
+            "pct": 65.94,
+            "n": 552
+          },
+          "cambio_de_tema": {
+            "pct": 100.0,
+            "n": 3
+          }
+        }
+      },
+      "Ag+E1": {
+        "turnos": 780,
+        "ex_por_grupo": {
+          "1": {
+            "pct": 87.56,
+            "n": 225
+          },
+          "2": {
+            "pct": 70.22,
+            "n": 225
+          },
+          "3": {
+            "pct": 69.33,
+            "n": 225
+          },
+          "4": {
+            "pct": 58.25,
+            "n": 103
+          },
+          ">4": {
+            "pct": 50.0,
+            "n": 2
+          }
+        },
+        "tokens_por_turno": 584.7,
+        "ex_t2_por_referencia": {
+          "con_referencia": {
+            "pct": 65.73,
+            "n": 321
+          },
+          "sin_referencia": {
+            "pct": 70.09,
+            "n": 234
+          }
+        },
+        "ex_t2_por_tema": {
+          "continuacion": {
+            "pct": 67.39,
+            "n": 552
+          },
+          "cambio_de_tema": {
+            "pct": 100.0,
+            "n": 3
+          }
+        },
+        "recuerdo_subesquema_t2": {
+          "turnos": 555,
+          "pct": 98.74
+        }
+      }
+    }
+  },
+  "asignacion": [
+    {
+      "clave": "tema",
+      "componente": "Análisis del discurso: reinicio por cambio de tema",
+      "clase_slr": "MtPIunoAnalisisDiscurso",
+      "lectura": "oportunidad",
+      "mediana_pp": "7.25",
+      "estudios": "4",
+      "estado_ag_e2": "ausente",
+      "objetivo": "p1",
+      "cota_pp": 1.01,
+      "destino": "fuera (cota menor que el margen)"
+    },
+    {
+      "clave": "restricciones",
+      "componente": "Análisis del discurso: qué restricciones heredadas siguen",
+      "clase_slr": "MtPIunoAnalisisDiscurso",
+      "lectura": "oportunidad",
+      "mediana_pp": "7.25",
+      "estudios": "4",
+      "estado_ag_e2": "ausente",
+      "objetivo": "herencia",
+      "cota_pp": 9.79,
+      "destino": "iteración del producto mínimo"
+    },
+    {
+      "clave": "valores",
+      "componente": "Herramienta de búsqueda de valores",
+      "clase_slr": "MtPItresEnriquecimientoEsquema",
+      "lectura": "efecto modesto",
+      "mediana_pp": "2.53",
+      "estudios": "11",
+      "estado_ag_e2": "ausente",
+      "objetivo": "valores",
+      "cota_pp": 2.29,
+      "destino": "iteración del producto mínimo"
+    },
+    {
+      "clave": "vinculacion",
+      "componente": "Vinculación explícita por el modelo",
+      "clase_slr": "MtPItresVinculacionEsquemas",
+      "lectura": "consenso",
+      "mediana_pp": "2.62",
+      "estudios": "20",
+      "estado_ag_e2": "parcial",
+      "objetivo": "vinculacion",
+      "cota_pp": 6.68,
+      "destino": "S5 (comprobación de no perjuicio)"
+    },
+    {
+      "clave": "edicion",
+      "componente": "Edición explícita del SQL previo",
+      "clase_slr": "MtPIdosSqlResultados",
+      "lectura": "oportunidad",
+      "mediana_pp": "6.67",
+      "estudios": "8",
+      "estado_ag_e2": "parcial",
+      "objetivo": "herencia_omitida",
+      "cota_pp": 5.08,
+      "destino": "iteración del producto mínimo"
+    },
+    {
+      "clave": "historial",
+      "componente": "Historial acotado",
+      "clase_slr": "MtPIdosGestionHistorial",
+      "lectura": "consenso",
+      "mediana_pp": "4.16",
+      "estudios": "12",
+      "estado_ag_e2": "ausente",
+      "objetivo": "largos",
+      "cota_pp": 2.7,
+      "destino": "S5 (comprobación de no perjuicio)"
+    },
+    {
+      "clave": "correccion",
+      "componente": "Corrección del primer intento",
+      "clase_slr": "MtPIcuatroAutocorreccionRetroalimentacion",
+      "lectura": "efecto modesto",
+      "mediana_pp": "1.23",
+      "estudios": "12",
+      "estado_ag_e2": "parcial",
+      "objetivo": "error",
+      "cota_pp": 0.37,
+      "destino": "fuera (cota menor que el margen)"
+    },
+    {
+      "clave": "razonamiento",
+      "componente": "Razonamiento guiado",
+      "clase_slr": "MtPItresDecodificacionRazonamiento",
+      "lectura": "efecto modesto",
+      "mediana_pp": "1.65",
+      "estudios": "4",
+      "estado_ag_e2": "ausente",
+      "objetivo": "agrupacion_orden",
+      "cota_pp": 1.37,
+      "destino": "fuera (cota menor que el margen)"
+    },
+    {
+      "clave": "ejemplos",
+      "componente": "Ejemplos en la entrada",
+      "clase_slr": null,
+      "lectura": null,
+      "mediana_pp": null,
+      "estudios": null,
+      "estado_ag_e2": "ausente",
+      "objetivo": "seleccion",
+      "cota_pp": 8.82,
+      "destino": "iteración del producto mínimo"
+    }
+  ]
+}

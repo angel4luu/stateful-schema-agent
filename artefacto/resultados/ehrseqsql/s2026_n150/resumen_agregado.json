@@ -1,0 +1,78 @@
+{
+  "etiqueta": "exploratorio, sin veredicto (005, US4; EHR-SeqSQL, partición aleatoria test)",
+  "muestra": {
+    "path": "resultados/muestras/ehrseqsql_test_s2026_n150.json",
+    "sha256_fuente": "7e2280dd6b93820a483cd381e52af1cc1276621efd35336cb444adab919553c3",
+    "dialogos": 150,
+    "turnos": 535
+  },
+  "metrica_ex": "OfficialMetrics.score_ex (eval_exec_match oficial sin analizar la referencia)",
+  "referencia_contra_si_misma_ex_pct": 100.0,
+  "referencia_sin_filas_turnos": 89,
+  "a": {
+    "run_id": "20261207-042002_A-min_train_s2026",
+    "config": "A-min",
+    "model": "gemini-2.5-flash-lite",
+    "turns": 535,
+    "ex_all_pct": 50.2804,
+    "ex_t2": {
+      "pct": 42.0779,
+      "low": 35.7333,
+      "high": 48.4934,
+      "correct": 162,
+      "total": 385
+    },
+    "ex_harness_t2_pct": 13.5065,
+    "input_tokens_per_turn": 2690.16,
+    "empty_or_overflow_turns": 0,
+    "llm_calls_per_turn": 1.4897,
+    "first_query_zero_rows_turns": 262,
+    "full_schema_fallback_turns": 0,
+    "schema_tables_per_turn": 17.0,
+    "usd_llm": 0.170097
+  },
+  "b": {
+    "run_id": "20261207-043902_A-min-estado-col_train_s2026",
+    "config": "A-min-estado-col",
+    "model": "gemini-2.5-flash-lite",
+    "turns": 535,
+    "ex_all_pct": 49.9065,
+    "ex_t2": {
+      "pct": 41.5584,
+      "low": 35.3446,
+      "high": 47.7612,
+      "correct": 160,
+      "total": 385
+    },
+    "ex_harness_t2_pct": 14.026,
+    "input_tokens_per_turn": 3058.07,
+    "empty_or_overflow_turns": 0,
+    "llm_calls_per_turn": 1.8523,
+    "first_query_zero_rows_turns": 216,
+    "full_schema_fallback_turns": 152,
+    "schema_tables_per_turn": 11.5178,
+    "usd_llm": 0.196428
+  },
+  "procedencia_estado_b": {
+    "turns": 535,
+    "matched": 535,
+    "pct": 100.0
+  },
+  "bootstrap": {
+    "ratio": 1.136761,
+    "ratio_low": 1.082786,
+    "ratio_high": 1.188586,
+    "ratio_se": 0.027349,
+    "reduction_pct": -13.6761,
+    "ex": {
+      "diff_pp": -0.5195,
+      "low_pp": -4.5198,
+      "high_pp": 3.2172,
+      "se_pp": 1.9898,
+      "n_dialogues": 150,
+      "level": 0.95
+    },
+    "n_dialogues": 150,
+    "level": 0.95
+  }
+}

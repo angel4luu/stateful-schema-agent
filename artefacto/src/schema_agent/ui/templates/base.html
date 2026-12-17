@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Arnés{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', path='arnes.css') }}">
+<script src="{{ url_for('static', path='htmx.min.js') }}" defer></script>
+</head>
+<body class="ar">
+<div class="ar-page">
+{% include "componentes/cabecera.html" %}
+<main class="ar-main">
+{% block content %}{% endblock %}
+</main>
+{% include "componentes/pie.html" %}
+</div>
+</body>
+</html>

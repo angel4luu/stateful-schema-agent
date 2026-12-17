@@ -1,0 +1,697 @@
+{
+ "candidatos_por_familia": {
+  "F0": 6,
+  "F1": 229,
+  "F2": 115,
+  "F3": 58,
+  "F4": 8084,
+  "F5": 617
+ },
+ "criterios": {
+  "B1": {
+   "F1": false,
+   "F2": false,
+   "F3": false,
+   "F4": false
+  },
+  "B2": false
+ },
+ "determinismo": {
+  "r1": {
+   "mismo_sql": 218,
+   "turnos": 218
+  },
+  "r2": {
+   "mismo_sql": 205,
+   "turnos": 205
+  },
+  "r3": {
+   "mismo_sql": 217,
+   "turnos": 217
+  }
+ },
+ "familias": {
+  "F0": {
+   "B1": false,
+   "descripcion": "módulo siempre (referencia)",
+   "mejor_en_muestra": {
+    "generaciones": 1,
+    "mdd_compuerta_1018_pp": 2.75,
+    "perdidas_t2": 46,
+    "politica": "siempre ej3",
+    "t1": {
+     "ci_high_pp": 1.33,
+     "ci_low_pp": -6.67,
+     "delta_pp": -2.67,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 76.89,
+     "n": 225,
+     "se_pp": 2.104
+    },
+    "t2": {
+     "ci_high_pp": 2.74,
+     "ci_low_pp": -5.49,
+     "delta_pp": -1.44,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 64.5,
+     "n": 555,
+     "se_pp": 2.088
+    },
+    "victorias_t2": 38
+   },
+   "politica_mas_elegida": "siempre ej3",
+   "por_pliegue": [
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": -2,
+     "neto_validacion": -6,
+     "pliegue": 0,
+     "politica": "siempre ej3"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 1,
+     "neto_validacion": -9,
+     "pliegue": 1,
+     "politica": "siempre ej3"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": -9,
+     "neto_validacion": -4,
+     "pliegue": 2,
+     "politica": "siempre ej1"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": -9,
+     "neto_validacion": 1,
+     "pliegue": 3,
+     "politica": "siempre ej3"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": -12,
+     "neto_validacion": 4,
+     "pliegue": 4,
+     "politica": "siempre ej3"
+    }
+   ],
+   "validacion_cruzada": {
+    "t1": {
+     "ci_high_pp": 1.33,
+     "ci_low_pp": -6.67,
+     "delta_pp": -2.67,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 76.89,
+     "n": 225,
+     "se_pp": 2.104
+    },
+    "t2": {
+     "ci_high_pp": 1.65,
+     "ci_low_pp": -6.69,
+     "delta_pp": -2.52,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 63.42,
+     "n": 555,
+     "se_pp": 2.127
+    },
+    "todos": {
+     "ci_high_pp": 1.02,
+     "ci_low_pp": -6.08,
+     "delta_pp": -2.56,
+     "ex_a_pct": 69.87,
+     "ex_b_pct": 67.31,
+     "n": 780,
+     "se_pp": 1.802
+    }
+   },
+   "veces_elegida": 4
+  },
+  "F1": {
+   "B1": false,
+   "descripcion": "compuerta antes de generar (1 generación)",
+   "mejor_en_muestra": {
+    "generaciones": 1,
+    "mdd_compuerta_1018_pp": 1.96,
+    "perdidas_t2": 25,
+    "politica": "ej3 si anafora",
+    "t1": {
+     "ci_high_pp": 0.0,
+     "ci_low_pp": 0.0,
+     "delta_pp": 0.0,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 79.56,
+     "n": 225,
+     "se_pp": 0.0
+    },
+    "t2": {
+     "ci_high_pp": 3.76,
+     "ci_low_pp": -2.15,
+     "delta_pp": 0.72,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 66.67,
+     "n": 555,
+     "se_pp": 1.487
+    },
+    "victorias_t2": 29
+   },
+   "politica_mas_elegida": "ej3 si turno >= 3",
+   "por_pliegue": [
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 7,
+     "neto_validacion": -4,
+     "pliegue": 0,
+     "politica": "ej3 si turno >= 3"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 7,
+     "neto_validacion": -6,
+     "pliegue": 1,
+     "politica": "ej1 si palabras >= 7"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 6,
+     "neto_validacion": -3,
+     "pliegue": 2,
+     "politica": "ej1 si anafora"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 4,
+     "neto_validacion": 0,
+     "pliegue": 3,
+     "politica": "ej3 si anafora"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 2,
+     "neto_validacion": 0,
+     "pliegue": 4,
+     "politica": "ej3 si tablas_esquema < 4"
+    }
+   ],
+   "validacion_cruzada": {
+    "t1": {
+     "ci_high_pp": -0.44,
+     "ci_low_pp": -3.56,
+     "delta_pp": -1.78,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 77.78,
+     "n": 225,
+     "se_pp": 0.884
+    },
+    "t2": {
+     "ci_high_pp": 0.54,
+     "ci_low_pp": -5.21,
+     "delta_pp": -2.34,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 63.6,
+     "n": 555,
+     "se_pp": 1.459
+    },
+    "todos": {
+     "ci_high_pp": 0.0,
+     "ci_low_pp": -4.35,
+     "delta_pp": -2.18,
+     "ex_a_pct": 69.87,
+     "ex_b_pct": 67.69,
+     "n": 780,
+     "se_pp": 1.124
+    }
+   },
+   "veces_elegida": 1
+  },
+  "F2": {
+   "B1": false,
+   "descripcion": "selector tras generar (2 generaciones)",
+   "mejor_en_muestra": {
+    "generaciones": 2,
+    "mdd_compuerta_1018_pp": 0.7,
+    "perdidas_t2": 0,
+    "politica": "base; ej3 si difieren y base escalada, variante no",
+    "t1": {
+     "ci_high_pp": 1.33,
+     "ci_low_pp": 0.0,
+     "delta_pp": 0.44,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 80.0,
+     "n": 225,
+     "se_pp": 0.449
+    },
+    "t2": {
+     "ci_high_pp": 2.38,
+     "ci_low_pp": 0.36,
+     "delta_pp": 1.26,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 67.21,
+     "n": 555,
+     "se_pp": 0.532
+    },
+    "victorias_t2": 7
+   },
+   "politica_mas_elegida": "base; r1 si difieren y variante añade condiciones",
+   "por_pliegue": [
+    {
+     "generaciones": 2,
+     "neto_entrenamiento": 7,
+     "neto_validacion": -3,
+     "pliegue": 0,
+     "politica": "base; r1 si difieren y variante añade condiciones"
+    },
+    {
+     "generaciones": 2,
+     "neto_entrenamiento": 8,
+     "neto_validacion": -3,
+     "pliegue": 1,
+     "politica": "base; ej3 si difieren y tablas distintas"
+    },
+    {
+     "generaciones": 2,
+     "neto_entrenamiento": 7,
+     "neto_validacion": -3,
+     "pliegue": 2,
+     "politica": "base; ej1 si difieren y variante añade condiciones"
+    },
+    {
+     "generaciones": 2,
+     "neto_entrenamiento": 6,
+     "neto_validacion": 0,
+     "pliegue": 3,
+     "politica": "base; ej1 si difieren y base escalada, variante no"
+    },
+    {
+     "generaciones": 2,
+     "neto_entrenamiento": 4,
+     "neto_validacion": 0,
+     "pliegue": 4,
+     "politica": "base; ej2 si base vacía o con error y variante no"
+    }
+   ],
+   "validacion_cruzada": {
+    "t1": {
+     "ci_high_pp": 1.33,
+     "ci_low_pp": -1.33,
+     "delta_pp": 0.0,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 79.56,
+     "n": 225,
+     "se_pp": 0.636
+    },
+    "t2": {
+     "ci_high_pp": 0.0,
+     "ci_low_pp": -3.39,
+     "delta_pp": -1.62,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 64.32,
+     "n": 555,
+     "se_pp": 0.865
+    },
+    "todos": {
+     "ci_high_pp": 0.13,
+     "ci_low_pp": -2.47,
+     "delta_pp": -1.15,
+     "ex_a_pct": 69.87,
+     "ex_b_pct": 68.72,
+     "n": 780,
+     "se_pp": 0.666
+    }
+   },
+   "veces_elegida": 1
+  },
+  "F3": {
+   "B1": false,
+   "descripcion": "voto por resultado de ejecución (3 a 7 generaciones)",
+   "mejor_en_muestra": {
+    "generaciones": 3,
+    "mdd_compuerta_1018_pp": 1.9,
+    "perdidas_t2": 14,
+    "politica": "voto base+ej1+ej3",
+    "t1": {
+     "ci_high_pp": 1.78,
+     "ci_low_pp": -6.22,
+     "delta_pp": -2.22,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 77.33,
+     "n": 225,
+     "se_pp": 2.052
+    },
+    "t2": {
+     "ci_high_pp": 5.1,
+     "ci_low_pp": -0.55,
+     "delta_pp": 2.16,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 68.11,
+     "n": 555,
+     "se_pp": 1.447
+    },
+    "victorias_t2": 26
+   },
+   "politica_mas_elegida": "voto base+ej1+ej3",
+   "por_pliegue": [
+    {
+     "generaciones": 3,
+     "neto_entrenamiento": 12,
+     "neto_validacion": -2,
+     "pliegue": 0,
+     "politica": "voto base+ej2+ej3"
+    },
+    {
+     "generaciones": 3,
+     "neto_entrenamiento": 16,
+     "neto_validacion": -4,
+     "pliegue": 1,
+     "politica": "voto base+ej1+ej3"
+    },
+    {
+     "generaciones": 3,
+     "neto_entrenamiento": 11,
+     "neto_validacion": 1,
+     "pliegue": 2,
+     "politica": "voto base+ej1+ej3"
+    },
+    {
+     "generaciones": 3,
+     "neto_entrenamiento": 9,
+     "neto_validacion": 3,
+     "pliegue": 3,
+     "politica": "voto base+ej1+ej3"
+    },
+    {
+     "generaciones": 3,
+     "neto_entrenamiento": 7,
+     "neto_validacion": 3,
+     "pliegue": 4,
+     "politica": "voto base+ej2+ej3"
+    }
+   ],
+   "validacion_cruzada": {
+    "t1": {
+     "ci_high_pp": 0.44,
+     "ci_low_pp": -6.22,
+     "delta_pp": -2.67,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 76.89,
+     "n": 225,
+     "se_pp": 1.659
+    },
+    "t2": {
+     "ci_high_pp": 2.53,
+     "ci_low_pp": -2.22,
+     "delta_pp": 0.18,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 66.13,
+     "n": 555,
+     "se_pp": 1.224
+    },
+    "todos": {
+     "ci_high_pp": 1.39,
+     "ci_low_pp": -2.69,
+     "delta_pp": -0.64,
+     "ex_a_pct": 69.87,
+     "ex_b_pct": 69.23,
+     "n": 780,
+     "se_pp": 1.022
+    }
+   },
+   "veces_elegida": 3
+  },
+  "F4": {
+   "B1": false,
+   "descripcion": "reglas de hasta dos condiciones de F1 y F2 (1 o 2 generaciones)",
+   "mejor_en_muestra": {
+    "generaciones": 2,
+    "mdd_compuerta_1018_pp": 1.57,
+    "perdidas_t2": 12,
+    "politica": "base; ej3 si palabras < 9 y difieren y variante más corta",
+    "t1": {
+     "ci_high_pp": 3.11,
+     "ci_low_pp": -1.33,
+     "delta_pp": 0.89,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 80.44,
+     "n": 225,
+     "se_pp": 1.085
+    },
+    "t2": {
+     "ci_high_pp": 4.18,
+     "ci_low_pp": -0.37,
+     "delta_pp": 1.8,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 67.75,
+     "n": 555,
+     "se_pp": 1.189
+    },
+    "victorias_t2": 22
+   },
+   "politica_mas_elegida": "ej3 si turno >= 3 y coseno_max >= 0.872",
+   "por_pliegue": [
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 10,
+     "neto_validacion": -4,
+     "pliegue": 0,
+     "politica": "ej3 si turno >= 3 y coseno_max >= 0.872"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 12,
+     "neto_validacion": -5,
+     "pliegue": 1,
+     "politica": "ej3 si turno >= 3 y margen_coseno >= 0.00558"
+    },
+    {
+     "generaciones": 2,
+     "neto_entrenamiento": 12,
+     "neto_validacion": -5,
+     "pliegue": 2,
+     "politica": "base; ej1 si anafora y difieren y variante más corta"
+    },
+    {
+     "generaciones": 2,
+     "neto_entrenamiento": 9,
+     "neto_validacion": -2,
+     "pliegue": 3,
+     "politica": "base; ej3 si difieren y variante quita columnas y difieren y tablas distintas"
+    },
+    {
+     "generaciones": 1,
+     "neto_entrenamiento": 7,
+     "neto_validacion": -1,
+     "pliegue": 4,
+     "politica": "ej1 si palabras >= 9 y anafora"
+    }
+   ],
+   "validacion_cruzada": {
+    "t1": {
+     "ci_high_pp": 1.33,
+     "ci_low_pp": -1.33,
+     "delta_pp": 0.0,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 79.56,
+     "n": 225,
+     "se_pp": 0.627
+    },
+    "t2": {
+     "ci_high_pp": -0.68,
+     "ci_low_pp": -5.53,
+     "delta_pp": -3.06,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 62.88,
+     "n": 555,
+     "se_pp": 1.251
+    },
+    "todos": {
+     "ci_high_pp": -0.38,
+     "ci_low_pp": -3.96,
+     "delta_pp": -2.18,
+     "ex_a_pct": 69.87,
+     "ex_b_pct": 67.69,
+     "n": 780,
+     "se_pp": 0.908
+    }
+   },
+   "veces_elegida": 1
+  },
+  "F5": {
+   "B1": false,
+   "descripcion": "fuera del encargo: acuerdo con otra variante del mismo módulo, sola o con otra condición (4 generaciones)",
+   "mejor_en_muestra": {
+    "generaciones": 4,
+    "mdd_compuerta_1018_pp": 1.56,
+    "perdidas_t2": 10,
+    "politica": "base; ej3 si anafora y difieren y un hermano coincide con la variante",
+    "t1": {
+     "ci_high_pp": 0.0,
+     "ci_low_pp": 0.0,
+     "delta_pp": 0.0,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 79.56,
+     "n": 225,
+     "se_pp": 0.0
+    },
+    "t2": {
+     "ci_high_pp": 5.35,
+     "ci_low_pp": 0.72,
+     "delta_pp": 2.88,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 68.83,
+     "n": 555,
+     "se_pp": 1.185
+    },
+    "victorias_t2": 26
+   },
+   "politica_mas_elegida": "base; ej3 si turno >= 3 y difieren y un hermano coincide con la variante",
+   "por_pliegue": [
+    {
+     "generaciones": 4,
+     "neto_entrenamiento": 16,
+     "neto_validacion": -1,
+     "pliegue": 0,
+     "politica": "base; ej3 si turno >= 3 y difieren y un hermano coincide con la variante"
+    },
+    {
+     "generaciones": 4,
+     "neto_entrenamiento": 17,
+     "neto_validacion": -3,
+     "pliegue": 1,
+     "politica": "base; ej3 si difieren y un hermano coincide con la variante"
+    },
+    {
+     "generaciones": 4,
+     "neto_entrenamiento": 14,
+     "neto_validacion": 1,
+     "pliegue": 2,
+     "politica": "base; ej3 si coseno_max >= 0.854 y difieren y un hermano coincide con la variante"
+    },
+    {
+     "generaciones": 4,
+     "neto_entrenamiento": 13,
+     "neto_validacion": 3,
+     "pliegue": 3,
+     "politica": "base; ej3 si anafora y difieren y un hermano coincide con la variante"
+    },
+    {
+     "generaciones": 4,
+     "neto_entrenamiento": 8,
+     "neto_validacion": 7,
+     "pliegue": 4,
+     "politica": "base; ej3 si turno >= 3 y difieren y un hermano coincide con la variante"
+    }
+   ],
+   "validacion_cruzada": {
+    "t1": {
+     "ci_high_pp": -0.44,
+     "ci_low_pp": -3.56,
+     "delta_pp": -1.78,
+     "ex_a_pct": 79.56,
+     "ex_b_pct": 77.78,
+     "n": 225,
+     "se_pp": 0.884
+    },
+    "t2": {
+     "ci_high_pp": 3.94,
+     "ci_low_pp": -1.27,
+     "delta_pp": 1.26,
+     "ex_a_pct": 65.95,
+     "ex_b_pct": 67.21,
+     "n": 555,
+     "se_pp": 1.318
+    },
+    "todos": {
+     "ci_high_pp": 2.43,
+     "ci_low_pp": -1.56,
+     "delta_pp": 0.38,
+     "ex_a_pct": 69.87,
+     "ex_b_pct": 70.26,
+     "n": 780,
+     "se_pp": 1.023
+    }
+   },
+   "veces_elegida": 2
+  }
+ },
+ "filas_en_el_tope_de_100": {
+  "base": 35,
+  "ej1": 36,
+  "ej2": 38,
+  "ej3": 35,
+  "r1": 35,
+  "r2": 39,
+  "r3": 35
+ },
+ "pliegues": 5,
+ "rasgos_sin_variacion_en_t2": {
+  "restringido": 554,
+  "sql_previo_analizable": 553,
+  "turnos_t2": 555
+ },
+ "robustez_particiones": {
+  "F0": {
+   "con_delta_ge_2pp": 0,
+   "con_delta_gt_0": 0,
+   "delta_t2_max": -1.44,
+   "delta_t2_media": -2.51,
+   "delta_t2_min": -6.67,
+   "particiones": 20
+  },
+  "F1": {
+   "con_delta_ge_2pp": 0,
+   "con_delta_gt_0": 0,
+   "delta_t2_max": -1.8,
+   "delta_t2_media": -2.77,
+   "delta_t2_min": -3.6,
+   "particiones": 20
+  },
+  "F2": {
+   "con_delta_ge_2pp": 0,
+   "con_delta_gt_0": 0,
+   "delta_t2_max": 0.0,
+   "delta_t2_media": -1.18,
+   "delta_t2_min": -3.24,
+   "particiones": 20
+  },
+  "F3": {
+   "con_delta_ge_2pp": 1,
+   "con_delta_gt_0": 20,
+   "delta_t2_max": 2.16,
+   "delta_t2_media": 0.96,
+   "delta_t2_min": 0.18,
+   "particiones": 20
+  },
+  "F4": {
+   "con_delta_ge_2pp": 0,
+   "con_delta_gt_0": 0,
+   "delta_t2_max": -0.72,
+   "delta_t2_media": -1.91,
+   "delta_t2_min": -3.24,
+   "particiones": 20
+  },
+  "F5": {
+   "con_delta_ge_2pp": 1,
+   "con_delta_gt_0": 19,
+   "delta_t2_max": 2.16,
+   "delta_t2_media": 1.13,
+   "delta_t2_min": -0.72,
+   "particiones": 20
+  }
+ },
+ "runs": {
+  "ag": "20261202-175141_A-min_train_s2026",
+  "base": "20261203-234615_A-min-estado-col_train_s2026",
+  "ej1": "20261209-104114_A-min-estado-col-ej1_train_s2026",
+  "ej2": "20261209-110803_A-min-estado-col-ej2_train_s2026",
+  "ej3": "20261209-114205_A-min-estado-col-ej3_train_s2026",
+  "r1": "20261209-002631_A-min-estado-col-r1_train_s2026",
+  "r2": "20261208-234111_A-min-estado-col-r2_train_s2026",
+  "r3": "20261209-015007_A-min-estado-col-r3_train_s2026"
+ },
+ "semilla": 2026,
+ "turno_1_ej1_igual_a_ej3": {
+  "mismo_sql": 225,
+  "turnos": 225
+ }
+}

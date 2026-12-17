@@ -1,0 +1,107 @@
+{
+  "exec_errors_all_turns": {
+    "A": {
+      "ambiguous": 1,
+      "no_such_column": 10,
+      "ok": 769
+    },
+    "B": {
+      "ambiguous": 1,
+      "no_such_column": 2,
+      "ok": 776,
+      "other": 1
+    }
+  },
+  "lost": {
+    "agentic_reason_b": {
+      "first_ok": 30,
+      "kept_first_corrected_unparsable": 1,
+      "no_change": 4
+    },
+    "error_b": {
+      "no_such_column": 1,
+      "ok": 33,
+      "other": 1
+    },
+    "error_b_subschema_incomplete": {},
+    "full_schema_fallback_b": {
+      "False": 35
+    },
+    "turn": {
+      "2": 12,
+      "3": 14,
+      "4": 9
+    },
+    "turns": {
+      "subschema_incomplete": 0,
+      "total": 35
+    }
+  },
+  "missing_tables_origin": {
+    "earlier_reference": 9,
+    "new_in_turn": 1
+  },
+  "posthoc": true,
+  "runs": {
+    "A": "20261202-175141_A-min_train_s2026",
+    "B": "20261203-155004_A-min-estado-amp_train_s2026"
+  },
+  "t2": {
+    "all": {
+      "cells": {
+        "ambos_bien": 322,
+        "ambos_mal": 169,
+        "ganado": 29,
+        "perdido": 35
+      },
+      "diff_pp": -1.0811,
+      "ex_a_pct": 64.3243,
+      "ex_b_pct": 63.2432,
+      "net": -6,
+      "turns": 555
+    },
+    "subschema_complete": {
+      "cells": {
+        "ambos_bien": 321,
+        "ambos_mal": 163,
+        "ganado": 29,
+        "perdido": 35
+      },
+      "diff_pp": -1.0949,
+      "ex_a_pct": 64.9635,
+      "ex_b_pct": 63.8686,
+      "net": -6,
+      "turns": 548
+    },
+    "subschema_incomplete": {
+      "cells": {
+        "ambos_bien": 1,
+        "ambos_mal": 6,
+        "ganado": 0,
+        "perdido": 0
+      },
+      "diff_pp": 0.0,
+      "ex_a_pct": 14.2857,
+      "ex_b_pct": 14.2857,
+      "net": 0,
+      "turns": 7
+    }
+  },
+  "token_ratio": {
+    "ex": {
+      "diff_pp": -1.0811,
+      "high_pp": 2.2181,
+      "level": 0.95,
+      "low_pp": -4.3716,
+      "n_dialogues": 225,
+      "se_pp": 1.6866
+    },
+    "level": 0.95,
+    "n_dialogues": 225,
+    "ratio": 0.407558,
+    "ratio_high": 0.423774,
+    "ratio_low": 0.391759,
+    "ratio_se": 0.00824,
+    "reduction_pct": 59.2442
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "run_id": "20261130-160312_P_train_s2026",
+  "config": "P",
+  "config_version": "2",
+  "prompt_sha256": "b9790c30f15d86a6aedec30f9ceca579b35d696575fe56cc2040827bf144bade",
+  "model": "gemini-2.5-flash-lite",
+  "model_version": "gemini-2.5-flash-lite",
+  "decoding": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "candidate_count": 1,
+    "max_output_tokens": 1024
+  },
+  "sample": {
+    "path": "train_s2026_n20.json",
+    "sha256": "7a7aa8e3f19f49079821084dfd47dfc5af91cc6c666c6b0c8e092cdc7b70954a",
+    "split": "train",
+    "seed": 2026
+  },
+  "budget_usd": 0.1,
+  "estimated_cost_usd": 0.0039497,
+  "estimated_cost_upper_usd": 0.029736500000000003,
+  "spent_usd": 0.0037613,
+  "started_at": "2026-11-30T16:03:12-05:00",
+  "updated_at": "2026-11-30T16:04:39-05:00",
+  "state": "completed",
+  "eval_code": {
+    "repo": "test-suite-sql-eval",
+    "commit": "e97acc5"
+  }
+}

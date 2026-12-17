@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% from "componentes/titular.html" import titular %}
+{% from "componentes/etiqueta.html" import etiqueta %}
+{% from "componentes/boton.html" import boton %}
+{% from "componentes/pestanas.html" import pestanas %}
+{% from "componentes/fila_ejecucion.html" import fila_ejecucion %}
+{% from "componentes/cifras.html" import cifras %}
+{% from "componentes/campo.html" import paso, campo, casilla %}
+{% from "componentes/estado.html" import estado, marca, avance %}
+{% from "componentes/diff_sql.html" import diff_sql %}
+{% block title %}Componentes · Arnés{% endblock %}
+{% block content %}
+{% call titular("Componentes", tag="Malva gris · ejemplos", grid=true) %}<p>Cada componente con datos de ejemplo, no resultados. Sirve para comparar con el sistema de diseño.</p>{% endcall %}
+<div class="ar-catalog">
+  <section id="c-titular"><span class="ar-label">Titular sin cuadrícula</span>
+    {% call titular("2026-12-02_P_train_s2026", tag="P · train · semilla 2026", mono=true) %}{{ estado("Completada") }}{% endcall %}</section>
+  <section id="c-etiqueta"><span class="ar-label">Etiqueta</span><div>{{ etiqueta("SParC · train · semilla 2026") }}</div></section>
+  <section id="c-boton"><span class="ar-label">Botón</span>
+    <div class="ar-hero-actions">{{ boton("Nueva ejecución", href="#") }}{{ boton("Ver", href="#", sm=true) }}{{ boton("Lanzar ejecución", primary=true, type="button") }}{{ boton("Lanzar ejecución", primary=true, disabled=true, type="button") }}</div></section>
+  <section id="c-pestanas"><span class="ar-label">Pestañas</span>{{ pestanas(tabs) }}</section>
+  <section id="c-fila"><span class="ar-label">Fila de ejecución</span><div class="ar-rows">{% for v in runs %}{{ fila_ejecucion(v) }}{% endfor %}</div></section>
+  <section id="c-cifras"><span class="ar-label">Cifras</span>{{ cifras([
+    {"label": "IM · principal", "value": "30,0 %", "note": "6 de 20 diálogos"},
+    {"label": "QM", "value": "49,2 %", "note": "30 de 61 turnos"},
+    {"label": "EX", "value": "57,4 %", "note": "35 de 61 turnos"},
+    {"label": "Coste real", "value": "0,2100", "note": "estimado 0,1900 · cota 0,4600 USD"}]) }}</section>
+  <section id="c-campo"><span class="ar-label">Campo y paso</span>
+    <fieldset class="ar-form" style="border: 0; padding: 0; margin: 0">{{ paso("01", "Qué evaluar") }}
+      {% call campo("ej-cfg", "Configuración") %}<select id="ej-cfg"><option>P · piso</option></select>{% endcall %}
+      {% call campo("ej-budget", "Límite en USD (obligatorio)", hint="Texto de ayuda.") %}<input id="ej-budget" type="number" value="0.5">{% endcall %}
+      {{ casilla("ej-confirm", "ej-confirm", "Confirmo gastar hasta el límite indicado", true) }}</fieldset></section>
+  <section id="c-estado"><span class="ar-label">Estado</span>
+    <div class="ar-hero-actions">{{ estado("En curso", "running") }}{{ estado("Detenida por límite de coste", "stopped") }}{{ estado("Detenida por error", "error") }}{{ estado("Completada") }}</div>
+    <div class="ar-cells">{{ marca(true) }}{{ marca(false) }}{{ marca(none) }}</div>{{ avance(23, 61) }}</section>
+  <section id="c-curva"><span class="ar-label">Curva por grupo de turno</span><figure class="ar-chart">{{ chart | safe }}</figure></section>
+  <section id="c-diff"><span class="ar-label">Diff SQL</span><div class="ar-turn ar-turn--bad">{{ diff_sql(pred, gold) }}</div></section>
+</div>
+{% endblock %}

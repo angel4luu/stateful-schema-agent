@@ -1,0 +1,61 @@
+{
+  "sample": {
+    "path": "resultados/muestras/s2_confirmation_s2026_n364.json",
+    "sha256": "9a1ede5b950bfcf593d86d35f6526b4e4d82580548f8d2e4e80a8632f9e3b718",
+    "group": "confirmation",
+    "dialogues": 364,
+    "turns": 1493
+  },
+  "params": {
+    "theta": 2,
+    "render_variant": "lists_v0",
+    "instruction": "These elements come from your own earlier answers and may be wrong. Reuse them only when the current question refers back to earlier results, and follow the current question if they conflict.",
+    "fields": [
+      "tables",
+      "columns",
+      "values",
+      "joins"
+    ],
+    "neighbour_depth": 1,
+    "candidates_k": 3,
+    "fallback": "full_schema",
+    "sha256": "af272a65946a2a48613c45022cb70aae8d9013e9a0cf08355e7a22fb7b4b1161"
+  },
+  "g1a": {
+    "expected": 3714,
+    "present": 3714,
+    "pct": 100.0,
+    "missing": [],
+    "threshold_pct": 100.0,
+    "passed": true
+  },
+  "table_recall_reference_history": {
+    "turns": 1122,
+    "complete": 1121,
+    "pct": 99.9109,
+    "incomplete": [
+      {
+        "dialogue_index": 1267,
+        "turn": 2,
+        "missing_tables": [
+          "salary"
+        ]
+      }
+    ],
+    "note": "diagnóstico con el historial de referencia; G1(b) se mide con el subesquema registrado de C-min"
+  },
+  "reference_dependency": {
+    "turns": 1122,
+    "inherited": 3753,
+    "in_previous": 3609,
+    "earlier_only": 144,
+    "earlier_only_pct": 3.8369,
+    "earlier_only_turns": 96,
+    "distances": {
+      "2": 118,
+      "3": 25,
+      "5": 1
+    },
+    "note": "elementos heredados de t ≥ 2 en SQL_{t−1} o solo antes; distancia t − u del último uso (para θ)"
+  }
+}

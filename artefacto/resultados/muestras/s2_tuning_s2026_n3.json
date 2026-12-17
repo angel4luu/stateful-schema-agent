@@ -1,0 +1,25 @@
+{
+  "split": "train",
+  "seed": 2026,
+  "n": 3,
+  "source_sha256": "788ec4e721a67cc496577b68a10f855873cf4580b576fb90a9c3006be011a8a8",
+  "dialogues": [
+    {
+      "index": 1803,
+      "db_id": "products_for_hire",
+      "n_turns": 5
+    },
+    {
+      "index": 2530,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2611,
+      "db_id": "csu_1",
+      "n_turns": 4
+    }
+  ],
+  "group": "tuning",
+  "criteria": "Diálogos de train de las bases del grupo, por rondas sobre las bases en el orden barajado con la semilla: un diálogo por base y ronda, primero los de 4 o más turnos y después los de 3 (R6)."
+}

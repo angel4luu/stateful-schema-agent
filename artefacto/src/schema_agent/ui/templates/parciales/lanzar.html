@@ -1,0 +1,5 @@
+{% from "componentes/boton.html" import boton %}
+<div class="ar-launch" id="ar-launch"{% if oob %} hx-swap-oob="true"{% endif %}>
+  {{ boton("Lanzar ejecución", primary=true, disabled=(not can_launch), id="launch") }}
+  <span class="ar-hint">{{ hint if hint else "Límite " ~ (budget | usd) ~ " USD confirmado." }}</span>
+</div>

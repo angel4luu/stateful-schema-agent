@@ -1,0 +1,3 @@
+r20_dev_s2026_n422.json 422 1203 781
+r20_resto_s2026_n508.json 508 1016 508
+r20_resto_rescate_s2026_n282.json 282 564 282

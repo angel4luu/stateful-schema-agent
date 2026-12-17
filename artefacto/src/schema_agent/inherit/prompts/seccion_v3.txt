@@ -1,0 +1,3 @@
+Inherited constraints from the previous SQL and their decisions:
+{decisions}
+Use these decisions as context for answering the current question.

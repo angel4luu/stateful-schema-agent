@@ -1,0 +1,466 @@
+{
+ "muestras": {
+  "ajuste_sparc": {
+   "ag": "20261202-175141_A-min_train_s2026",
+   "ag_e2": "20261203-234615_A-min-estado-col_train_s2026",
+   "cambio_de_entrada_ag_a_ag_e2": {
+    "delta_ex": {
+     "ci_high_pp": 4.79,
+     "ci_low_pp": -1.4,
+     "delta_pp": 1.62,
+     "ex_a_pct": 64.32,
+     "ex_b_pct": 65.95,
+     "n": 555,
+     "se_pp": 1.563
+    },
+    "perdidas_t2": 23,
+    "turnos_con_sql_distinto_pct": 50.27,
+    "turnos_que_cambian_de_resultado_pct": 9.91,
+    "victorias_t2": 32
+   },
+   "historial": {
+    "cota_historial_de_un_turno_pp": 0.36,
+    "de_ellos_correctos": 1,
+    "errores_con_herencia_sobrante_t2": 53,
+    "errores_t3": 121,
+    "errores_t3_con_elemento_sobrante": {
+     "del_ultimo_turno": 34,
+     "solo_de_turnos_anteriores_al_ultimo": 2
+    },
+    "riesgo_historial_de_un_turno_pp": 0.18,
+    "turnos_que_necesitan_un_turno_anterior_al_ultimo": 6,
+    "turnos_t3": 330
+   },
+   "politicas": {
+    "busqueda_de_valores": {
+     "caminos": {
+      "evita_escalado": 1,
+      "sin_cambio": 779
+     },
+     "delta_ex": {
+      "t1": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 79.56,
+       "ex_b_pct": 79.56,
+       "n": 225,
+       "se_pp": 0.0
+      },
+      "t2": {
+       "ci_high_pp": 0.55,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.18,
+       "ex_a_pct": 65.95,
+       "ex_b_pct": 66.13,
+       "n": 555,
+       "se_pp": 0.178
+      },
+      "todos": {
+       "ci_high_pp": 0.39,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.13,
+       "ex_a_pct": 69.87,
+       "ex_b_pct": 70.0,
+       "n": 780,
+       "se_pp": 0.127
+      }
+     },
+     "llamadas_por_turno": 1.168,
+     "perdidas": 0,
+     "tokens_entrada_frente_a_como_esta_pct": -0.48,
+     "tokens_entrada_por_turno": 4101.1,
+     "victorias": 1
+    },
+    "busqueda_de_valores_y_sin_respaldo_por_vacio": {
+     "caminos": {
+      "evita_escalado": 1,
+      "sin_cambio": 728,
+      "sin_respaldo_por_vacio": 51
+     },
+     "delta_ex": {
+      "t1": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 79.56,
+       "ex_b_pct": 79.56,
+       "n": 225,
+       "se_pp": 0.0
+      },
+      "t2": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": -1.99,
+       "delta_pp": -0.9,
+       "ex_a_pct": 65.95,
+       "ex_b_pct": 65.05,
+       "n": 555,
+       "se_pp": 0.535
+      },
+      "todos": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": -1.42,
+       "delta_pp": -0.64,
+       "ex_a_pct": 69.87,
+       "ex_b_pct": 69.23,
+       "n": 780,
+       "se_pp": 0.381
+      }
+     },
+     "llamadas_por_turno": 1.046,
+     "perdidas": 7,
+     "tokens_entrada_frente_a_como_esta_pct": -24.2,
+     "tokens_entrada_por_turno": 3123.7,
+     "victorias": 2
+    },
+    "como_esta": {
+     "caminos": {
+      "sin_cambio": 780
+     },
+     "delta_ex": {
+      "t1": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 79.56,
+       "ex_b_pct": 79.56,
+       "n": 225,
+       "se_pp": 0.0
+      },
+      "t2": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 65.95,
+       "ex_b_pct": 65.95,
+       "n": 555,
+       "se_pp": 0.0
+      },
+      "todos": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 69.87,
+       "ex_b_pct": 69.87,
+       "n": 780,
+       "se_pp": 0.0
+      }
+     },
+     "llamadas_por_turno": 1.171,
+     "perdidas": 0,
+     "tokens_entrada_frente_a_como_esta_pct": 0.0,
+     "tokens_entrada_por_turno": 4120.9,
+     "victorias": 0
+    },
+    "sin_respaldo_por_vacio": {
+     "caminos": {
+      "sin_cambio": 728,
+      "sin_respaldo_por_vacio": 52
+     },
+     "delta_ex": {
+      "t1": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 79.56,
+       "ex_b_pct": 79.56,
+       "n": 225,
+       "se_pp": 0.0
+      },
+      "t2": {
+       "ci_high_pp": -0.18,
+       "ci_low_pp": -2.15,
+       "delta_pp": -1.08,
+       "ex_a_pct": 65.95,
+       "ex_b_pct": 64.86,
+       "n": 555,
+       "se_pp": 0.505
+      },
+      "todos": {
+       "ci_high_pp": -0.13,
+       "ci_low_pp": -1.53,
+       "delta_pp": -0.77,
+       "ex_a_pct": 69.87,
+       "ex_b_pct": 69.1,
+       "n": 780,
+       "se_pp": 0.359
+      }
+     },
+     "llamadas_por_turno": 1.046,
+     "perdidas": 7,
+     "tokens_entrada_frente_a_como_esta_pct": -24.2,
+     "tokens_entrada_por_turno": 3123.7,
+     "victorias": 1
+    }
+   },
+   "respaldo": {
+    "ex_final_en_escalados_pct": 53.42,
+    "pct_turnos": 9.36,
+    "por_disparo": {
+     "empty": 52,
+     "error": 21
+    },
+    "por_vacio": {
+     "el_respaldo_arregla": 7,
+     "el_respaldo_rompe": 1,
+     "final_correcto": 28,
+     "final_igual_al_primer_sql": 28,
+     "primer_sql_correcto": 22,
+     "referencia_tambien_vacia": 22,
+     "turnos": 52
+    },
+    "turnos_escalados": 73
+   },
+   "tokens_entrada_registrados_por_turno": 4120.9,
+   "turnos": 780,
+   "turnos_t2": 555,
+   "vinculacion": {
+    "cota_pp": 7.39,
+    "distraccion": 24,
+    "errores_t2": 189,
+    "recuerdo_del_subesquema_pct": 97.29,
+    "subesquema_contiene_las_tablas_de_referencia": 539,
+    "tabla_extra": 6,
+    "tabla_faltante": 11,
+    "tabla_faltante_detalle": {
+     "fuera_del_subesquema": 1,
+     "visible_y_no_usada": 10
+    },
+    "turnos_t2_con_subesquema": 554
+   }
+  },
+  "r21_cosql": {
+   "ag": "20261204-141158_A-min_train_s2026",
+   "ag_e2": "20261206-173146_A-min-estado-col_train_s2026",
+   "cambio_de_entrada_ag_a_ag_e2": {
+    "delta_ex": {
+     "ci_high_pp": 2.55,
+     "ci_low_pp": -0.27,
+     "delta_pp": 1.14,
+     "ex_a_pct": 63.92,
+     "ex_b_pct": 65.07,
+     "n": 2187,
+     "se_pp": 0.722
+    },
+    "perdidas_t2": 83,
+    "turnos_con_sql_distinto_pct": 46.23,
+    "turnos_que_cambian_de_resultado_pct": 8.73,
+    "victorias_t2": 108
+   },
+   "historial": {
+    "cota_historial_de_un_turno_pp": 0.59,
+    "de_ellos_correctos": 32,
+    "errores_con_herencia_sobrante_t2": 241,
+    "errores_t3": 463,
+    "errores_t3_con_elemento_sobrante": {
+     "del_ultimo_turno": 159,
+     "solo_de_turnos_anteriores_al_ultimo": 13
+    },
+    "riesgo_historial_de_un_turno_pp": 1.46,
+    "turnos_que_necesitan_un_turno_anterior_al_ultimo": 45,
+    "turnos_t3": 1287
+   },
+   "politicas": {
+    "busqueda_de_valores": {
+     "caminos": {
+      "evita_correccion": 4,
+      "evita_escalado": 54,
+      "sin_cambio": 2999,
+      "sql_aceptado_corregido": 30
+     },
+     "delta_ex": {
+      "t1": {
+       "ci_high_pp": 2.67,
+       "ci_low_pp": 0.89,
+       "delta_pp": 1.78,
+       "ex_a_pct": 73.89,
+       "ex_b_pct": 75.67,
+       "n": 900,
+       "se_pp": 0.445
+      },
+      "t2": {
+       "ci_high_pp": 2.83,
+       "ci_low_pp": 1.34,
+       "delta_pp": 2.06,
+       "ex_a_pct": 65.07,
+       "ex_b_pct": 67.12,
+       "n": 2187,
+       "se_pp": 0.379
+      },
+      "todos": {
+       "ci_high_pp": 2.66,
+       "ci_low_pp": 1.33,
+       "delta_pp": 1.98,
+       "ex_a_pct": 67.64,
+       "ex_b_pct": 69.61,
+       "n": 3087,
+       "se_pp": 0.339
+      }
+     },
+     "llamadas_por_turno": 1.18,
+     "perdidas": 2,
+     "tokens_entrada_frente_a_como_esta_pct": -6.07,
+     "tokens_entrada_por_turno": 4254.1,
+     "victorias": 63
+    },
+    "busqueda_de_valores_y_sin_respaldo_por_vacio": {
+     "caminos": {
+      "evita_correccion": 1,
+      "evita_escalado": 54,
+      "sin_cambio": 2749,
+      "sin_respaldo_por_vacio": 253,
+      "sql_aceptado_corregido": 30
+     },
+     "delta_ex": {
+      "t1": {
+       "ci_high_pp": 2.56,
+       "ci_low_pp": 0.78,
+       "delta_pp": 1.67,
+       "ex_a_pct": 73.89,
+       "ex_b_pct": 75.56,
+       "n": 900,
+       "se_pp": 0.461
+      },
+      "t2": {
+       "ci_high_pp": 1.71,
+       "ci_low_pp": -0.05,
+       "delta_pp": 0.82,
+       "ex_a_pct": 65.07,
+       "ex_b_pct": 65.89,
+       "n": 2187,
+       "se_pp": 0.445
+      },
+      "todos": {
+       "ci_high_pp": 1.83,
+       "ci_low_pp": 0.35,
+       "delta_pp": 1.07,
+       "ex_a_pct": 67.64,
+       "ex_b_pct": 68.71,
+       "n": 3087,
+       "se_pp": 0.379
+      }
+     },
+     "llamadas_por_turno": 1.029,
+     "perdidas": 29,
+     "tokens_entrada_frente_a_como_esta_pct": -32.57,
+     "tokens_entrada_por_turno": 3054.1,
+     "victorias": 62
+    },
+    "como_esta": {
+     "caminos": {
+      "sin_cambio": 3087
+     },
+     "delta_ex": {
+      "t1": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 73.89,
+       "ex_b_pct": 73.89,
+       "n": 900,
+       "se_pp": 0.0
+      },
+      "t2": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 65.07,
+       "ex_b_pct": 65.07,
+       "n": 2187,
+       "se_pp": 0.0
+      },
+      "todos": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": 0.0,
+       "delta_pp": 0.0,
+       "ex_a_pct": 67.64,
+       "ex_b_pct": 67.64,
+       "n": 3087,
+       "se_pp": 0.0
+      }
+     },
+     "llamadas_por_turno": 1.215,
+     "perdidas": 0,
+     "tokens_entrada_frente_a_como_esta_pct": 0.0,
+     "tokens_entrada_por_turno": 4529.1,
+     "victorias": 0
+    },
+    "sin_respaldo_por_vacio": {
+     "caminos": {
+      "sin_cambio": 2780,
+      "sin_respaldo_por_vacio": 307
+     },
+     "delta_ex": {
+      "t1": {
+       "ci_high_pp": 0.0,
+       "ci_low_pp": -0.33,
+       "delta_pp": -0.11,
+       "ex_a_pct": 73.89,
+       "ex_b_pct": 73.78,
+       "n": 900,
+       "se_pp": 0.111
+      },
+      "t2": {
+       "ci_high_pp": -0.81,
+       "ci_low_pp": -1.79,
+       "delta_pp": -1.28,
+       "ex_a_pct": 65.07,
+       "ex_b_pct": 63.79,
+       "n": 2187,
+       "se_pp": 0.248
+      },
+      "todos": {
+       "ci_high_pp": -0.61,
+       "ci_low_pp": -1.3,
+       "delta_pp": -0.94,
+       "ex_a_pct": 67.64,
+       "ex_b_pct": 66.7,
+       "n": 3087,
+       "se_pp": 0.178
+      }
+     },
+     "llamadas_por_turno": 1.029,
+     "perdidas": 30,
+     "tokens_entrada_frente_a_como_esta_pct": -32.51,
+     "tokens_entrada_por_turno": 3056.5,
+     "victorias": 1
+    }
+   },
+   "respaldo": {
+    "ex_final_en_escalados_pct": 27.3,
+    "pct_turnos": 11.63,
+    "por_disparo": {
+     "empty": 307,
+     "error": 52
+    },
+    "por_vacio": {
+     "el_respaldo_arregla": 30,
+     "el_respaldo_rompe": 1,
+     "final_correcto": 80,
+     "final_igual_al_primer_sql": 166,
+     "primer_sql_correcto": 51,
+     "referencia_tambien_vacia": 51,
+     "turnos": 307
+    },
+    "turnos_escalados": 359
+   },
+   "tokens_entrada_registrados_por_turno": 4529.1,
+   "turnos": 3087,
+   "turnos_t2": 2187,
+   "vinculacion": {
+    "cota_pp": 6.68,
+    "distraccion": 39,
+    "errores_t2": 764,
+    "recuerdo_del_subesquema_pct": 99.04,
+    "subesquema_contiene_las_tablas_de_referencia": 2157,
+    "tabla_extra": 40,
+    "tabla_faltante": 67,
+    "tabla_faltante_detalle": {
+     "fuera_del_subesquema": 5,
+     "visible_y_no_usada": 62
+    },
+    "turnos_t2_con_subesquema": 2178
+   }
+  }
+ }
+}

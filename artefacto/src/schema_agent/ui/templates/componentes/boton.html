@@ -1,0 +1,8 @@
+{# Botón: contorno con flecha ↗; `primary` solo para «Lanzar ejecución». <a> para navegar, <button> para acciones. #}
+{% macro boton(texto, href=none, primary=false, disabled=false, sm=false, type="submit", arrow="↗", id=none, before=false) %}
+{% set cls = "ar-btn" ~ (" ar-btn--primary" if primary else "") ~ (" ar-btn--sm" if sm else "") %}
+{% set a %}<span class="ar-arrow" aria-hidden="true">{{ arrow }}</span>{% endset %}
+{% set body = (a ~ " " ~ texto) if before else (texto ~ " " ~ a) %}
+{% if href and not disabled %}<a class="{{ cls }}" href="{{ href }}"{% if id %} id="{{ id }}"{% endif %}>{{ body | safe }}</a>
+{% else %}<button class="{{ cls }}" type="{{ type }}"{% if disabled %} disabled{% endif %}{% if id %} id="{{ id }}"{% endif %}>{{ body | safe }}</button>{% endif %}
+{% endmacro %}

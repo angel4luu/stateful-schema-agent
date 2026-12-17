@@ -1,0 +1,14 @@
+{# Fila de ejecución: id enlazado y estado; debajo configuración · modelo · fecha · IM · QM · EX; coste gastado / límite. #}
+{% from "componentes/estado.html" import estado %}
+{% macro fila_ejecucion(v) %}
+{% set s = v.summary %}
+<div class="ar-row">
+  <a class="ar-row-id" href="/runs/{{ v.run.run_id }}">{{ v.run.run_id }}</a>
+  {{ estado(v.state_label, v.state_class) }}
+  <span class="ar-row-meta">{{ v.run.config | config_name }} · {{ v.run | dataset }} · <span class="ar-mono">{{ v.run.model }}</span> · {{ v.run.started_at | when }}
+    · IM <span class="ar-mono">{{ s.im.pct | pct if s else "—" }}</span>
+    · QM <span class="ar-mono">{{ s.qm.pct | pct if s else "—" }}</span>
+    · EX <span class="ar-mono">{{ s.ex.pct | pct if s else "—" }}</span>{% if s and not v.final %} · parcial{% endif %}</span>
+  <span class="ar-row-cost">{{ v.run.spent_usd | usd }} / {{ v.run.budget_usd | usd }} USD</span>
+</div>
+{% endmacro %}

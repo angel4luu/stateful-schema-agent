@@ -1,0 +1,7 @@
+Your query for the current question was executed on the database:
+{first_sql}
+
+Result ({trigger}): {message}
+
+If the query is wrong, write a corrected SQLite query for the current question. If it is already correct, repeat it unchanged.
+Answer only with the SQL query, with no explanation, following the same rules as above.

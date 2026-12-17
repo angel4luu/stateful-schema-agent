@@ -1,0 +1,760 @@
+{
+  "split": "train",
+  "seed": 2026,
+  "n": 150,
+  "source_sha256": "7e2280dd6b93820a483cd381e52af1cc1276621efd35336cb444adab919553c3",
+  "dialogues": [
+    {
+      "index": 0,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 2,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 7,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 9,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 11,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 17,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 22,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 25,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 32,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 33,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 42,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 47,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 49,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 50,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 61,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 74,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 78,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 82,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 91,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 92,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 93,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 99,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 100,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 101,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 102,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 105,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 113,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 119,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 121,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 124,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 126,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 132,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 133,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 136,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 144,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 145,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 148,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 153,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 162,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 184,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 189,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 207,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 210,
+      "db_id": "mimic_iii",
+      "n_turns": 7
+    },
+    {
+      "index": 215,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 217,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 222,
+      "db_id": "mimic_iii",
+      "n_turns": 8
+    },
+    {
+      "index": 224,
+      "db_id": "mimic_iii",
+      "n_turns": 8
+    },
+    {
+      "index": 228,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 229,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 230,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 231,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 234,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 238,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 245,
+      "db_id": "mimic_iii",
+      "n_turns": 8
+    },
+    {
+      "index": 248,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 254,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 255,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 257,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 261,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 263,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 264,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 275,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 279,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 285,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 294,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 297,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 299,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 301,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 312,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 315,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 316,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 317,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 321,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 327,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 332,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 339,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 348,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 352,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 354,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 356,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 365,
+      "db_id": "mimic_iii",
+      "n_turns": 7
+    },
+    {
+      "index": 366,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 372,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 377,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 382,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 385,
+      "db_id": "mimic_iii",
+      "n_turns": 8
+    },
+    {
+      "index": 392,
+      "db_id": "mimic_iii",
+      "n_turns": 8
+    },
+    {
+      "index": 401,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 406,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 407,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 408,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 411,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 413,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 415,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 423,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 425,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 428,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 430,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 431,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 432,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 435,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 438,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 439,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 443,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 451,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 460,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 462,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 464,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 467,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 468,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 469,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 471,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 472,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 480,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 481,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 490,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 493,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 501,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 502,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 510,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 512,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 513,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 514,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 518,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 524,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 525,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 526,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 529,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 530,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 535,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 536,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 537,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 541,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 550,
+      "db_id": "mimic_iii",
+      "n_turns": 6
+    },
+    {
+      "index": 554,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 555,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 557,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 560,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 567,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 569,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 571,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 572,
+      "db_id": "mimic_iii",
+      "n_turns": 4
+    },
+    {
+      "index": 575,
+      "db_id": "mimic_iii",
+      "n_turns": 2
+    },
+    {
+      "index": 579,
+      "db_id": "mimic_iii",
+      "n_turns": 3
+    },
+    {
+      "index": 583,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 585,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 586,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 588,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 591,
+      "db_id": "mimic_iii",
+      "n_turns": 5
+    },
+    {
+      "index": 592,
+      "db_id": "mimic_iii",
+      "n_turns": 7
+    }
+  ],
+  "group": "ehrseqsql",
+  "criteria": "EHR-SeqSQL, partición aleatoria «test»: interacciones de 2 o más turnos con SQL ejecutable (seqsql); 150 elegidas con la semilla 2026 (005, R9). Exploratorio, sin veredicto."
+}

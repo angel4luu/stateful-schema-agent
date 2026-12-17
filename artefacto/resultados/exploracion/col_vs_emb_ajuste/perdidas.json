@@ -1,0 +1,102 @@
+{
+  "exec_errors_all_turns": {
+    "A": {
+      "no_such_column": 4,
+      "ok": 776
+    },
+    "B": {
+      "ambiguous": 1,
+      "no_such_column": 4,
+      "ok": 775
+    }
+  },
+  "lost": {
+    "agentic_reason_b": {
+      "first_ok": 17,
+      "no_change": 1
+    },
+    "error_b": {
+      "ok": 18
+    },
+    "error_b_subschema_incomplete": {},
+    "full_schema_fallback_b": {
+      "False": 18
+    },
+    "turn": {
+      "2": 4,
+      "3": 10,
+      "4": 4
+    },
+    "turns": {
+      "subschema_incomplete": 0,
+      "total": 18
+    }
+  },
+  "missing_tables_origin": {
+    "earlier_reference": 13,
+    "new_in_turn": 6
+  },
+  "posthoc": true,
+  "runs": {
+    "A": "20261203-201715_A-min-estado-emb_train_s2026",
+    "B": "20261203-234615_A-min-estado-col_train_s2026"
+  },
+  "t2": {
+    "all": {
+      "cells": {
+        "ambos_bien": 337,
+        "ambos_mal": 171,
+        "ganado": 29,
+        "perdido": 18
+      },
+      "diff_pp": 1.9819,
+      "ex_a_pct": 63.964,
+      "ex_b_pct": 65.9459,
+      "net": 11,
+      "turns": 555
+    },
+    "subschema_complete": {
+      "cells": {
+        "ambos_bien": 334,
+        "ambos_mal": 159,
+        "ganado": 29,
+        "perdido": 18
+      },
+      "diff_pp": 2.037,
+      "ex_a_pct": 65.1852,
+      "ex_b_pct": 67.2222,
+      "net": 11,
+      "turns": 540
+    },
+    "subschema_incomplete": {
+      "cells": {
+        "ambos_bien": 3,
+        "ambos_mal": 12,
+        "ganado": 0,
+        "perdido": 0
+      },
+      "diff_pp": 0.0,
+      "ex_a_pct": 20.0,
+      "ex_b_pct": 20.0,
+      "net": 0,
+      "turns": 15
+    }
+  },
+  "token_ratio": {
+    "ex": {
+      "diff_pp": 1.982,
+      "high_pp": 4.8388,
+      "level": 0.95,
+      "low_pp": -0.7326,
+      "n_dialogues": 225,
+      "se_pp": 1.448
+    },
+    "level": 0.95,
+    "n_dialogues": 225,
+    "ratio": 1.031422,
+    "ratio_high": 1.053398,
+    "ratio_low": 1.013182,
+    "ratio_se": 0.010211,
+    "reduction_pct": -3.1422
+  }
+}

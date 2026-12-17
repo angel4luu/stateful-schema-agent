@@ -1,0 +1,9 @@
+{# Titular: etiqueta, título y contenido opcional. `grid` solo en Ejecuciones y Nueva; `lg` solo en Ejecuciones. #}
+{% from "componentes/etiqueta.html" import etiqueta %}
+{% macro titular(titulo, tag=none, grid=false, lg=false, mono=false) %}
+<div class="ar-hero{% if grid %} ar-hero--grid{% endif %}{% if lg %} ar-hero--lg{% endif %}">
+  {% if tag %}{{ etiqueta(tag) }}{% endif %}
+  <h1{% if mono %} class="ar-hero-id"{% endif %}>{{ titulo }}</h1>
+  {{ caller() if caller else "" }}
+</div>
+{% endmacro %}

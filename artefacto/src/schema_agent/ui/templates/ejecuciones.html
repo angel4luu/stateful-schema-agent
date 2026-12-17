@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "componentes/titular.html" import titular %}
+{% from "componentes/boton.html" import boton %}
+{% from "componentes/pestanas.html" import pestanas %}
+{% block title %}Ejecuciones · Arnés{% endblock %}
+{% block content %}
+{% call titular("Ejecuciones", tag="Conjuntos de train · semilla 2026", grid=true, lg=true) %}
+  {{ boton("Nueva ejecución", href="/new" ~ ("?config=" ~ config if config else ""), disabled=(not has_key or lock)) }}
+{% endcall %}
+{% if not has_key %}<p class="ar-banner" role="status">Falta <span class="ar-mono">GEMINI_API_KEY</span> en el archivo <span class="ar-mono">.env</span> de la raíz del repositorio: se pueden revisar las ejecuciones, pero no lanzar nuevas.</p>{% endif %}
+{% if lock %}<p class="ar-banner" role="status">Ejecución en curso: <a class="ar-mono" href="/runs/{{ lock.run_id }}">{{ lock.run_id }}</a>. Solo se permite una a la vez.</p>{% endif %}
+<div class="ar-section">
+  {{ pestanas(tabs) }}
+  {% include "parciales/lista.html" %}
+</div>
+{% endblock %}

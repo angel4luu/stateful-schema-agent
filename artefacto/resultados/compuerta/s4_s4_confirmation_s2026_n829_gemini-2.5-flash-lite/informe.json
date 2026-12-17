@@ -1,0 +1,78 @@
+{
+  "criteria": [
+    {
+      "name": "token_ratio_high",
+      "op": "<",
+      "passed": true,
+      "threshold": 0.7,
+      "value": 0.395338
+    },
+    {
+      "name": "ex_t2_low_pp",
+      "op": ">",
+      "passed": false,
+      "threshold": -2.0,
+      "value": -3.279715
+    },
+    {
+      "name": "g1b_pct",
+      "op": ">=",
+      "passed": true,
+      "threshold": 95.0,
+      "value": 95.092759
+    },
+    {
+      "name": "provenance_pct",
+      "op": ">=",
+      "passed": true,
+      "threshold": 100.0,
+      "value": 100.0
+    }
+  ],
+  "data": {
+    "level": "n100",
+    "root": "datos_externos/sparc_ampliado/n100",
+    "tables_sha256": "d063ea1bc78323958d50f869a46dea03988d0c7a4f8534c463dc430335127056"
+  },
+  "level": "n100",
+  "model": "gemini-2.5-flash-lite",
+  "prereg": {
+    "commit": "aceb157daaffe2c265e5478016e73747d432387b",
+    "path": "artefacto/specs/005-esquemas-grandes/preregistro.md",
+    "sha256": "9060fa447e351a97d764fc9fd64d03c8f84efa7142cb1191bd6ebb5f7891131b"
+  },
+  "runs": {
+    "A-min": "20261202-230656_A-min_train_s2026",
+    "A-min-estado": "20261203-013051_A-min-estado_train_s2026"
+  },
+  "sample": {
+    "path": "s4_confirmation_s2026_n829.json",
+    "seed": 2026,
+    "sha256": "016d06cd6b59a3d827b735dbcaa509f6d2ee4b6b8d4957d3a7c00548bccf4bea",
+    "split": "train"
+  },
+  "thresholds": {
+    "delta_pp": 2.0,
+    "min_provenance_pct": 100.0,
+    "min_recall_pct": 95.0,
+    "min_reduction": 0.3
+  },
+  "token_ratio": {
+    "ex": {
+      "diff_pp": -1.3142,
+      "high_pp": 0.6571,
+      "level": 0.95,
+      "low_pp": -3.2797,
+      "n_dialogues": 829,
+      "se_pp": 0.9846
+    },
+    "level": 0.95,
+    "n_dialogues": 829,
+    "ratio": 0.388617,
+    "ratio_high": 0.395338,
+    "ratio_low": 0.382608,
+    "ratio_se": 0.003237,
+    "reduction_pct": 61.1383
+  },
+  "verdict": "fail"
+}

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Diálogo · final</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.t{font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.5}
+.t .mono{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+.t a{color:inherit;text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:3px;text-decoration-thickness:1px}
+.t .plain{text-decoration:none}
+.t button:focus-visible,.t a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.t hr{border:0;border-top:1px solid var(--line);margin:0}
+.t .btn-o{display:inline-flex;align-items:center;gap:18px;min-height:38px;padding:0 14px;border:1px solid var(--line-strong);text-decoration:none;font-size:13px;white-space:nowrap}
+.t .lbl{font-size:12px;color:var(--muted);letter-spacing:0.08em}
+.t a:hover{text-decoration-color:var(--accent)}
+.t .btn-o:hover{border-color:var(--accent)}
+.t .arr{color:var(--accent)}
+.s-blush{--bg:#FFFFFF;--tint:#FCF7F9;--line:#F1E7EB;--line-strong:#DCC9D1;--grid:#F3E6EB;--ink:#1E1A1C;--muted:#7A6F75;--accent:#B0607C;--ok:#3E6A94;--bad:#A35924;--warn:#8A6A1E}
+.s-blush.dark{--bg:#141113;--tint:#1C171A;--line:#2C2529;--line-strong:#4A3E44;--grid:#2A2025;--ink:#F2ECEF;--muted:#A89BA1;--accent:#E2A3B9;--ok:#93BCE3;--bad:#E8A97E;--warn:#E0C47A}
+.s-lavanda{--bg:#FFFFFF;--tint:#F9F7FC;--line:#EBE7F3;--line-strong:#D0C8DF;--grid:#ECE7F6;--ink:#1C1B21;--muted:#736E7F;--accent:#7D68B0;--ok:#3E6A94;--bad:#A35924;--warn:#8A6A1E}
+.s-lavanda.dark{--bg:#121117;--tint:#1A1820;--line:#2A2733;--line-strong:#443F52;--grid:#262236;--ink:#EEECF4;--muted:#A39EB2;--accent:#BDAEEA;--ok:#93BCE3;--bad:#E8A97E;--warn:#E0C47A}
+.s-malvagris{--bg:#FFFFFF;--tint:#FAF7FA;--line:#EEE8ED;--line-strong:#D5CAD3;--grid:#EFE6EE;--ink:#1C1A1C;--muted:#766E75;--accent:#82667E;--ok:#3E6A94;--bad:#A35924;--warn:#8A6A1E}
+.s-malvagris.dark{--bg:#131213;--tint:#1B191B;--line:#2B272A;--line-strong:#463F45;--grid:#28222A;--ink:#EFEBEE;--muted:#A69DA4;--accent:#CDB2C8;--ok:#93BCE3;--bad:#E8A97E;--warn:#E0C47A}
+.s-rosaniebla{--bg:#FFFFFF;--tint:#FBF8F8;--line:#EFE9E9;--line-strong:#D9CECF;--grid:#F1E9EA;--ink:#1F1B1C;--muted:#78706F;--accent:#9C7480;--ok:#3E6A94;--bad:#A35924;--warn:#8A6A1E}
+.s-rosaniebla.dark{--bg:#141212;--tint:#1C1919;--line:#2C2727;--line-strong:#4A4142;--grid:#2A2324;--ink:#F1ECEC;--muted:#A89E9E;--accent:#D7AFB9;--ok:#93BCE3;--bad:#E8A97E;--warn:#E0C47A}
+.s-malvagris{--ok-soft:#EBF1F7;--bad-soft:#F8EEE6;--warn-soft:#F6F0E0}
+.s-malvagris.dark{--ok-soft:#1B2633;--bad-soft:#33241B;--warn-soft:#2E2817}
+.t .code{display:block;padding:12px 14px;background:var(--tint);border:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:12px;line-height:1.6;white-space:normal}
+.t .field{display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--muted)}
+.t .field select,.t .field input[type=number]{font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:0;border-bottom:1px solid var(--line-strong);padding:8px 0;border-radius:0}
+.t .field select:focus,.t .field input:focus{outline:none;border-bottom-color:var(--accent)}
+</style>
+</helmet>
+<div class="{{themeClass}}" style="min-height: 1200px; box-sizing: border-box; padding: 0 0 0; display: flex; flex-direction: column; align-items: center; gap: 32px">
+  <header style="display: flex; flex-direction: column; align-items: center; gap: 20px; padding-top: 28px; width: 100%; max-width: 900px; box-sizing: border-box">
+    <div style="display: flex; align-items: center; gap: 10px"><span title="Logo provisional" aria-hidden="true" style="display: inline-block; width: 18px; height: 18px; border: 1px dashed var(--accent); border-radius: 50%"></span><span style="font-size: 22px; letter-spacing: 0.16em">ARNÉS</span></div>
+    <nav aria-label="Principal" style="width: 100%; max-width: 720px; display: flex; justify-content: space-between; align-items: center; font-size: 13px"><span style="font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 6px">Ejecuciones</span><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong)"></span><a class="plain" href="F4-Nueva.dc.html">Nueva ejecución</a><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong)"></span><a class="plain" href="#">Componentes</a></nav>
+  </header>
+  <main style="width: 100%; max-width: 900px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<a class="plain" href="F2-Detalle.dc.html" style="align-self: center; font-size: 13px; color: var(--muted)">← P · [2026-11-30_P_train_s2026]</a>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 12px 24px 32px; text-align: center; border-bottom: 1px solid var(--line)"><span style="padding: 2px 10px; border: 1px solid var(--accent); border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--bg)">Base [db_1] · 4 turnos</span><h1 style="margin: 0; padding: 0 12px; font-size: 60px; line-height: 0.95; font-weight: 500; letter-spacing: -0.035em; background: var(--bg)">DIÁLOGO #[412]</h1><span style="font-size: 13px; color: var(--muted); padding: 0 10px; background: var(--bg)">IM <strong style="color: var(--bad)">✗</strong> · el historial de cada turno usa el SQL producido, nunca el de referencia</span><span style="display: flex; gap: 12px"><a class="btn-o" href="F3-Dialogo.dc.html" style="background: var(--bg)">← Anterior</a><a class="btn-o" href="F3-Dialogo.dc.html" style="background: var(--bg)">Siguiente →</a></span></div>
+<div style="display: flex; justify-content: center; gap: 24px; font-size: 12px; color: var(--muted)"><span style="display: inline-flex; align-items: center; gap: 6px"><span class="mono" aria-hidden="true" style="padding: 0 4px; background: var(--bad-soft); color: var(--bad)">abc</span>solo en el SQL producido</span><span style="display: inline-flex; align-items: center; gap: 6px"><span class="mono" aria-hidden="true" style="padding: 0 4px; background: var(--ok-soft); color: var(--ok)">abc</span>solo en el de referencia</span></div>
+<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column">
+      <sc-for list="{{turns}}" as="t" hint-placeholder-count="3">
+        <li style="{{t.rowStyle}}">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 24px">
+            <div style="display: flex; align-items: flex-start; gap: 14px"><span class="mono" style="flex: none; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; font-size: 11px; border: 1px solid var(--accent); color: var(--accent)">{{t.n}}</span><p style="margin: 2px 0 0; font-size: 16px">{{t.question}}</p></div>
+            <div style="display: flex; gap: 14px; font-size: 13px; white-space: nowrap"><span>QM <strong style="{{t.qmStyle}}">{{t.qm}}</strong></span><span>EX <strong style="{{t.exStyle}}">{{t.ex}}</strong></span></div>
+          </div>
+          <div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px">
+            <div style="display: flex; flex-direction: column; gap: 6px"><span class="lbl">SQL PRODUCIDO</span><code class="code"><sc-for list="{{t.predTokens}}" as="k" hint-placeholder-count="6"><span style="{{k.style}}">{{k.text}}</span> </sc-for></code></div>
+            <div style="display: flex; flex-direction: column; gap: 6px"><span class="lbl">SQL DE REFERENCIA</span><code class="code"><sc-for list="{{t.goldTokens}}" as="k" hint-placeholder-count="6"><span style="{{k.style}}">{{k.text}}</span> </sc-for></code></div>
+          </div>
+          <div style="display: flex; justify-content: space-between; gap: 16px; font-size: 12px"><span style="{{t.resultStyle}}">{{t.result}}</span><span class="mono" style="color: var(--muted)">{{t.usage}}</span></div>
+        </li>
+      </sc-for>
+    </ol>
+<div style="text-align: center"><span style="font-size: 12px; color: var(--muted)">Preguntas y SQL de ejemplo para la maqueta.</span></div>
+  </main>
+  <footer style="align-self: stretch; margin-top: auto; display: flex; justify-content: space-between; padding: 14px 40px; border-top: 1px solid var(--line); background: var(--tint); font-size: 12px; color: var(--muted)"><span class="mono">127.0.0.1:8000</span><span>Tesis · Hito 2</span></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark": {"editor": "boolean", "default": false}, "$preview": {"width": 1280, "height": 1200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const dark = this.props.dark ?? false;
+    const toks = (a, b, kind) => { const other = b.split(' '); return a.split(' ').map((w) => { const diff = other.indexOf(w) < 0; const c = kind === 'pred' ? 'bad' : 'ok'; return { text: w, style: diff ? 'padding: 0 3px; background: var(--' + c + '-soft); color: var(--' + c + ')' : '' }; }); };
+    const mark = (ok) => 'font-weight: 600; color: ' + (ok ? 'var(--ok)' : 'var(--bad)');
+    const turn = (n, q, pred, gold, qm, ex, result, err, usage) => ({
+      n: n, question: q, qm: qm ? '✓' : '✗', ex: ex ? '✓' : '✗', qmStyle: mark(qm), exStyle: mark(ex),
+      predTokens: toks(pred, gold, 'pred'), goldTokens: toks(gold, pred, 'gold'), result: result, usage: usage,
+      resultStyle: err ? 'color: var(--bad)' : 'color: var(--muted)',
+      rowStyle: 'display: flex; flex-direction: column; gap: 14px; padding: 22px 0 22px ' + (qm && ex ? '0' : '18px') + '; border-bottom: 1px solid var(--line); border-left: ' + (qm && ex ? '0' : '2px solid var(--bad)')
+    });
+    return {
+      themeClass: 't s-malvagris' + (dark ? ' dark' : ''),
+      turns: [
+        turn('01', 'What are the names of all singers?', 'SELECT name FROM singer', 'SELECT name FROM singer', true, true, '[6] filas · [0,01] s', false, '[1.240] in · [38] out · [0,9] s · [0,0003] USD'),
+        turn('02', 'Which of them are from France?', "SELECT name FROM singer WHERE country = 'France'", "SELECT name FROM singer WHERE country = 'France'", true, true, '[2] filas · [0,01] s', false, '[1.262] in · [45] out · [1,1] s · [0,0003] USD'),
+        turn('03', 'How many concerts did each of them sing in?', "SELECT name , count(*) FROM singer WHERE country = 'France' GROUP BY name", "SELECT T1.name , count(*) FROM singer AS T1 JOIN singer_in_concert AS T2 ON T1.singer_id = T2.singer_id WHERE T1.country = 'France' GROUP BY T1.name", false, false, 'Resultado distinto al de referencia', true, '[1.290] in · [51] out · [1,0] s · [0,0003] USD')
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

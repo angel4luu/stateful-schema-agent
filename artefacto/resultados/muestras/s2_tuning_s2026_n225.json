@@ -1,0 +1,1135 @@
+{
+  "split": "train",
+  "seed": 2026,
+  "n": 225,
+  "source_sha256": "788ec4e721a67cc496577b68a10f855873cf4580b576fb90a9c3006be011a8a8",
+  "dialogues": [
+    {
+      "index": 1803,
+      "db_id": "products_for_hire",
+      "n_turns": 5
+    },
+    {
+      "index": 2530,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2611,
+      "db_id": "csu_1",
+      "n_turns": 4
+    },
+    {
+      "index": 969,
+      "db_id": "company_1",
+      "n_turns": 4
+    },
+    {
+      "index": 560,
+      "db_id": "program_share",
+      "n_turns": 4
+    },
+    {
+      "index": 1742,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1407,
+      "db_id": "school_finance",
+      "n_turns": 4
+    },
+    {
+      "index": 1057,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2089,
+      "db_id": "architecture",
+      "n_turns": 4
+    },
+    {
+      "index": 2117,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 1804,
+      "db_id": "products_for_hire",
+      "n_turns": 4
+    },
+    {
+      "index": 2547,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2615,
+      "db_id": "csu_1",
+      "n_turns": 4
+    },
+    {
+      "index": 556,
+      "db_id": "program_share",
+      "n_turns": 4
+    },
+    {
+      "index": 1739,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1412,
+      "db_id": "school_finance",
+      "n_turns": 4
+    },
+    {
+      "index": 1063,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2097,
+      "db_id": "architecture",
+      "n_turns": 4
+    },
+    {
+      "index": 2116,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 1794,
+      "db_id": "products_for_hire",
+      "n_turns": 4
+    },
+    {
+      "index": 2525,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2607,
+      "db_id": "csu_1",
+      "n_turns": 4
+    },
+    {
+      "index": 559,
+      "db_id": "program_share",
+      "n_turns": 4
+    },
+    {
+      "index": 1747,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1410,
+      "db_id": "school_finance",
+      "n_turns": 4
+    },
+    {
+      "index": 1065,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2096,
+      "db_id": "architecture",
+      "n_turns": 4
+    },
+    {
+      "index": 2121,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 1801,
+      "db_id": "products_for_hire",
+      "n_turns": 4
+    },
+    {
+      "index": 2529,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2612,
+      "db_id": "csu_1",
+      "n_turns": 4
+    },
+    {
+      "index": 561,
+      "db_id": "program_share",
+      "n_turns": 4
+    },
+    {
+      "index": 1741,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1411,
+      "db_id": "school_finance",
+      "n_turns": 4
+    },
+    {
+      "index": 1062,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2092,
+      "db_id": "architecture",
+      "n_turns": 4
+    },
+    {
+      "index": 2122,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 1795,
+      "db_id": "products_for_hire",
+      "n_turns": 4
+    },
+    {
+      "index": 2510,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2601,
+      "db_id": "csu_1",
+      "n_turns": 5
+    },
+    {
+      "index": 1743,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1403,
+      "db_id": "school_finance",
+      "n_turns": 4
+    },
+    {
+      "index": 1060,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2091,
+      "db_id": "architecture",
+      "n_turns": 4
+    },
+    {
+      "index": 2126,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 1792,
+      "db_id": "products_for_hire",
+      "n_turns": 4
+    },
+    {
+      "index": 2544,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2613,
+      "db_id": "csu_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1740,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1058,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2120,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 1802,
+      "db_id": "products_for_hire",
+      "n_turns": 4
+    },
+    {
+      "index": 2538,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2614,
+      "db_id": "csu_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1748,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1061,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2123,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 1800,
+      "db_id": "products_for_hire",
+      "n_turns": 4
+    },
+    {
+      "index": 2522,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1738,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1059,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2119,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 1793,
+      "db_id": "products_for_hire",
+      "n_turns": 4
+    },
+    {
+      "index": 2516,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1744,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 1064,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 2124,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2548,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1749,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 2129,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2521,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1746,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 2127,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2508,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1745,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 2118,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2513,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2128,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2515,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2131,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2512,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2125,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2520,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2130,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2507,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2543,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2511,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2524,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2534,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2517,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2539,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2528,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2540,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2518,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2545,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2509,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2533,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2550,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2536,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2537,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2549,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2535,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2527,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1497,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 1805,
+      "db_id": "products_for_hire",
+      "n_turns": 3
+    },
+    {
+      "index": 2526,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2600,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 653,
+      "db_id": "book_2",
+      "n_turns": 3
+    },
+    {
+      "index": 557,
+      "db_id": "program_share",
+      "n_turns": 3
+    },
+    {
+      "index": 458,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1450,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1402,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1341,
+      "db_id": "assets_maintenance",
+      "n_turns": 3
+    },
+    {
+      "index": 2094,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1810,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1494,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 1797,
+      "db_id": "products_for_hire",
+      "n_turns": 3
+    },
+    {
+      "index": 2523,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2608,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 648,
+      "db_id": "book_2",
+      "n_turns": 3
+    },
+    {
+      "index": 562,
+      "db_id": "program_share",
+      "n_turns": 3
+    },
+    {
+      "index": 442,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1448,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1406,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1342,
+      "db_id": "assets_maintenance",
+      "n_turns": 3
+    },
+    {
+      "index": 1394,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1807,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1491,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 1796,
+      "db_id": "products_for_hire",
+      "n_turns": 3
+    },
+    {
+      "index": 2532,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2617,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 655,
+      "db_id": "book_2",
+      "n_turns": 3
+    },
+    {
+      "index": 558,
+      "db_id": "program_share",
+      "n_turns": 3
+    },
+    {
+      "index": 459,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1446,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1404,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1338,
+      "db_id": "assets_maintenance",
+      "n_turns": 3
+    },
+    {
+      "index": 1387,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1806,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1493,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 1798,
+      "db_id": "products_for_hire",
+      "n_turns": 3
+    },
+    {
+      "index": 2519,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2606,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 652,
+      "db_id": "book_2",
+      "n_turns": 3
+    },
+    {
+      "index": 434,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1452,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1409,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1323,
+      "db_id": "assets_maintenance",
+      "n_turns": 3
+    },
+    {
+      "index": 1386,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1812,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1506,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2514,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2603,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 647,
+      "db_id": "book_2",
+      "n_turns": 3
+    },
+    {
+      "index": 448,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1454,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1397,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 2093,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1809,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1496,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2546,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2618,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 654,
+      "db_id": "book_2",
+      "n_turns": 3
+    },
+    {
+      "index": 447,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1456,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1401,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1389,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1808,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1504,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2531,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2610,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 650,
+      "db_id": "book_2",
+      "n_turns": 3
+    },
+    {
+      "index": 445,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1455,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1400,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1392,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1815,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1499,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2542,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2605,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 651,
+      "db_id": "book_2",
+      "n_turns": 3
+    },
+    {
+      "index": 443,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1449,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1399,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1393,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1811,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1509,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2541,
+      "db_id": "store_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2616,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 451,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1447,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1395,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1381,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1813,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1498,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2619,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 446,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1451,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1396,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1380,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1814,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 1500,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2602,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 456,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1453,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1408,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1388,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1505,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2604,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 461,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1398,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1385,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1501,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2609,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 460,
+      "db_id": "college_3",
+      "n_turns": 3
+    },
+    {
+      "index": 1405,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1390,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1508,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 1383,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1507,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2098,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1510,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 2090,
+      "db_id": "architecture",
+      "n_turns": 3
+    },
+    {
+      "index": 1503,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 1495,
+      "db_id": "storm_record",
+      "n_turns": 3
+    }
+  ],
+  "group": "tuning",
+  "criteria": "Diálogos de train de las bases del grupo, por rondas sobre las bases en el orden barajado con la semilla: un diálogo por base y ronda, primero los de 4 o más turnos y después los de 3 (R6)."
+}

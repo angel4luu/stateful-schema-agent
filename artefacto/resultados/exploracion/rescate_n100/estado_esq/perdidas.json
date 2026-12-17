@@ -1,0 +1,111 @@
+{
+  "exec_errors_all_turns": {
+    "A": {
+      "no_such_column": 2,
+      "no_such_table": 2,
+      "ok": 2655
+    },
+    "B": {
+      "no_such_column": 4,
+      "no_such_table": 2,
+      "ok": 2653
+    }
+  },
+  "lost": {
+    "agentic_reason_b": {
+      "corrected": 1,
+      "first_ok": 77,
+      "kept_first_corrected_empty": 1,
+      "kept_first_corrected_unparsable": 1,
+      "no_change": 15
+    },
+    "error_b": {
+      "no_such_column": 1,
+      "ok": 94
+    },
+    "error_b_subschema_incomplete": {
+      "no_such_column": 1,
+      "ok": 7
+    },
+    "full_schema_fallback_b": {
+      "False": 95
+    },
+    "turn": {
+      "2": 29,
+      "3": 45,
+      "4": 20,
+      "5": 1
+    },
+    "turns": {
+      "subschema_incomplete": 8,
+      "total": 95
+    }
+  },
+  "missing_tables_origin": {
+    "earlier_reference": 33,
+    "new_in_turn": 23
+  },
+  "posthoc": true,
+  "runs": {
+    "A": "20261203-103152_A-min_train_s2026",
+    "B": "20261203-125728_A-min-estado-esq_train_s2026"
+  },
+  "t2": {
+    "all": {
+      "cells": {
+        "ambos_bien": 1085,
+        "ambos_mal": 576,
+        "ganado": 88,
+        "perdido": 95
+      },
+      "diff_pp": -0.3796,
+      "ex_a_pct": 63.9913,
+      "ex_b_pct": 63.6117,
+      "net": -7,
+      "turns": 1844
+    },
+    "subschema_complete": {
+      "cells": {
+        "ambos_bien": 1066,
+        "ambos_mal": 552,
+        "ganado": 87,
+        "perdido": 87
+      },
+      "diff_pp": 0.0,
+      "ex_a_pct": 64.3415,
+      "ex_b_pct": 64.3415,
+      "net": 0,
+      "turns": 1792
+    },
+    "subschema_incomplete": {
+      "cells": {
+        "ambos_bien": 19,
+        "ambos_mal": 24,
+        "ganado": 1,
+        "perdido": 8
+      },
+      "diff_pp": -13.4616,
+      "ex_a_pct": 51.9231,
+      "ex_b_pct": 38.4615,
+      "net": -7,
+      "turns": 52
+    }
+  },
+  "token_ratio": {
+    "ex": {
+      "diff_pp": -0.3796,
+      "high_pp": 1.3087,
+      "level": 0.95,
+      "low_pp": -2.1037,
+      "n_dialogues": 815,
+      "se_pp": 0.8767
+    },
+    "level": 0.95,
+    "n_dialogues": 815,
+    "ratio": 0.417211,
+    "ratio_high": 0.427304,
+    "ratio_low": 0.407419,
+    "ratio_se": 0.005094,
+    "reduction_pct": 58.2789
+  }
+}

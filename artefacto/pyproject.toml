@@ -1,0 +1,88 @@
+[project]
+name = "schema-agent"
+version = "0.1.0"
+description = "Arnés de evaluación multiturno (SParC) y configuraciones del agente con estado explícito del esquema"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "google-genai",
+    "nltk",
+    "sqlparse",
+    "tqdm",
+    "python-dotenv",
+    "fastapi",
+    "uvicorn",
+    "jinja2",
+    "python-multipart",
+    "sqlglot>=30.36.0",
+    "langgraph>=1.2.25",
+]
+
+[project.scripts]
+arnes = "schema_agent.cli:main"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pillow>=13.0.0",
+    "pytest",
+    "pytest-playwright",
+    "ruff>=0.17.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/schema_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "e2e: pruebas de extremo a extremo de la interfaz con Playwright (uv run pytest -m e2e)",
+]
+addopts = "-m 'not e2e'"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests"]
+# Código oficial de evaluación (test-suite-sql-eval, commit fijado): no se modifica.
+extend-exclude = ["vendor"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF", "BLE", "PIE", "PLW"]
+# Texto en español (rayas, comillas angulares) en cadenas, docstrings y comentarios.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["schema_agent", "tests", "fixtures"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+mypy_path = "src"
+explicit_package_bases = true
+# Solo se informan los errores de los archivos de `files`; el código de S1 que importan se analiza sin informar.
+follow_imports = "silent"
+files = [
+    "src/schema_agent/data/schema.py",
+    "src/schema_agent/data/groups.py",
+    "src/schema_agent/state",
+    "src/schema_agent/inherit",
+    "src/schema_agent/fewshot",
+    "src/schema_agent/context",
+    "src/schema_agent/gate",
+    "src/schema_agent/agentic",
+    "src/schema_agent/factorial",
+    "src/schema_agent/scale",
+    "src/schema_agent/posthoc",
+    "src/schema_agent/external",
+]

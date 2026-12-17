@@ -1,0 +1,10 @@
+compuerta: failed (falla: G2)
+  G1(a) 100.00 % (umbral 100 %) · superado
+  G1(b) 99.47 % (1116/1122; umbral 95 %) · superado
+  G2 EX t≥2 C-min − A0 = +2.04 pp [-0.27, +4.31] (63.33 % frente a 61.29 %; umbral +3 pp y sin 0) · NO superado
+  G3 IM +4.95 pp; grupos 2: +1.65, 3: +1.65, ≥4: +2.74 · superado
+  G4 coste/turno C-min 0.000067 · B2-min 0.000076 · A0 0.000065 USD (+3.25 % frente a A0) · superado
+  procedencia del estado 100.00 % (2986/2986 turnos de B2-min y C-min)
+  secundario B2-min − A0: EX +0.89 pp [-1.33, +3.11]
+  secundario C-min − B2-min: EX +1.15 pp [-0.09, +2.47]
+  secundario B2-min − B1-min: EX -0.62 pp [-2.13, +0.88]

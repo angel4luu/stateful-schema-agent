@@ -1,0 +1,78 @@
+{
+  "embed": {
+    "dimensions": 768,
+    "model": "gemini-embedding-001",
+    "query": "question",
+    "texts_sent": 513,
+    "usd_upper": 0.001975
+  },
+  "posthoc": true,
+  "run": "20261202-175417_A-min-estado_train_s2026",
+  "variants": {
+    "1:3": {
+      "incomplete": 14,
+      "incomplete_turns": [
+        [
+          1059,
+          2
+        ],
+        [
+          1060,
+          2
+        ],
+        [
+          1452,
+          2
+        ],
+        [
+          1456,
+          2
+        ],
+        [
+          1510,
+          3
+        ],
+        [
+          1741,
+          3
+        ],
+        [
+          1748,
+          3
+        ],
+        [
+          2123,
+          3
+        ],
+        [
+          2124,
+          3
+        ],
+        [
+          2124,
+          4
+        ],
+        [
+          2125,
+          2
+        ],
+        [
+          2512,
+          2
+        ],
+        [
+          2542,
+          2
+        ],
+        [
+          2542,
+          3
+        ]
+      ],
+      "prompt_chars_per_turn": 9327.8,
+      "recall_pct": 97.4775,
+      "tables_per_turn": 3.3744,
+      "turns": 555
+    }
+  }
+}

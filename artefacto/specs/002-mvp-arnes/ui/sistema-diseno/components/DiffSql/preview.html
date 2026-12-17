@@ -1,0 +1,12 @@
+<!-- @dsCard group="Datos" height=170 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>DiffSql</title>
+<style>body{margin:0;padding:20px;background:var(--bg)}</style></head>
+<body class="ar">
+<div class="ar-turn--bad" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 6px"><span class="ar-label">SQL producido</span><code class="ar-code">SELECT <span class="ar-diff-pred">name</span> , count(*) FROM singer WHERE <span class="ar-diff-pred">country</span> = 'France'</code></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><span class="ar-label">SQL de referencia</span><code class="ar-code">SELECT <span class="ar-diff-gold">T1.name</span> , count(*) FROM singer <span class="ar-diff-gold">AS T1 JOIN singer_in_concert</span> WHERE <span class="ar-diff-gold">T1.country</span> = 'France'</code></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "behavior_checks": true,
+  "command": ".venv/bin/python resultados/exploracion/cierre_mvp/codex/arreglos.py --verify",
+  "json_identical": true,
+  "json_sha256": "1a677075945714cea146b412d191cb2b1ceac27ab9d699325b9262a34a40672f",
+  "limit_seconds": 600,
+  "markdown_identical": true,
+  "no_absolute_paths": true,
+  "ruff_check": true,
+  "ruff_format": true,
+  "script_sha256": "a2cf97f1925822d3118b85c6c9c1f53bd8b2bfa6eec202fb19accbe4c9a15b54",
+  "seconds": [
+    165.720858,
+    156.489024
+  ],
+  "under_limit": true
+}

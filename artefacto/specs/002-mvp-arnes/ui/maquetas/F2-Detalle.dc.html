@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Detalle · final</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Hanken+Grotesk:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+.t{font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:14px;line-height:1.5}
+.t .mono{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+.t a{color:inherit;text-decoration:underline;text-decoration-color:var(--line-strong);text-underline-offset:3px;text-decoration-thickness:1px}
+.t .plain{text-decoration:none}
+.t button:focus-visible,.t a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.t hr{border:0;border-top:1px solid var(--line);margin:0}
+.t .btn-o{display:inline-flex;align-items:center;gap:18px;min-height:38px;padding:0 14px;border:1px solid var(--line-strong);text-decoration:none;font-size:13px;white-space:nowrap}
+.t .lbl{font-size:12px;color:var(--muted);letter-spacing:0.08em}
+.t a:hover{text-decoration-color:var(--accent)}
+.t .btn-o:hover{border-color:var(--accent)}
+.t .arr{color:var(--accent)}
+.s-blush{--bg:#FFFFFF;--tint:#FCF7F9;--line:#F1E7EB;--line-strong:#DCC9D1;--grid:#F3E6EB;--ink:#1E1A1C;--muted:#7A6F75;--accent:#B0607C;--ok:#3E6A94;--bad:#A35924;--warn:#8A6A1E}
+.s-blush.dark{--bg:#141113;--tint:#1C171A;--line:#2C2529;--line-strong:#4A3E44;--grid:#2A2025;--ink:#F2ECEF;--muted:#A89BA1;--accent:#E2A3B9;--ok:#93BCE3;--bad:#E8A97E;--warn:#E0C47A}
+.s-lavanda{--bg:#FFFFFF;--tint:#F9F7FC;--line:#EBE7F3;--line-strong:#D0C8DF;--grid:#ECE7F6;--ink:#1C1B21;--muted:#736E7F;--accent:#7D68B0;--ok:#3E6A94;--bad:#A35924;--warn:#8A6A1E}
+.s-lavanda.dark{--bg:#121117;--tint:#1A1820;--line:#2A2733;--line-strong:#443F52;--grid:#262236;--ink:#EEECF4;--muted:#A39EB2;--accent:#BDAEEA;--ok:#93BCE3;--bad:#E8A97E;--warn:#E0C47A}
+.s-malvagris{--bg:#FFFFFF;--tint:#FAF7FA;--line:#EEE8ED;--line-strong:#D5CAD3;--grid:#EFE6EE;--ink:#1C1A1C;--muted:#766E75;--accent:#82667E;--ok:#3E6A94;--bad:#A35924;--warn:#8A6A1E}
+.s-malvagris.dark{--bg:#131213;--tint:#1B191B;--line:#2B272A;--line-strong:#463F45;--grid:#28222A;--ink:#EFEBEE;--muted:#A69DA4;--accent:#CDB2C8;--ok:#93BCE3;--bad:#E8A97E;--warn:#E0C47A}
+.s-rosaniebla{--bg:#FFFFFF;--tint:#FBF8F8;--line:#EFE9E9;--line-strong:#D9CECF;--grid:#F1E9EA;--ink:#1F1B1C;--muted:#78706F;--accent:#9C7480;--ok:#3E6A94;--bad:#A35924;--warn:#8A6A1E}
+.s-rosaniebla.dark{--bg:#141212;--tint:#1C1919;--line:#2C2727;--line-strong:#4A4142;--grid:#2A2324;--ink:#F1ECEC;--muted:#A89E9E;--accent:#D7AFB9;--ok:#93BCE3;--bad:#E8A97E;--warn:#E0C47A}
+.s-malvagris{--ok-soft:#EBF1F7;--bad-soft:#F8EEE6;--warn-soft:#F6F0E0}
+.s-malvagris.dark{--ok-soft:#1B2633;--bad-soft:#33241B;--warn-soft:#2E2817}
+.t .code{display:block;padding:12px 14px;background:var(--tint);border:1px solid var(--line);font-family:"IBM Plex Mono",monospace;font-size:12px;line-height:1.6;white-space:normal}
+.t .field{display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--muted)}
+.t .field select,.t .field input[type=number]{font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:0;border-bottom:1px solid var(--line-strong);padding:8px 0;border-radius:0}
+.t .field select:focus,.t .field input:focus{outline:none;border-bottom-color:var(--accent)}
+</style>
+</helmet>
+<div class="{{themeClass}}" style="min-height: 1400px; box-sizing: border-box; padding: 0 0 0; display: flex; flex-direction: column; align-items: center; gap: 32px">
+  <header style="display: flex; flex-direction: column; align-items: center; gap: 20px; padding-top: 28px; width: 100%; max-width: 900px; box-sizing: border-box">
+    <div style="display: flex; align-items: center; gap: 10px"><span title="Logo provisional" aria-hidden="true" style="display: inline-block; width: 18px; height: 18px; border: 1px dashed var(--accent); border-radius: 50%"></span><span style="font-size: 22px; letter-spacing: 0.16em">ARNÉS</span></div>
+    <nav aria-label="Principal" style="width: 100%; max-width: 720px; display: flex; justify-content: space-between; align-items: center; font-size: 13px"><span style="font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 6px">Ejecuciones</span><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong)"></span><a class="plain" href="F4-Nueva.dc.html">Nueva ejecución</a><span aria-hidden="true" style="width: 5px; height: 5px; border-radius: 50%; background: var(--line-strong)"></span><a class="plain" href="#">Componentes</a></nav>
+  </header>
+  <main style="width: 100%; max-width: 900px; box-sizing: border-box; display: flex; flex-direction: column; gap: 32px">
+<a class="plain" href="F1-Ejecuciones.dc.html" style="align-self: center; font-size: 13px; color: var(--muted)">← Ejecuciones</a>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 12px 24px 32px; text-align: center; border-bottom: 1px solid var(--line)"><span style="padding: 2px 10px; border: 1px solid var(--accent); border-radius: 999px; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--bg)">P · train · semilla 2026</span><h1 class="mono" style="margin: 0; padding: 0 10px; font-size: 30px; font-weight: 500; letter-spacing: -0.02em; background: var(--bg)">[2026-12-02_P_train_s2026]</h1><span style="display: flex; align-items: center; gap: 8px; padding: 0 10px; background: var(--bg)"><span style="{{stateDot}}"></span>{{stateLabel}}</span><span style="font-size: 12px; color: var(--muted); padding: 0 10px; background: var(--bg)">20 diálogos · <span class="mono">[modelo]</span> · temperatura 0 · iniciada [02/12/2026 10:14]</span></div>
+<sc-if value="{{running}}" hint-placeholder-val="{{ true }}"><section aria-label="Avance" style="display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; justify-content: space-between; font-size: 13px"><span>En curso · se actualiza cada 2 s</span><span class="mono">turnos [23] / [61] · [0,04] / [0,50] USD</span></div>
+      <div aria-hidden="true" style="height: 2px; background: var(--line)"><div style="width: 38%; height: 2px; background: var(--accent)"></div></div>
+    </section></sc-if>
+<sc-if value="{{stopped}}" hint-placeholder-val="{{ false }}"><section aria-label="Ejecución detenida" style="display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; padding: 20px 24px; background: var(--tint); border-left: 2px solid var(--warn)">
+      <div style="display: flex; flex-direction: column; gap: 4px; max-width: 52ch"><strong style="font-weight: 600">Detenida por límite de coste</strong><span style="font-size: 13px; color: var(--muted)">Gastado [0,10] de [0,10] USD · [27] de [61] turnos. Reanudar continúa en el turno siguiente, sin repetir llamadas.</span></div>
+      <div style="display: flex; align-items: flex-end; gap: 16px"><label class="field" for="newlimit">Nuevo límite (USD)<input id="newlimit" type="number" min="0" step="0.01" value="0.50" style="width: 110px"></label><button type="button" class="btn-o" style="background: var(--bg); font: inherit; font-size: 13px; cursor: pointer">Reanudar <span class="arr" aria-hidden="true">↗</span></button></div>
+    </section></sc-if>
+<section aria-label="Métricas" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 20px 0; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong)"><div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0 8px"><span class="lbl">IM · PRINCIPAL</span><span style="font-size: 32px; letter-spacing: -0.03em">[xx,x %]</span><span style="font-size: 12px; color: var(--muted); text-align: center">[n] de 20 diálogos</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0 8px; border-left: 1px solid var(--line)"><span class="lbl">QM</span><span style="font-size: 32px; letter-spacing: -0.03em">[xx,x %]</span><span style="font-size: 12px; color: var(--muted); text-align: center">[n] de [61] turnos</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0 8px; border-left: 1px solid var(--line)"><span class="lbl">EX</span><span style="font-size: 32px; letter-spacing: -0.03em">[xx,x %]</span><span style="font-size: 12px; color: var(--muted); text-align: center">[n] de [61] turnos</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 0 8px; border-left: 1px solid var(--line)"><span class="lbl">COSTE REAL</span><span style="font-size: 32px; letter-spacing: -0.03em">[0,21]</span><span style="font-size: 12px; color: var(--muted); text-align: center">estimado [0,19] · cota [0,46] USD</span></div></section>
+<section style="display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 40px; align-items: start">
+      <figure style="margin: 0; display: flex; flex-direction: column; gap: 10px">
+        <div style="display: flex; justify-content: space-between; align-items: baseline"><span class="lbl">DEGRADACIÓN POR TURNO</span><span style="display: flex; gap: 16px; font-size: 12px; color: var(--muted)"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 16px; height: 2px; background: var(--accent)"></span>QM</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 16px; height: 0; border-top: 2px dashed var(--muted)"></span>EX</span></span></div>
+        <svg viewBox="0 0 520 220" role="img" aria-label="Curva de ejemplo de QM y EX por grupo de turno" style="width: 100%; height: auto; color: var(--muted)">
+          <g stroke="var(--line)" stroke-width="1"><line x1="40" y1="20" x2="510" y2="20"></line><line x1="40" y1="65" x2="510" y2="65"></line><line x1="40" y1="110" x2="510" y2="110"></line><line x1="40" y1="155" x2="510" y2="155"></line><line x1="40" y1="195" x2="510" y2="195" stroke="var(--line-strong)"></line></g>
+          <g fill="currentColor" font-size="10" font-family="IBM Plex Mono, monospace" text-anchor="end"><text x="32" y="24">100</text><text x="32" y="69">75</text><text x="32" y="114">50</text><text x="32" y="159">25</text></g>
+          <g fill="currentColor" font-size="11" font-family="Hanken Grotesk, sans-serif" text-anchor="middle"><text x="80" y="214">1</text><text x="185" y="214">2</text><text x="290" y="214">3</text><text x="395" y="214">4</text><text x="495" y="214">&gt; 4</text></g>
+          <polyline points="80,48 185,74 290,92 395,110 495,128" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"></polyline>
+          <polyline points="80,58 185,86 290,104 395,120 495,140" fill="none" stroke="var(--accent)" stroke-width="2"></polyline>
+          <g fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5"><circle cx="80" cy="58" r="3.5"></circle><circle cx="185" cy="86" r="3.5"></circle><circle cx="290" cy="104" r="3.5"></circle><circle cx="395" cy="120" r="3.5"></circle><circle cx="495" cy="140" r="3.5"></circle></g>
+        </svg>
+        <figcaption style="font-size: 12px; color: var(--muted)">Forma de ejemplo. Grupos oficiales de SParC.</figcaption>
+      </figure>
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <table style="width: 100%; border-collapse: collapse; font-size: 13px">
+          <thead><tr class="lbl" style="text-align: left"><th style="font-weight: 400; padding: 0 0 8px; border-bottom: 1px solid var(--line-strong)">TURNO</th><th style="font-weight: 400; padding: 0 0 8px; border-bottom: 1px solid var(--line-strong)">N</th><th style="font-weight: 400; padding: 0 0 8px; border-bottom: 1px solid var(--line-strong)">QM</th><th style="font-weight: 400; padding: 0 0 8px; border-bottom: 1px solid var(--line-strong)">EX</th></tr></thead>
+          <tbody><sc-for list="{{groups}}" as="g" hint-placeholder-count="5"><tr><td style="padding: 8px 0; border-bottom: 1px solid var(--line)">{{g.name}}</td><td class="mono" style="padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--muted)">{{g.n}}</td><td class="mono" style="padding: 8px 0; border-bottom: 1px solid var(--line)">{{g.qm}}</td><td class="mono" style="padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--muted)">{{g.ex}}</td></tr></sc-for></tbody>
+        </table>
+        <div style="display: flex; flex-direction: column; gap: 6px"><span class="lbl">FALLOS</span><sc-for list="{{fails}}" as="f" hint-placeholder-count="5"><span style="display: flex; justify-content: space-between; font-size: 13px"><span style="color: var(--muted)">{{f.label}}</span><span class="mono">{{f.n}}</span></span></sc-for></div>
+      </div>
+    </section>
+<section style="display: flex; flex-direction: column; gap: 10px">
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><h2 style="margin: 0; font-size: 22px; font-weight: 500; letter-spacing: -0.01em">DIÁLOGOS DE LA MUESTRA</h2><span style="font-size: 12px; color: var(--muted)">20 diálogos · uno por base</span></div>
+      <div style="display: grid; grid-template-columns: 110px 140px minmax(0, 1fr) 60px; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line-strong)" class="lbl"><span>DIÁLOGO</span><span>BASE</span><span>QM POR TURNO</span><span style="text-align: right">IM</span></div>
+      <sc-for list="{{dialogues}}" as="d" hint-placeholder-count="4">
+        <div style="display: grid; grid-template-columns: 110px 140px minmax(0, 1fr) 60px; gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line)">
+          <a class="mono" href="F3-Dialogo.dc.html" style="font-size: 13px">#{{d.index}}</a><span class="mono" style="font-size: 13px; color: var(--muted)">{{d.db}}</span>
+          <span style="display: flex; gap: 6px"><sc-for list="{{d.cells}}" as="c" hint-placeholder-count="4"><span title="{{c.title}}" style="{{c.style}}">{{c.mark}}</span></sc-for></span>
+          <span style="{{d.imStyle}}">{{d.im}}</span>
+        </div>
+      </sc-for>
+    </section>
+<div style="text-align: center"><span style="font-size: 12px; color: var(--muted)">Valores entre corchetes: ejemplos de la maqueta, no resultados.</span></div>
+  </main>
+  <footer style="align-self: stretch; margin-top: auto; display: flex; justify-content: space-between; padding: 14px 40px; border-top: 1px solid var(--line); background: var(--tint); font-size: 12px; color: var(--muted)"><span class="mono">127.0.0.1:8000</span><span>Tesis · Hito 2</span></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dark": {"editor": "boolean", "default": false}, "state": {"editor": "enum", "options": ["En curso", "Detenida", "Completada"], "default": "En curso"}, "$preview": {"width": 1280, "height": 1400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const dark = this.props.dark ?? false;
+    const st = this.props.state ?? 'En curso';
+    const dotc = { 'En curso': 'var(--accent)', 'Detenida': 'var(--warn)', 'Completada': 'var(--muted)' };
+    const cell = (ok) => ({ mark: ok ? '✓' : '✗', title: ok ? 'correcto' : 'incorrecto', style: 'display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; font-size: 12px; border: 1px solid ' + (ok ? 'var(--line-strong)' : 'var(--bad)') + '; color: ' + (ok ? 'var(--ok)' : 'var(--bad)') + '; background: ' + (ok ? 'var(--bg)' : 'var(--bad-soft)') });
+    const dlg = (index, db, arr) => { const im = arr.every((x) => x); return { index: index, db: db, cells: arr.map(cell), im: im ? '✓' : '✗', imStyle: 'text-align: right; font-weight: 600; color: ' + (im ? 'var(--ok)' : 'var(--bad)') }; };
+    return {
+      themeClass: 't s-malvagris' + (dark ? ' dark' : ''),
+      running: st === 'En curso', stopped: st === 'Detenida',
+      stateLabel: st === 'Detenida' ? 'Detenida por límite' : st,
+      stateDot: 'display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: ' + dotc[st],
+      groups: [{ name: '1', n: '[20]', qm: '[xx,x]', ex: '[xx,x]' }, { name: '2', n: '[20]', qm: '[xx,x]', ex: '[xx,x]' }, { name: '3', n: '[13]', qm: '[xx,x]', ex: '[xx,x]' }, { name: '4', n: '[6]', qm: '[xx,x]', ex: '[xx,x]' }, { name: '> 4', n: '[2]', qm: '[xx,x]', ex: '[xx,x]' }],
+      fails: [{ label: 'SQL vacío', n: '[0]' }, { label: 'Error de ejecución', n: '[3]' }, { label: 'Tiempo agotado', n: '[0]' }, { label: 'No analizable', n: '[1]' }, { label: 'Fuera de contexto', n: '[0]' }],
+      dialogues: [dlg('[412]', '[db_1]', [true, true, false, true]), dlg('[1077]', '[db_2]', [true, true, true]), dlg('[2215]', '[db_3]', [true, false]), dlg('[2930]', '[db_4]', [true, true, true, true, false])]
+    };
+  }
+}
+</script>
+</body>
+</html>

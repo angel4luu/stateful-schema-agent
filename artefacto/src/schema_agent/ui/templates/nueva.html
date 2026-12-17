@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "componentes/titular.html" import titular %}
+{% from "componentes/campo.html" import paso, campo, casilla %}
+{% block title %}Nueva ejecución · Arnés{% endblock %}
+{% block content %}
+<a class="ar-back" href="/">← Ejecuciones</a>
+{% call titular("Nueva ejecución", tag="Conjuntos de train · semilla 2026", grid=true) %}
+  <p>El coste se estima antes de lanzar, y la ejecución se detiene sola al llegar al límite.</p>
+{% endcall %}
+{% if not has_key %}<p class="ar-banner" role="status">Falta <span class="ar-mono">GEMINI_API_KEY</span> en el archivo <span class="ar-mono">.env</span> de la raíz del repositorio: no se puede estimar ni lanzar.</p>{% endif %}
+{% if lock %}<p class="ar-banner" role="status">Ejecución en curso: <a class="ar-mono" href="/runs/{{ lock.run_id }}">{{ lock.run_id }}</a>. Solo se permite una a la vez.</p>{% endif %}
+{% for e in errors %}<p class="ar-error" role="alert">{{ e }}</p>{% endfor %}
+<div class="ar-new">
+  <form class="ar-form" id="ar-new-form" method="post" action="/runs"
+        hx-post="/estimate" hx-trigger="change, input from:#budget delay:400ms" hx-target="#ar-cost" hx-swap="outerHTML">
+    <fieldset>{{ paso("01", "Qué evaluar") }}
+      {% call campo("cfg", "Configuración") %}<select id="cfg" name="config">
+        {% for c in configs %}<option value="{{ c.name }}"{% if c.name == f.config %} selected{% endif %}{% if not c.built %} disabled{% endif %}>{% if c.name | config_name != c.name %}{{ c.name | config_name }} · {% endif %}{{ c.name }} · {{ c.desc }}{% if not c.built %} (sprint {{ c.sprint }}){% endif %}</option>{% endfor %}
+      </select>{% endcall %}
+      {% call campo("sample", "Muestra") %}<select id="sample" name="sample">
+        {% for s in samples %}<option value="{{ s.name }}"{% if s.name == f.sample %} selected{% endif %}>{{ s.name.removesuffix(".json") }} · {{ s.n }} diálogos · semilla {{ s.seed }} · {{ s.turns }} turnos</option>{% endfor %}
+      </select>{% endcall %}
+      {% call campo("model", "Modelo") %}<select id="model" name="model">
+        {% for m in models %}<option value="{{ m }}"{% if m == f.model %} selected{% endif %}>{{ m }}{% if m == "simulado" %} (local, sin coste real){% endif %}</option>{% endfor %}
+      </select>{% endcall %}
+    </fieldset>
+    <fieldset>{{ paso("02", "Límite de coste") }}
+      {% call campo("budget", "Límite en USD (obligatorio)", hint="La ejecución se detiene antes de cualquier llamada que pueda superarlo.") %}<input id="budget" name="budget" type="number" min="0" step="0.0001" value="{{ f.budget }}" required>{% endcall %}
+      {{ casilla("confirm", "confirm", "Confirmo gastar hasta el límite indicado en esta ejecución", f.confirm) }}
+    </fieldset>
+    {% include "parciales/lanzar.html" %}
+  </form>
+  {% include "parciales/estimacion.html" %}
+</div>
+{% endblock %}

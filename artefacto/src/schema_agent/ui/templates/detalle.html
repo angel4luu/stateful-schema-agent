@@ -1,0 +1,75 @@
+{% extends "base.html" %}
+{% from "componentes/titular.html" import titular %}
+{% from "componentes/estado.html" import estado, marca %}
+{% from "componentes/cifras.html" import cifras %}
+{% from "componentes/boton.html" import boton %}
+{% block title %}{{ v.run.run_id }} · Arnés{% endblock %}
+{% block content %}
+{% set r = v.run %}{% set s = v.summary %}
+<a class="ar-back" href="/">← Ejecuciones</a>
+{% call titular(r.run_id, tag=(r.config | config_name) ~ " · " ~ (r | dataset) ~ " · " ~ (v.sample.split if v.sample else "") ~ " · semilla " ~ (v.sample.seed if v.sample else ""), mono=true) %}
+  {{ estado(v.state_label, v.state_class) }}
+  <span class="ar-hero-meta">{{ v.sample.dialogues | length if v.sample else "—" }} diálogos · <span class="ar-mono">{{ r.model }}{% if r.model_version %} ({{ r.model_version }}){% endif %}</span> · temperatura {{ "%g" | format(r.decoding.temperature) if r.decoding.temperature is not none else "—" }} · iniciada {{ r.started_at | when }}</span>
+  {% if example is not none %}{{ boton("Reproducir una conversación", href="/compare/dialogues/" ~ example ~ "#reproducir", primary=true) }}{% endif %}
+{% endcall %}
+
+{% if v.active %}{% include "parciales/avance.html" %}{% endif %}
+
+{% if v.resumable %}
+<section class="ar-stopped{% if r.state == 'stopped_error' %} ar-stopped--error{% endif %}" aria-label="Ejecución detenida">
+  <div class="ar-stopped-text"><strong>{{ v.state_label }}</strong>
+    <span class="ar-muted">Gastado {{ r.spent_usd | usd }} de {{ r.budget_usd | usd }} USD · {{ v.done_turns }} de {{ v.total_turns or "—" }} turnos. Reanudar continúa en el turno siguiente, sin repetir llamadas.</span></div>
+  <form class="ar-stopped-form" method="post" action="/runs/{{ r.run_id }}/resume">
+    <label class="ar-field" for="newlimit">Nuevo límite (USD)<input id="newlimit" name="budget" type="number" min="0" step="0.0001" value="{{ '%.4f' | format(r.budget_usd * 2) }}" required></label>
+    {{ boton("Reanudar", disabled=(not has_key)) }}
+  </form>
+</section>
+{% endif %}
+
+{% set n_dlg = v.sample.dialogues | length if v.sample else 0 %}
+{{ cifras([
+  {"label": "IM · principal", "value": s.im.pct | pct if s else "—", "note": (s.im.correct ~ " de " ~ s.im.total ~ " diálogos") if s else "sin turnos"},
+  {"label": "QM", "value": s.qm.pct | pct if s else "—", "note": (s.qm.correct ~ " de " ~ s.qm.total ~ " turnos") if s else "—"},
+  {"label": "EX", "value": s.ex.pct | pct if s else "—", "note": (s.ex.correct ~ " de " ~ s.ex.total ~ " turnos") if s else "—"},
+  {"label": "Coste real", "value": r.spent_usd | usd, "note": "estimado " ~ (r.estimated_cost_usd | usd) ~ " · cota " ~ (r.estimated_cost_upper_usd | usd) ~ " USD"},
+]) }}
+{% if s and not v.final %}<p class="ar-note">Cifras parciales: calculadas con los {{ v.done_turns }} turnos registrados; el resumen se escribe al completar.</p>{% endif %}
+
+{% if s %}
+<section class="ar-split">
+  <figure class="ar-chart">
+    <div class="ar-chart-head"><span class="ar-label">Degradación por turno</span>
+      <span class="ar-legend"><span><span class="ar-key-qm"></span>QM</span><span><span class="ar-key-ex"></span>EX</span></span></div>
+    {{ chart | safe }}
+    <figcaption>Grupos de turno oficiales de SParC (1, 2, 3, 4, &gt; 4).</figcaption>
+  </figure>
+  <div class="ar-side">
+    <table class="ar-table">
+      <thead><tr class="ar-label"><th>Turno</th><th>N</th><th>QM</th><th>EX</th></tr></thead>
+      <tbody>{% for g, d in s.by_turn_group.items() %}
+        <tr><td>{{ "> 4" if g == ">4" else g }}</td><td class="ar-mono ar-muted">{{ d.n_turns }}</td>
+          <td class="ar-mono">{{ d.qm.pct | pct if d.n_turns else "—" }}</td><td class="ar-mono ar-muted">{{ d.ex.pct | pct if d.n_turns else "—" }}</td></tr>
+      {% endfor %}</tbody>
+    </table>
+    <div class="ar-fails"><span class="ar-label">Fallos</span>
+      {% for label, key in [("SQL vacío", "empty_sql"), ("Contexto excedido", "context_overflow"), ("Error de ejecución", "exec_errors"), ("Tiempo límite", "timeouts"), ("SQL no analizable (QM)", "qm_parse_failed")] %}
+      <div><span class="ar-muted">{{ label }}</span><span class="ar-mono">{{ s.counts[key] }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="ar-section">
+  <div class="ar-section-head"><h2>Diálogos de la muestra</h2><span class="ar-hero-meta">{{ n_dlg }} diálogos · {{ dialogues | map(attribute="db_id") | unique | list | length }} bases</span></div>
+  <div class="ar-dlg ar-dlg--head ar-label"><span>Diálogo</span><span>Base</span><span>QM por turno</span><span class="ar-dlg-im">IM</span></div>
+  {% for d in dialogues %}
+  <div class="ar-dlg">
+    <a class="ar-mono" href="/runs/{{ r.run_id }}/dialogues/{{ d.index }}">#{{ d.index }}</a>
+    <span class="ar-mono ar-dlg-db">{{ d.db_id }}</span>
+    <span class="ar-cells">{% for c in d.cells %}{{ marca(c.qm if c else none, "turno " ~ loop.index ~ (": QM " ~ ("✓" if c.qm else "✗") ~ ", EX " ~ ("✓" if c.ex else "✗") if c else ": sin registro")) }}{% endfor %}</span>
+    <span class="ar-dlg-im">{{ marca(d.im, "IM") if d.im is not none else "—" }}</span>
+  </div>
+  {% endfor %}
+</section>
+{% endblock %}

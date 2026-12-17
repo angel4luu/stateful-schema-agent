@@ -1,0 +1,46 @@
+{
+  "posthoc": true,
+  "runs": {
+    "A": "20261204-141158_A-min_train_s2026",
+    "B": "20261206-173146_A-min-estado-col_train_s2026"
+  },
+  "turnos_t2": 2187,
+  "herencia_sobrante": {
+    "A": {
+      "errores": 789,
+      "con_herencia": 238,
+      "pct": 30.16
+    },
+    "B": {
+      "errores": 764,
+      "con_herencia": 241,
+      "pct": 31.54
+    }
+  },
+  "perdidos_ganados": {
+    "perdidos": 83,
+    "perdidos_B_herencia": 33,
+    "ganados": 108,
+    "ganados_A_herencia": 29
+  },
+  "por_referencia": {
+    "con_referencia": {
+      "turnos": 776,
+      "ex_A": 434,
+      "ex_B": 450,
+      "ex_A_pct": 55.93,
+      "ex_B_pct": 57.99,
+      "dif_pp": 2.06,
+      "referencia_arrastra_pct": 56.83
+    },
+    "sin_referencia": {
+      "turnos": 1411,
+      "ex_A": 964,
+      "ex_B": 973,
+      "ex_A_pct": 68.32,
+      "ex_B_pct": 68.96,
+      "dif_pp": 0.64,
+      "referencia_arrastra_pct": 28.42
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "behavior_checks": true,
+  "command": ".venv/bin/python resultados/exploracion/cierre_mvp/codex/politicas.py --verify",
+  "json_identical": true,
+  "json_sha256": "376bbc825e7f36597d9d4592a265f5611e0e615d8bab46d31c70e4666431e611",
+  "limit_seconds": 600,
+  "markdown_identical": true,
+  "no_absolute_paths": true,
+  "ruff_check": true,
+  "ruff_format": true,
+  "script_sha256": "df0c573286b64a0752d78e758e5fbee43445233deb63d64a1ef211397db0d5bf",
+  "seconds": [
+    6.425012,
+    6.576955
+  ],
+  "under_limit": true
+}

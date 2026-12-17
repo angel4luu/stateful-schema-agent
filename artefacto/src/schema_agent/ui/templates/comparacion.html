@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% from "componentes/titular.html" import titular %}
+{% from "componentes/cifras.html" import cifras %}
+{% from "componentes/boton.html" import boton %}
+{% block title %}Con y sin estado · Arnés{% endblock %}
+{% block content %}
+{% set na = c.a.run.config | config_name %}{% set nb = c.b.run.config | config_name %}
+{% call titular("Con y sin estado", tag=(c.b.run | dataset) ~ " · " ~ total ~ " diálogos", grid=true) %}
+  <p><strong>{{ nb }}</strong> frente a <strong>{{ na }}</strong>: el mismo agente y el mismo modelo, con y sin el estado del esquema, sobre los mismos {{ a.turns | num }} turnos.</p>
+  {{ boton("Ver una conversación", href="/compare/dialogues/" ~ c.example ~ "#reproducir", primary=true) }}
+{% endcall %}
+
+{{ cifras([
+  {"label": "Tokens de entrada", "value": (-g.reduction_pct) | signed ~ " %", "note": "IC 95 % [" ~ ((g.ratio_low - 1) * 100) | signed ~ "; " ~ ((g.ratio_high - 1) * 100) | signed ~ "]"},
+  {"label": "Coste de generación", "value": usd_change | signed ~ " %", "note": (a.usd | usd(2)) ~ " → " ~ (b.usd | usd(2)) ~ " USD"},
+  {"label": "Exactitud EX, t ≥ 2", "value": g.ex.diff_pp | signed(2) ~ " pp", "note": "IC 95 % [" ~ g.ex.low_pp | signed(2) ~ "; " ~ g.ex.high_pp | signed(2) ~ "]"},
+  {"label": "Gate con registro previo", "value": "Superado" if passed else "No superado", "note": "EX no inferior: margen de −2 pp"},
+]) }}
+
+<section class="ar-section">
+  <div class="ar-section-head"><h2>Tokens de entrada por turno</h2>
+    <span class="ar-legend"><span><span class="ar-key-a"></span>{{ na }} · sin estado</span><span><span class="ar-key-b"></span>{{ nb }} · con estado</span></span></div>
+  <div class="ar-pairs">
+    {% for x in groups %}
+    <div class="ar-pair"><span class="ar-pair-label">Turno {{ x.label }}</span>
+      <div class="ar-pair-bars">
+        <div><span class="ar-bar ar-bar--a" style="width: {{ x.wa | round(1) }}%"></span><span class="ar-mono">{{ x.a.tokens_per_turn | round | int | num }}</span></div>
+        <div><span class="ar-bar ar-bar--b" style="width: {{ x.wb | round(1) }}%"></span><span class="ar-mono">{{ x.b.tokens_per_turn | round | int | num }}</span></div>
+      </div>
+      <span class="ar-pair-change ar-mono">{{ x.change | signed }} %</span></div>
+    {% endfor %}
+  </div>
+  <p class="ar-hint">En el turno 1 aún no hay estado: ambas leen el esquema completo, y {{ nb }} gasta algo más porque repite más respuestas sin filas. Desde el turno 2, {{ nb }} lee solo las tablas del estado, sus vecinas y tres candidatas. Lee menos en {{ less }} de los {{ total }} diálogos.</p>
+</section>
+
+<section class="ar-split">
+  <div class="ar-section">
+    <h2 class="ar-h2">Totales del gate</h2>
+    <table class="ar-table">
+      <thead><tr class="ar-label"><th></th><th>{{ na }}</th><th>{{ nb }}</th></tr></thead>
+      <tbody>
+        <tr><td>Tokens de entrada</td><td class="ar-mono">{{ a.tokens | num }}</td><td class="ar-mono">{{ b.tokens | num }}</td></tr>
+        <tr><td>Tokens por turno</td><td class="ar-mono">{{ a.tokens_per_turn | round | int | num }}</td><td class="ar-mono">{{ b.tokens_per_turn | round | int | num }}</td></tr>
+        <tr><td>Coste por 1000 turnos</td><td class="ar-mono">{{ a.usd_per_1000 | usd(2) }} USD</td><td class="ar-mono">{{ b.usd_per_1000 | usd(2) }} USD</td></tr>
+        <tr><td>EX, t ≥ 2</td><td class="ar-mono">{{ fa.ex_pct | pct }}</td><td class="ar-mono">{{ fb.ex_pct | pct }}</td></tr>
+        <tr><td>Registro</td><td><a href="/runs/{{ c.a.run.run_id }}">ver ejecución</a></td><td><a href="/runs/{{ c.b.run.run_id }}">ver ejecución</a></td></tr>
+      </tbody>
+    </table>
+    <p class="ar-hint">El coste es descriptivo, no un criterio del gate, y no incluye los embeddings de {{ nb }} (tope aparte de {{ embed_cap | usd(2) }} USD).</p>
+  </div>
+  <div class="ar-section">
+    <h2 class="ar-h2">Configuración</h2>
+    <dl class="ar-params">
+      <dt>Modelo</dt><dd class="ar-mono">{{ c.b.run.model }}</dd>
+      <dt>Temperatura</dt><dd class="ar-mono">{{ "%g" | format(c.b.run.decoding.temperature) }}</dd>
+      <dt>Memoria del estado</dt><dd>{{ c.params.theta }} turnos sin uso</dd>
+      <dt>Subesquema</dt><dd>estado + vecinas a distancia {{ c.params.neighbour_depth }}</dd>
+      <dt>Candidatas</dt><dd>{{ c.params.candidates_k }}, por embeddings</dd>
+      <dt>Respaldo</dt><dd>esquema completo</dd>
+    </dl>
+  </div>
+</section>
+{% endblock %}

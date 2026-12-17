@@ -1,0 +1,15 @@
+{
+  "behavior_checks": true,
+  "json_identical": true,
+  "json_sha256": "f14df58e86ae86e22570d65a1199d5d741e43cda5db5ca692e785bd8d1949bd3",
+  "limit_seconds": 600,
+  "markdown_identical": true,
+  "ruff_check": true,
+  "ruff_format": true,
+  "script_sha256": "0b3ac979f28a8f20f72b82112c558ad4eee5276d80e636f4091fbcd328ac84f8",
+  "seconds": [
+    99.292817,
+    99.074005
+  ],
+  "under_limit": true
+}

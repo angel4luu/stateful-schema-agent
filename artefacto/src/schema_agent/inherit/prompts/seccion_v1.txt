@@ -1,0 +1,3 @@
+Inherited constraints from the previous SQL and their decisions:
+{decisions}
+Edit the previous SQL to answer the current question: keep constraints marked keep, remove those marked drop, and change those marked change using the new text. Preserve other valid SQL structure when possible.

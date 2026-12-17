@@ -1,0 +1,132 @@
+{
+  "analysis": "E",
+  "contradictions": [],
+  "definitions": {
+    "R0": "Comportamiento almacenado de escalado/corrección, encima de V0. En final_sql equivale a V0 final; en flow equivale a V0 reproducido.",
+    "R1": "Encima de V0, un primer SQL restringido aún vacío se conserva sin escalado. No cambia los escalados causados por error.",
+    "R2": "Encima de V0, se escala ante el restringido vacío; se conserva el restringido si el resultado final del escalado, incluida su corrección, falla o sigue vacío. Se retienen las llamadas ya realizadas. Interpretación confirmada por la autora.",
+    "R3": "Encima de V0, ante el restringido vacío solo se escala si WHERE contiene un literal de texto inspeccionado por V0 con estado no_match, ambiguous o no_table. Los literales numéricos, LIKE y operadores no inspeccionados por V0 no activan la condición.",
+    "V0": "ValueFixer importado sin cambios.",
+    "V1": "V0; solo ante no_match se acepta un único valor que contiene el literal o está contenido en él, eliminando espacios en blanco y usando lower(). No se sustituyen cadenas normalizadas vacías ni coincidencias múltiples.",
+    "V2": "V0; solo ante no_match, máximo difflib.SequenceMatcher(None, literal, valor).ratio() ≥0.85 sobre cadenas originales; se exige ganador único. Se cuentan todos los valores DISTINCT, incluido NULL; si exceden 5000 se omite la búsqueda difusa. Solo son candidatos los valores de texto.",
+    "V3": "Se intenta V1 y, si sigue sin coincidencia, V2. Una ambigüedad de V0 o V1 no se desempata mediante V2.",
+    "V4": "V3 y el mismo procedimiento para LIKE: se conserva la secuencia de % iniciales y finales y se busca el texto interior. Se omiten patrones con % interiores, _, ESCAPE, interior vacío, fechas o valores nuevos que introducirían comodines. Las omisiones se cuentan.",
+    "bootstrap": "PairedBootstrap importado, 10000 remuestras pareadas por diálogo, seed=2026, percentiles al 95%; diálogos ordenados. Se memoizan intervalos idénticos dentro de una ejecución.",
+    "costs": "Suma y media por turno de llamadas y input_tokens del prefijo retenido de output.llm_calls, sin reintentos. Se exige correspondencia exacta con las etapas. En casos no simulables se conserva la traza completa como estimación conservadora, no como medición de llamadas nuevas.",
+    "extra_wins_losses": "Cambios pareados de EX frente a V0: antes incorrecto/después correcto y viceversa; no son restas de los conteos frente al run.",
+    "final_sql": "V0–V4 reparan únicamente la salida final almacenada. R0–R3 parten de esa salida con V0 y consultan el restringido reparado para decidir si conservarlo; las etapas intermedias no se interrumpen por V0 en este modo. R1/R3 que conservan el restringido retienen solo su llamada.",
+    "flow": "Se reutiliza simulate_flow de C: restricted escalated.first, first y correction.attempt, con reparaciones antes de ejecutar. SQL cambiado que sigue fallando/vacío usa el SQL final reparado como sustitución conservadora. R1/R3 pueden terminar con un restringido vacío sin depender de llamadas futuras; R2 no interpreta como observado un resultado de flujo marcado no simulable.",
+    "lookup_events": "Contadores de decisiones por SQL único, base y variante en la caché; no representan turnos ni literales únicos globales.",
+    "trust": "Se informa por simulación. Ganancias/pérdidas de todos los turnos; ΔEX e IC de t≥2. V1–V4 se comparan de forma pareada con V0 del mismo modo; V0 y R0–R3 con el run almacenado. High tiene prioridad sobre Medium. También se imprimen los componentes booleanos."
+  },
+  "fixed_thresholds": {
+    "bootstrap_resamples": 10000,
+    "difflib_ratio": 0.85,
+    "distinct_cap": 5000,
+    "seed": 2026
+  },
+  "limitations": [
+    "Los turnos posteriores conservan el historial original en ambos modos. No se generan llamadas ni historiales contrafactuales.",
+    "La reproducción de correcciones sigue la intervención antes de cada paso de C; la implementación actual aplica ValueFixer a la corrección después de seleccionarla. No constituye una reproducción literal de ese detalle.",
+    "Los caminos no simulables conservan el SQL final reparado; los costes asociados retienen la traza completa y no estiman el contenido de prompts que habrían cambiado.",
+    "Los conteos de llamadas son los registros de generación/corrección; no incluyen reintentos. R2 mantiene las llamadas del escalado aunque elija el SQL restringido.",
+    "La igualdad entre cadenas SQL determina los turnos cambiados, incluida su reformateación por sqlglot. EX procede de score_turn; las filas guardadas están truncadas a 100, pero EX se reevalúa con el evaluador oficial y no comparando esas filas.",
+    "La confianza se calcula en ambos modos con la misma regla, usando pérdidas de todos los turnos; el IC positivo por sí solo no garantiza ausencia de daños individuales.",
+    "No se ajustan umbrales ni se seleccionan candidatos para S5. Los resultados de CoSQL se publican exclusivamente como agregados."
+  ],
+  "provenance": {
+    "ag": {
+      "dialogues": 225,
+      "root": "../datos_externos/sparc_ampliado/n100",
+      "run_json_sha256": "7297a5cf4f201db458fdc22e5012597b2de842322bb30bdb5ed5132727ffbef6",
+      "tables_sha256": "d063ea1bc78323958d50f869a46dea03988d0c7a4f8534c463dc430335127056",
+      "turns": 780,
+      "turns_jsonl_sha256": "e4023f72aa09ad5c30682f61fb8ceb2ddcc76cc2794b9480b1ef1e603ef02263"
+    },
+    "base": {
+      "dialogues": 225,
+      "root": "../datos_externos/sparc_ampliado/n100",
+      "run_json_sha256": "2cc64968e4772182fec3e6130e620539911b4a8306ddabf036cbe5e99a73710f",
+      "tables_sha256": "d063ea1bc78323958d50f869a46dea03988d0c7a4f8534c463dc430335127056",
+      "turns": 780,
+      "turns_jsonl_sha256": "18c0449592df0ce9c927e1d413cab50169e69b05d7cf95b1349bee63175ca7db"
+    },
+    "g_ag": {
+      "dialogues": 900,
+      "root": "../datos_externos/cosql_ampliado/n100",
+      "run_json_sha256": "32b15326fc2a51c29d0c7d0508c06bb081d8fc19dfd20f3b7aff7fe9be82cfa5",
+      "tables_sha256": "4a1272de56edcc910857a5c53a31b78c553986ab5226313f4f645d3dd4a66cd4",
+      "turns": 3087,
+      "turns_jsonl_sha256": "23d2f461a9342ae6c0b1c0112c226dabcd3b79c2b6bc767b6e78397de7b1ef3e"
+    },
+    "g_e2": {
+      "dialogues": 900,
+      "root": "../datos_externos/cosql_ampliado/n100",
+      "run_json_sha256": "7ba3c4d47c024d303968018b2ae5d2eee068aebc4983e3cdca366d38f79c9596",
+      "tables_sha256": "4a1272de56edcc910857a5c53a31b78c553986ab5226313f4f645d3dd4a66cd4",
+      "turns": 3087,
+      "turns_jsonl_sha256": "4c40a5e1f7ef27cafe7cb128c602f2b4de807044407bcabe4889edf0a75b4ca9"
+    }
+  },
+  "runs": {
+    "ag": "20261202-175141_A-min_train_s2026",
+    "base": "20261203-234615_A-min-estado-col_train_s2026",
+    "g_ag": "20261204-141158_A-min_train_s2026",
+    "g_e2": "20261206-173146_A-min-estado-col_train_s2026"
+  },
+  "sanity": {
+    "ag": {
+      "agreement_pct": 100.0,
+      "at_least_99_pct": true,
+      "different_ex": 0,
+      "execution_state_mismatches": {
+        "empty": 0,
+        "ok": 0
+      },
+      "gold_errors": 0,
+      "qm_parse_failed": 43,
+      "same_ex": 780,
+      "turns": 780
+    },
+    "base": {
+      "agreement_pct": 100.0,
+      "at_least_99_pct": true,
+      "different_ex": 0,
+      "execution_state_mismatches": {
+        "empty": 0,
+        "ok": 0
+      },
+      "gold_errors": 0,
+      "qm_parse_failed": 41,
+      "same_ex": 780,
+      "turns": 780
+    },
+    "g_ag": {
+      "agreement_pct": 100.0,
+      "at_least_99_pct": true,
+      "different_ex": 0,
+      "execution_state_mismatches": {
+        "empty": 0,
+        "ok": 0
+      },
+      "gold_errors": 0,
+      "qm_parse_failed": 219,
+      "same_ex": 3087,
+      "turns": 3087
+    },
+    "g_e2": {
+      "agreement_pct": 100.0,
+      "at_least_99_pct": true,
+      "different_ex": 0,
+      "execution_state_mismatches": {
+        "empty": 0,
+        "ok": 0
+      },
+      "gold_errors": 0,
+      "qm_parse_failed": 224,
+      "same_ex": 3087,
+      "turns": 3087
+    }
+  },
+  "sanity_passed": true
+}

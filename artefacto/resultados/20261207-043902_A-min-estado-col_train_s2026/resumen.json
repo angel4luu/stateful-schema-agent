@@ -1,0 +1,3889 @@
+{
+  "qm": {
+    "correct": 97,
+    "total": 535,
+    "pct": 18.130841121495326
+  },
+  "im": {
+    "correct": 0,
+    "total": 150,
+    "pct": 0.0
+  },
+  "ex": {
+    "correct": 121,
+    "total": 535,
+    "pct": 22.61682242990654
+  },
+  "by_turn_group": {
+    "1": {
+      "qm": {
+        "correct": 67,
+        "total": 150,
+        "pct": 44.666666666666664
+      },
+      "ex": {
+        "correct": 67,
+        "total": 150,
+        "pct": 44.666666666666664
+      },
+      "n_turns": 150
+    },
+    "2": {
+      "qm": {
+        "correct": 23,
+        "total": 150,
+        "pct": 15.333333333333334
+      },
+      "ex": {
+        "correct": 34,
+        "total": 150,
+        "pct": 22.666666666666668
+      },
+      "n_turns": 150
+    },
+    "3": {
+      "qm": {
+        "correct": 6,
+        "total": 108,
+        "pct": 5.555555555555555
+      },
+      "ex": {
+        "correct": 13,
+        "total": 108,
+        "pct": 12.037037037037036
+      },
+      "n_turns": 108
+    },
+    "4": {
+      "qm": {
+        "correct": 0,
+        "total": 59,
+        "pct": 0.0
+      },
+      "ex": {
+        "correct": 5,
+        "total": 59,
+        "pct": 8.474576271186441
+      },
+      "n_turns": 59
+    },
+    ">4": {
+      "qm": {
+        "correct": 1,
+        "total": 68,
+        "pct": 1.4705882352941178
+      },
+      "ex": {
+        "correct": 2,
+        "total": 68,
+        "pct": 2.9411764705882355
+      },
+      "n_turns": 68
+    }
+  },
+  "cost": {
+    "input_tokens": 1636070,
+    "output_tokens": 82053,
+    "usd": 0.19642820000000003,
+    "estimated_usd": 0.1207241,
+    "per_turn": [
+      {
+        "dialogue_index": 0,
+        "turn": 1,
+        "input_tokens": 1681,
+        "output_tokens": 27,
+        "usd": 0.00017890000000000004
+      },
+      {
+        "dialogue_index": 0,
+        "turn": 2,
+        "input_tokens": 1740,
+        "output_tokens": 37,
+        "usd": 0.0001888
+      },
+      {
+        "dialogue_index": 0,
+        "turn": 3,
+        "input_tokens": 1082,
+        "output_tokens": 39,
+        "usd": 0.0001238
+      },
+      {
+        "dialogue_index": 0,
+        "turn": 4,
+        "input_tokens": 1127,
+        "output_tokens": 119,
+        "usd": 0.00016030000000000002
+      },
+      {
+        "dialogue_index": 2,
+        "turn": 1,
+        "input_tokens": 5115,
+        "output_tokens": 45,
+        "usd": 0.0005295
+      },
+      {
+        "dialogue_index": 2,
+        "turn": 2,
+        "input_tokens": 773,
+        "output_tokens": 59,
+        "usd": 0.0001009
+      },
+      {
+        "dialogue_index": 2,
+        "turn": 3,
+        "input_tokens": 1801,
+        "output_tokens": 113,
+        "usd": 0.0002253
+      },
+      {
+        "dialogue_index": 2,
+        "turn": 4,
+        "input_tokens": 5792,
+        "output_tokens": 449,
+        "usd": 0.0007587999999999999
+      },
+      {
+        "dialogue_index": 2,
+        "turn": 5,
+        "input_tokens": 2152,
+        "output_tokens": 245,
+        "usd": 0.0003132
+      },
+      {
+        "dialogue_index": 7,
+        "turn": 1,
+        "input_tokens": 1680,
+        "output_tokens": 28,
+        "usd": 0.0001792
+      },
+      {
+        "dialogue_index": 7,
+        "turn": 2,
+        "input_tokens": 1739,
+        "output_tokens": 69,
+        "usd": 0.0002015
+      },
+      {
+        "dialogue_index": 7,
+        "turn": 3,
+        "input_tokens": 1876,
+        "output_tokens": 149,
+        "usd": 0.0002472
+      },
+      {
+        "dialogue_index": 9,
+        "turn": 1,
+        "input_tokens": 5150,
+        "output_tokens": 87,
+        "usd": 0.0005498
+      },
+      {
+        "dialogue_index": 9,
+        "turn": 2,
+        "input_tokens": 731,
+        "output_tokens": 33,
+        "usd": 8.630000000000001e-05
+      },
+      {
+        "dialogue_index": 9,
+        "turn": 3,
+        "input_tokens": 5413,
+        "output_tokens": 281,
+        "usd": 0.0006537
+      },
+      {
+        "dialogue_index": 11,
+        "turn": 1,
+        "input_tokens": 1680,
+        "output_tokens": 44,
+        "usd": 0.00018559999999999998
+      },
+      {
+        "dialogue_index": 11,
+        "turn": 2,
+        "input_tokens": 1751,
+        "output_tokens": 121,
+        "usd": 0.00022350000000000004
+      },
+      {
+        "dialogue_index": 17,
+        "turn": 1,
+        "input_tokens": 1682,
+        "output_tokens": 28,
+        "usd": 0.0001794
+      },
+      {
+        "dialogue_index": 17,
+        "turn": 2,
+        "input_tokens": 1742,
+        "output_tokens": 67,
+        "usd": 0.00020100000000000003
+      },
+      {
+        "dialogue_index": 22,
+        "turn": 1,
+        "input_tokens": 5146,
+        "output_tokens": 111,
+        "usd": 0.000559
+      },
+      {
+        "dialogue_index": 22,
+        "turn": 2,
+        "input_tokens": 4381,
+        "output_tokens": 335,
+        "usd": 0.0005721000000000001
+      },
+      {
+        "dialogue_index": 22,
+        "turn": 3,
+        "input_tokens": 1366,
+        "output_tokens": 85,
+        "usd": 0.0001706
+      },
+      {
+        "dialogue_index": 22,
+        "turn": 4,
+        "input_tokens": 5811,
+        "output_tokens": 318,
+        "usd": 0.0007083
+      },
+      {
+        "dialogue_index": 25,
+        "turn": 1,
+        "input_tokens": 5168,
+        "output_tokens": 150,
+        "usd": 0.0005768
+      },
+      {
+        "dialogue_index": 25,
+        "turn": 2,
+        "input_tokens": 5455,
+        "output_tokens": 292,
+        "usd": 0.0006623
+      },
+      {
+        "dialogue_index": 25,
+        "turn": 3,
+        "input_tokens": 5751,
+        "output_tokens": 271,
+        "usd": 0.0006835000000000001
+      },
+      {
+        "dialogue_index": 25,
+        "turn": 4,
+        "input_tokens": 5948,
+        "output_tokens": 388,
+        "usd": 0.00075
+      },
+      {
+        "dialogue_index": 32,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 19,
+        "usd": 0.0001751
+      },
+      {
+        "dialogue_index": 32,
+        "turn": 2,
+        "input_tokens": 5275,
+        "output_tokens": 45,
+        "usd": 0.0005455
+      },
+      {
+        "dialogue_index": 32,
+        "turn": 3,
+        "input_tokens": 720,
+        "output_tokens": 85,
+        "usd": 0.000106
+      },
+      {
+        "dialogue_index": 33,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 19,
+        "usd": 0.0001751
+      },
+      {
+        "dialogue_index": 33,
+        "turn": 2,
+        "input_tokens": 5390,
+        "output_tokens": 236,
+        "usd": 0.0006334
+      },
+      {
+        "dialogue_index": 42,
+        "turn": 1,
+        "input_tokens": 1691,
+        "output_tokens": 83,
+        "usd": 0.0002023
+      },
+      {
+        "dialogue_index": 42,
+        "turn": 2,
+        "input_tokens": 5547,
+        "output_tokens": 89,
+        "usd": 0.0005903
+      },
+      {
+        "dialogue_index": 42,
+        "turn": 3,
+        "input_tokens": 1819,
+        "output_tokens": 145,
+        "usd": 0.0002399
+      },
+      {
+        "dialogue_index": 47,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 42,
+        "usd": 0.00018450000000000004
+      },
+      {
+        "dialogue_index": 47,
+        "turn": 2,
+        "input_tokens": 1065,
+        "output_tokens": 82,
+        "usd": 0.0001393
+      },
+      {
+        "dialogue_index": 47,
+        "turn": 3,
+        "input_tokens": 1361,
+        "output_tokens": 84,
+        "usd": 0.00016969999999999998
+      },
+      {
+        "dialogue_index": 47,
+        "turn": 4,
+        "input_tokens": 1657,
+        "output_tokens": 109,
+        "usd": 0.00020930000000000002
+      },
+      {
+        "dialogue_index": 49,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 42,
+        "usd": 0.00018450000000000004
+      },
+      {
+        "dialogue_index": 49,
+        "turn": 2,
+        "input_tokens": 4717,
+        "output_tokens": 60,
+        "usd": 0.0004957000000000001
+      },
+      {
+        "dialogue_index": 49,
+        "turn": 3,
+        "input_tokens": 917,
+        "output_tokens": 110,
+        "usd": 0.0001357
+      },
+      {
+        "dialogue_index": 50,
+        "turn": 1,
+        "input_tokens": 1676,
+        "output_tokens": 32,
+        "usd": 0.00018040000000000002
+      },
+      {
+        "dialogue_index": 50,
+        "turn": 2,
+        "input_tokens": 4599,
+        "output_tokens": 116,
+        "usd": 0.0005063000000000001
+      },
+      {
+        "dialogue_index": 50,
+        "turn": 3,
+        "input_tokens": 951,
+        "output_tokens": 98,
+        "usd": 0.0001343
+      },
+      {
+        "dialogue_index": 61,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 27,
+        "usd": 0.00017830000000000002
+      },
+      {
+        "dialogue_index": 61,
+        "turn": 2,
+        "input_tokens": 1714,
+        "output_tokens": 119,
+        "usd": 0.000219
+      },
+      {
+        "dialogue_index": 74,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 74,
+        "turn": 2,
+        "input_tokens": 1761,
+        "output_tokens": 75,
+        "usd": 0.00020610000000000002
+      },
+      {
+        "dialogue_index": 74,
+        "turn": 3,
+        "input_tokens": 1975,
+        "output_tokens": 71,
+        "usd": 0.00022590000000000002
+      },
+      {
+        "dialogue_index": 74,
+        "turn": 4,
+        "input_tokens": 1928,
+        "output_tokens": 104,
+        "usd": 0.0002344
+      },
+      {
+        "dialogue_index": 78,
+        "turn": 1,
+        "input_tokens": 1676,
+        "output_tokens": 19,
+        "usd": 0.00017520000000000003
+      },
+      {
+        "dialogue_index": 78,
+        "turn": 2,
+        "input_tokens": 1704,
+        "output_tokens": 69,
+        "usd": 0.000198
+      },
+      {
+        "dialogue_index": 82,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 82,
+        "turn": 2,
+        "input_tokens": 1740,
+        "output_tokens": 102,
+        "usd": 0.00021480000000000002
+      },
+      {
+        "dialogue_index": 91,
+        "turn": 1,
+        "input_tokens": 1680,
+        "output_tokens": 27,
+        "usd": 0.0001788
+      },
+      {
+        "dialogue_index": 91,
+        "turn": 2,
+        "input_tokens": 5467,
+        "output_tokens": 493,
+        "usd": 0.0007439
+      },
+      {
+        "dialogue_index": 92,
+        "turn": 1,
+        "input_tokens": 1682,
+        "output_tokens": 27,
+        "usd": 0.00017900000000000004
+      },
+      {
+        "dialogue_index": 92,
+        "turn": 2,
+        "input_tokens": 1742,
+        "output_tokens": 127,
+        "usd": 0.00022500000000000002
+      },
+      {
+        "dialogue_index": 93,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 93,
+        "turn": 2,
+        "input_tokens": 3417,
+        "output_tokens": 202,
+        "usd": 0.0004225
+      },
+      {
+        "dialogue_index": 99,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 33,
+        "usd": 0.0001809
+      },
+      {
+        "dialogue_index": 99,
+        "turn": 2,
+        "input_tokens": 4495,
+        "output_tokens": 96,
+        "usd": 0.0004879
+      },
+      {
+        "dialogue_index": 99,
+        "turn": 3,
+        "input_tokens": 4626,
+        "output_tokens": 376,
+        "usd": 0.000613
+      },
+      {
+        "dialogue_index": 100,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 33,
+        "usd": 0.0001809
+      },
+      {
+        "dialogue_index": 100,
+        "turn": 2,
+        "input_tokens": 4487,
+        "output_tokens": 81,
+        "usd": 0.0004811
+      },
+      {
+        "dialogue_index": 100,
+        "turn": 3,
+        "input_tokens": 4733,
+        "output_tokens": 613,
+        "usd": 0.0007185000000000001
+      },
+      {
+        "dialogue_index": 101,
+        "turn": 1,
+        "input_tokens": 1676,
+        "output_tokens": 41,
+        "usd": 0.00018400000000000003
+      },
+      {
+        "dialogue_index": 101,
+        "turn": 2,
+        "input_tokens": 4600,
+        "output_tokens": 51,
+        "usd": 0.0004804
+      },
+      {
+        "dialogue_index": 101,
+        "turn": 3,
+        "input_tokens": 4465,
+        "output_tokens": 239,
+        "usd": 0.0005421
+      },
+      {
+        "dialogue_index": 102,
+        "turn": 1,
+        "input_tokens": 1683,
+        "output_tokens": 83,
+        "usd": 0.0002015
+      },
+      {
+        "dialogue_index": 102,
+        "turn": 2,
+        "input_tokens": 5494,
+        "output_tokens": 93,
+        "usd": 0.0005866000000000001
+      },
+      {
+        "dialogue_index": 102,
+        "turn": 3,
+        "input_tokens": 5459,
+        "output_tokens": 302,
+        "usd": 0.0006667000000000001
+      },
+      {
+        "dialogue_index": 105,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 105,
+        "turn": 2,
+        "input_tokens": 1742,
+        "output_tokens": 47,
+        "usd": 0.00019300000000000003
+      },
+      {
+        "dialogue_index": 105,
+        "turn": 3,
+        "input_tokens": 4771,
+        "output_tokens": 330,
+        "usd": 0.0006091
+      },
+      {
+        "dialogue_index": 113,
+        "turn": 1,
+        "input_tokens": 1684,
+        "output_tokens": 63,
+        "usd": 0.00019360000000000002
+      },
+      {
+        "dialogue_index": 113,
+        "turn": 2,
+        "input_tokens": 5493,
+        "output_tokens": 99,
+        "usd": 0.0005889
+      },
+      {
+        "dialogue_index": 113,
+        "turn": 3,
+        "input_tokens": 4689,
+        "output_tokens": 508,
+        "usd": 0.0006721000000000001
+      },
+      {
+        "dialogue_index": 119,
+        "turn": 1,
+        "input_tokens": 1683,
+        "output_tokens": 40,
+        "usd": 0.0001843
+      },
+      {
+        "dialogue_index": 119,
+        "turn": 2,
+        "input_tokens": 847,
+        "output_tokens": 27,
+        "usd": 9.55e-05
+      },
+      {
+        "dialogue_index": 119,
+        "turn": 3,
+        "input_tokens": 3453,
+        "output_tokens": 174,
+        "usd": 0.00041490000000000006
+      },
+      {
+        "dialogue_index": 121,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 121,
+        "turn": 2,
+        "input_tokens": 1710,
+        "output_tokens": 85,
+        "usd": 0.000205
+      },
+      {
+        "dialogue_index": 124,
+        "turn": 1,
+        "input_tokens": 5124,
+        "output_tokens": 46,
+        "usd": 0.0005308000000000001
+      },
+      {
+        "dialogue_index": 124,
+        "turn": 2,
+        "input_tokens": 766,
+        "output_tokens": 27,
+        "usd": 8.740000000000001e-05
+      },
+      {
+        "dialogue_index": 124,
+        "turn": 3,
+        "input_tokens": 1734,
+        "output_tokens": 152,
+        "usd": 0.00023420000000000003
+      },
+      {
+        "dialogue_index": 126,
+        "turn": 1,
+        "input_tokens": 5160,
+        "output_tokens": 91,
+        "usd": 0.0005524000000000001
+      },
+      {
+        "dialogue_index": 126,
+        "turn": 2,
+        "input_tokens": 1722,
+        "output_tokens": 31,
+        "usd": 0.00018460000000000001
+      },
+      {
+        "dialogue_index": 126,
+        "turn": 3,
+        "input_tokens": 1740,
+        "output_tokens": 132,
+        "usd": 0.0002268
+      },
+      {
+        "dialogue_index": 132,
+        "turn": 1,
+        "input_tokens": 5135,
+        "output_tokens": 85,
+        "usd": 0.0005475
+      },
+      {
+        "dialogue_index": 132,
+        "turn": 2,
+        "input_tokens": 699,
+        "output_tokens": 84,
+        "usd": 0.0001035
+      },
+      {
+        "dialogue_index": 132,
+        "turn": 3,
+        "input_tokens": 4969,
+        "output_tokens": 295,
+        "usd": 0.0006149
+      },
+      {
+        "dialogue_index": 132,
+        "turn": 4,
+        "input_tokens": 5349,
+        "output_tokens": 568,
+        "usd": 0.0007621
+      },
+      {
+        "dialogue_index": 133,
+        "turn": 1,
+        "input_tokens": 5139,
+        "output_tokens": 81,
+        "usd": 0.0005463
+      },
+      {
+        "dialogue_index": 133,
+        "turn": 2,
+        "input_tokens": 4250,
+        "output_tokens": 276,
+        "usd": 0.0005354000000000001
+      },
+      {
+        "dialogue_index": 133,
+        "turn": 3,
+        "input_tokens": 5832,
+        "output_tokens": 334,
+        "usd": 0.0007168000000000001
+      },
+      {
+        "dialogue_index": 133,
+        "turn": 4,
+        "input_tokens": 5886,
+        "output_tokens": 122,
+        "usd": 0.0006374000000000001
+      },
+      {
+        "dialogue_index": 133,
+        "turn": 5,
+        "input_tokens": 4885,
+        "output_tokens": 270,
+        "usd": 0.0005965
+      },
+      {
+        "dialogue_index": 133,
+        "turn": 6,
+        "input_tokens": 6058,
+        "output_tokens": 501,
+        "usd": 0.0008062
+      },
+      {
+        "dialogue_index": 136,
+        "turn": 1,
+        "input_tokens": 5141,
+        "output_tokens": 105,
+        "usd": 0.0005561000000000001
+      },
+      {
+        "dialogue_index": 136,
+        "turn": 2,
+        "input_tokens": 4408,
+        "output_tokens": 313,
+        "usd": 0.0005660000000000001
+      },
+      {
+        "dialogue_index": 136,
+        "turn": 3,
+        "input_tokens": 1748,
+        "output_tokens": 66,
+        "usd": 0.0002012
+      },
+      {
+        "dialogue_index": 144,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 34,
+        "usd": 0.00018130000000000002
+      },
+      {
+        "dialogue_index": 144,
+        "turn": 2,
+        "input_tokens": 578,
+        "output_tokens": 75,
+        "usd": 8.78e-05
+      },
+      {
+        "dialogue_index": 144,
+        "turn": 3,
+        "input_tokens": 2781,
+        "output_tokens": 162,
+        "usd": 0.00034290000000000004
+      },
+      {
+        "dialogue_index": 145,
+        "turn": 1,
+        "input_tokens": 5272,
+        "output_tokens": 338,
+        "usd": 0.0006624000000000001
+      },
+      {
+        "dialogue_index": 145,
+        "turn": 2,
+        "input_tokens": 4954,
+        "output_tokens": 197,
+        "usd": 0.0005742000000000001
+      },
+      {
+        "dialogue_index": 145,
+        "turn": 3,
+        "input_tokens": 5149,
+        "output_tokens": 346,
+        "usd": 0.0006533000000000001
+      },
+      {
+        "dialogue_index": 145,
+        "turn": 4,
+        "input_tokens": 1282,
+        "output_tokens": 181,
+        "usd": 0.00020060000000000002
+      },
+      {
+        "dialogue_index": 148,
+        "turn": 1,
+        "input_tokens": 5130,
+        "output_tokens": 72,
+        "usd": 0.0005418
+      },
+      {
+        "dialogue_index": 148,
+        "turn": 2,
+        "input_tokens": 574,
+        "output_tokens": 96,
+        "usd": 9.580000000000001e-05
+      },
+      {
+        "dialogue_index": 153,
+        "turn": 1,
+        "input_tokens": 5116,
+        "output_tokens": 48,
+        "usd": 0.0005308
+      },
+      {
+        "dialogue_index": 153,
+        "turn": 2,
+        "input_tokens": 4282,
+        "output_tokens": 252,
+        "usd": 0.0005290000000000001
+      },
+      {
+        "dialogue_index": 153,
+        "turn": 3,
+        "input_tokens": 1189,
+        "output_tokens": 88,
+        "usd": 0.00015410000000000003
+      },
+      {
+        "dialogue_index": 162,
+        "turn": 1,
+        "input_tokens": 5228,
+        "output_tokens": 303,
+        "usd": 0.000644
+      },
+      {
+        "dialogue_index": 162,
+        "turn": 2,
+        "input_tokens": 4982,
+        "output_tokens": 438,
+        "usd": 0.0006734
+      },
+      {
+        "dialogue_index": 184,
+        "turn": 1,
+        "input_tokens": 5254,
+        "output_tokens": 363,
+        "usd": 0.0006706000000000001
+      },
+      {
+        "dialogue_index": 184,
+        "turn": 2,
+        "input_tokens": 5078,
+        "output_tokens": 306,
+        "usd": 0.0006302
+      },
+      {
+        "dialogue_index": 184,
+        "turn": 3,
+        "input_tokens": 1041,
+        "output_tokens": 105,
+        "usd": 0.00014610000000000003
+      },
+      {
+        "dialogue_index": 189,
+        "turn": 1,
+        "input_tokens": 5242,
+        "output_tokens": 345,
+        "usd": 0.0006622
+      },
+      {
+        "dialogue_index": 189,
+        "turn": 2,
+        "input_tokens": 4985,
+        "output_tokens": 297,
+        "usd": 0.0006173
+      },
+      {
+        "dialogue_index": 189,
+        "turn": 3,
+        "input_tokens": 795,
+        "output_tokens": 105,
+        "usd": 0.0001215
+      },
+      {
+        "dialogue_index": 207,
+        "turn": 1,
+        "input_tokens": 1679,
+        "output_tokens": 28,
+        "usd": 0.0001791
+      },
+      {
+        "dialogue_index": 207,
+        "turn": 2,
+        "input_tokens": 1739,
+        "output_tokens": 50,
+        "usd": 0.0001939
+      },
+      {
+        "dialogue_index": 207,
+        "turn": 3,
+        "input_tokens": 1840,
+        "output_tokens": 108,
+        "usd": 0.0002272
+      },
+      {
+        "dialogue_index": 207,
+        "turn": 4,
+        "input_tokens": 5824,
+        "output_tokens": 322,
+        "usd": 0.0007112
+      },
+      {
+        "dialogue_index": 207,
+        "turn": 5,
+        "input_tokens": 6042,
+        "output_tokens": 406,
+        "usd": 0.0007666000000000001
+      },
+      {
+        "dialogue_index": 207,
+        "turn": 6,
+        "input_tokens": 6129,
+        "output_tokens": 567,
+        "usd": 0.0008397000000000001
+      },
+      {
+        "dialogue_index": 210,
+        "turn": 1,
+        "input_tokens": 5132,
+        "output_tokens": 78,
+        "usd": 0.0005444
+      },
+      {
+        "dialogue_index": 210,
+        "turn": 2,
+        "input_tokens": 911,
+        "output_tokens": 28,
+        "usd": 0.0001023
+      },
+      {
+        "dialogue_index": 210,
+        "turn": 3,
+        "input_tokens": 1815,
+        "output_tokens": 10,
+        "usd": 0.0001855
+      },
+      {
+        "dialogue_index": 210,
+        "turn": 4,
+        "input_tokens": 902,
+        "output_tokens": 44,
+        "usd": 0.0001078
+      },
+      {
+        "dialogue_index": 210,
+        "turn": 5,
+        "input_tokens": 1109,
+        "output_tokens": 71,
+        "usd": 0.0001393
+      },
+      {
+        "dialogue_index": 210,
+        "turn": 6,
+        "input_tokens": 2042,
+        "output_tokens": 36,
+        "usd": 0.00021860000000000003
+      },
+      {
+        "dialogue_index": 210,
+        "turn": 7,
+        "input_tokens": 2018,
+        "output_tokens": 39,
+        "usd": 0.0002174
+      },
+      {
+        "dialogue_index": 215,
+        "turn": 1,
+        "input_tokens": 1676,
+        "output_tokens": 8,
+        "usd": 0.0001708
+      },
+      {
+        "dialogue_index": 215,
+        "turn": 2,
+        "input_tokens": 1658,
+        "output_tokens": 41,
+        "usd": 0.0001822
+      },
+      {
+        "dialogue_index": 217,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 217,
+        "turn": 2,
+        "input_tokens": 1702,
+        "output_tokens": 9,
+        "usd": 0.00017380000000000002
+      },
+      {
+        "dialogue_index": 217,
+        "turn": 3,
+        "input_tokens": 2558,
+        "output_tokens": 113,
+        "usd": 0.00030100000000000005
+      },
+      {
+        "dialogue_index": 217,
+        "turn": 4,
+        "input_tokens": 5536,
+        "output_tokens": 315,
+        "usd": 0.0006796
+      },
+      {
+        "dialogue_index": 222,
+        "turn": 1,
+        "input_tokens": 5127,
+        "output_tokens": 72,
+        "usd": 0.0005415000000000001
+      },
+      {
+        "dialogue_index": 222,
+        "turn": 2,
+        "input_tokens": 714,
+        "output_tokens": 71,
+        "usd": 9.980000000000001e-05
+      },
+      {
+        "dialogue_index": 222,
+        "turn": 3,
+        "input_tokens": 1887,
+        "output_tokens": 87,
+        "usd": 0.00022350000000000004
+      },
+      {
+        "dialogue_index": 222,
+        "turn": 4,
+        "input_tokens": 5737,
+        "output_tokens": 305,
+        "usd": 0.0006956999999999999
+      },
+      {
+        "dialogue_index": 222,
+        "turn": 5,
+        "input_tokens": 5888,
+        "output_tokens": 405,
+        "usd": 0.0007508
+      },
+      {
+        "dialogue_index": 222,
+        "turn": 6,
+        "input_tokens": 3956,
+        "output_tokens": 241,
+        "usd": 0.000492
+      },
+      {
+        "dialogue_index": 222,
+        "turn": 7,
+        "input_tokens": 6049,
+        "output_tokens": 349,
+        "usd": 0.0007444999999999999
+      },
+      {
+        "dialogue_index": 222,
+        "turn": 8,
+        "input_tokens": 6398,
+        "output_tokens": 782,
+        "usd": 0.0009526000000000001
+      },
+      {
+        "dialogue_index": 224,
+        "turn": 1,
+        "input_tokens": 5139,
+        "output_tokens": 88,
+        "usd": 0.0005491000000000001
+      },
+      {
+        "dialogue_index": 224,
+        "turn": 2,
+        "input_tokens": 787,
+        "output_tokens": 69,
+        "usd": 0.00010630000000000001
+      },
+      {
+        "dialogue_index": 224,
+        "turn": 3,
+        "input_tokens": 1885,
+        "output_tokens": 85,
+        "usd": 0.0002225
+      },
+      {
+        "dialogue_index": 224,
+        "turn": 4,
+        "input_tokens": 5764,
+        "output_tokens": 301,
+        "usd": 0.0006968
+      },
+      {
+        "dialogue_index": 224,
+        "turn": 5,
+        "input_tokens": 5941,
+        "output_tokens": 393,
+        "usd": 0.0007513000000000001
+      },
+      {
+        "dialogue_index": 224,
+        "turn": 6,
+        "input_tokens": 6173,
+        "output_tokens": 405,
+        "usd": 0.0007793
+      },
+      {
+        "dialogue_index": 224,
+        "turn": 7,
+        "input_tokens": 6452,
+        "output_tokens": 362,
+        "usd": 0.00079
+      },
+      {
+        "dialogue_index": 224,
+        "turn": 8,
+        "input_tokens": 6563,
+        "output_tokens": 377,
+        "usd": 0.0008071
+      },
+      {
+        "dialogue_index": 228,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 63,
+        "usd": 0.00019260000000000002
+      },
+      {
+        "dialogue_index": 228,
+        "turn": 2,
+        "input_tokens": 948,
+        "output_tokens": 79,
+        "usd": 0.0001264
+      },
+      {
+        "dialogue_index": 228,
+        "turn": 3,
+        "input_tokens": 1013,
+        "output_tokens": 42,
+        "usd": 0.00011810000000000001
+      },
+      {
+        "dialogue_index": 228,
+        "turn": 4,
+        "input_tokens": 1043,
+        "output_tokens": 47,
+        "usd": 0.0001231
+      },
+      {
+        "dialogue_index": 229,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 18,
+        "usd": 0.0001747
+      },
+      {
+        "dialogue_index": 229,
+        "turn": 2,
+        "input_tokens": 4431,
+        "output_tokens": 227,
+        "usd": 0.0005339
+      },
+      {
+        "dialogue_index": 229,
+        "turn": 3,
+        "input_tokens": 5609,
+        "output_tokens": 248,
+        "usd": 0.0006601
+      },
+      {
+        "dialogue_index": 229,
+        "turn": 4,
+        "input_tokens": 5666,
+        "output_tokens": 248,
+        "usd": 0.0006658
+      },
+      {
+        "dialogue_index": 230,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 19,
+        "usd": 0.0001751
+      },
+      {
+        "dialogue_index": 230,
+        "turn": 2,
+        "input_tokens": 5260,
+        "output_tokens": 280,
+        "usd": 0.000638
+      },
+      {
+        "dialogue_index": 231,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 18,
+        "usd": 0.0001746
+      },
+      {
+        "dialogue_index": 231,
+        "turn": 2,
+        "input_tokens": 5325,
+        "output_tokens": 365,
+        "usd": 0.0006785000000000001
+      },
+      {
+        "dialogue_index": 234,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 42,
+        "usd": 0.00018450000000000004
+      },
+      {
+        "dialogue_index": 234,
+        "turn": 2,
+        "input_tokens": 1102,
+        "output_tokens": 18,
+        "usd": 0.00011740000000000001
+      },
+      {
+        "dialogue_index": 234,
+        "turn": 3,
+        "input_tokens": 752,
+        "output_tokens": 52,
+        "usd": 9.6e-05
+      },
+      {
+        "dialogue_index": 234,
+        "turn": 4,
+        "input_tokens": 1267,
+        "output_tokens": 104,
+        "usd": 0.0001683
+      },
+      {
+        "dialogue_index": 234,
+        "turn": 5,
+        "input_tokens": 1412,
+        "output_tokens": 49,
+        "usd": 0.0001608
+      },
+      {
+        "dialogue_index": 238,
+        "turn": 1,
+        "input_tokens": 1685,
+        "output_tokens": 82,
+        "usd": 0.00020130000000000001
+      },
+      {
+        "dialogue_index": 238,
+        "turn": 2,
+        "input_tokens": 5508,
+        "output_tokens": 251,
+        "usd": 0.0006512
+      },
+      {
+        "dialogue_index": 238,
+        "turn": 3,
+        "input_tokens": 4829,
+        "output_tokens": 209,
+        "usd": 0.0005665000000000001
+      },
+      {
+        "dialogue_index": 245,
+        "turn": 1,
+        "input_tokens": 1676,
+        "output_tokens": 21,
+        "usd": 0.00017600000000000002
+      },
+      {
+        "dialogue_index": 245,
+        "turn": 2,
+        "input_tokens": 4520,
+        "output_tokens": 127,
+        "usd": 0.0005028
+      },
+      {
+        "dialogue_index": 245,
+        "turn": 3,
+        "input_tokens": 4851,
+        "output_tokens": 203,
+        "usd": 0.0005663
+      },
+      {
+        "dialogue_index": 245,
+        "turn": 4,
+        "input_tokens": 1124,
+        "output_tokens": 46,
+        "usd": 0.0001308
+      },
+      {
+        "dialogue_index": 245,
+        "turn": 5,
+        "input_tokens": 4794,
+        "output_tokens": 172,
+        "usd": 0.0005482
+      },
+      {
+        "dialogue_index": 245,
+        "turn": 6,
+        "input_tokens": 4956,
+        "output_tokens": 187,
+        "usd": 0.0005704
+      },
+      {
+        "dialogue_index": 245,
+        "turn": 7,
+        "input_tokens": 4800,
+        "output_tokens": 165,
+        "usd": 0.000546
+      },
+      {
+        "dialogue_index": 245,
+        "turn": 8,
+        "input_tokens": 1149,
+        "output_tokens": 167,
+        "usd": 0.0001817
+      },
+      {
+        "dialogue_index": 248,
+        "turn": 1,
+        "input_tokens": 1689,
+        "output_tokens": 44,
+        "usd": 0.0001865
+      },
+      {
+        "dialogue_index": 248,
+        "turn": 2,
+        "input_tokens": 1854,
+        "output_tokens": 72,
+        "usd": 0.00021420000000000003
+      },
+      {
+        "dialogue_index": 248,
+        "turn": 3,
+        "input_tokens": 1861,
+        "output_tokens": 74,
+        "usd": 0.0002157
+      },
+      {
+        "dialogue_index": 254,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 254,
+        "turn": 2,
+        "input_tokens": 1699,
+        "output_tokens": 55,
+        "usd": 0.0001919
+      },
+      {
+        "dialogue_index": 254,
+        "turn": 3,
+        "input_tokens": 1844,
+        "output_tokens": 55,
+        "usd": 0.0002064
+      },
+      {
+        "dialogue_index": 254,
+        "turn": 4,
+        "input_tokens": 1934,
+        "output_tokens": 62,
+        "usd": 0.00021820000000000002
+      },
+      {
+        "dialogue_index": 254,
+        "turn": 5,
+        "input_tokens": 1959,
+        "output_tokens": 79,
+        "usd": 0.0002275
+      },
+      {
+        "dialogue_index": 255,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 19,
+        "usd": 0.0001753
+      },
+      {
+        "dialogue_index": 255,
+        "turn": 2,
+        "input_tokens": 1701,
+        "output_tokens": 55,
+        "usd": 0.00019210000000000003
+      },
+      {
+        "dialogue_index": 255,
+        "turn": 3,
+        "input_tokens": 1847,
+        "output_tokens": 50,
+        "usd": 0.00020470000000000002
+      },
+      {
+        "dialogue_index": 255,
+        "turn": 4,
+        "input_tokens": 1885,
+        "output_tokens": 61,
+        "usd": 0.0002129
+      },
+      {
+        "dialogue_index": 255,
+        "turn": 5,
+        "input_tokens": 1911,
+        "output_tokens": 66,
+        "usd": 0.00021750000000000003
+      },
+      {
+        "dialogue_index": 257,
+        "turn": 1,
+        "input_tokens": 5146,
+        "output_tokens": 102,
+        "usd": 0.0005554
+      },
+      {
+        "dialogue_index": 257,
+        "turn": 2,
+        "input_tokens": 832,
+        "output_tokens": 27,
+        "usd": 9.4e-05
+      },
+      {
+        "dialogue_index": 257,
+        "turn": 3,
+        "input_tokens": 1784,
+        "output_tokens": 10,
+        "usd": 0.00018240000000000002
+      },
+      {
+        "dialogue_index": 257,
+        "turn": 4,
+        "input_tokens": 996,
+        "output_tokens": 52,
+        "usd": 0.0001204
+      },
+      {
+        "dialogue_index": 257,
+        "turn": 5,
+        "input_tokens": 1010,
+        "output_tokens": 53,
+        "usd": 0.00012220000000000002
+      },
+      {
+        "dialogue_index": 257,
+        "turn": 6,
+        "input_tokens": 1943,
+        "output_tokens": 81,
+        "usd": 0.0002267
+      },
+      {
+        "dialogue_index": 261,
+        "turn": 1,
+        "input_tokens": 1682,
+        "output_tokens": 27,
+        "usd": 0.00017900000000000004
+      },
+      {
+        "dialogue_index": 261,
+        "turn": 2,
+        "input_tokens": 1735,
+        "output_tokens": 10,
+        "usd": 0.0001775
+      },
+      {
+        "dialogue_index": 261,
+        "turn": 3,
+        "input_tokens": 4526,
+        "output_tokens": 159,
+        "usd": 0.0005162
+      },
+      {
+        "dialogue_index": 261,
+        "turn": 4,
+        "input_tokens": 5548,
+        "output_tokens": 235,
+        "usd": 0.0006488
+      },
+      {
+        "dialogue_index": 261,
+        "turn": 5,
+        "input_tokens": 5817,
+        "output_tokens": 282,
+        "usd": 0.0006945
+      },
+      {
+        "dialogue_index": 263,
+        "turn": 1,
+        "input_tokens": 1682,
+        "output_tokens": 28,
+        "usd": 0.0001794
+      },
+      {
+        "dialogue_index": 263,
+        "turn": 2,
+        "input_tokens": 5352,
+        "output_tokens": 48,
+        "usd": 0.0005544
+      },
+      {
+        "dialogue_index": 263,
+        "turn": 3,
+        "input_tokens": 2410,
+        "output_tokens": 56,
+        "usd": 0.0002634
+      },
+      {
+        "dialogue_index": 263,
+        "turn": 4,
+        "input_tokens": 4494,
+        "output_tokens": 133,
+        "usd": 0.0005026000000000001
+      },
+      {
+        "dialogue_index": 263,
+        "turn": 5,
+        "input_tokens": 4706,
+        "output_tokens": 168,
+        "usd": 0.0005378000000000001
+      },
+      {
+        "dialogue_index": 264,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 264,
+        "turn": 2,
+        "input_tokens": 3478,
+        "output_tokens": 29,
+        "usd": 0.00035940000000000006
+      },
+      {
+        "dialogue_index": 264,
+        "turn": 3,
+        "input_tokens": 679,
+        "output_tokens": 11,
+        "usd": 7.230000000000001e-05
+      },
+      {
+        "dialogue_index": 264,
+        "turn": 4,
+        "input_tokens": 819,
+        "output_tokens": 43,
+        "usd": 9.910000000000001e-05
+      },
+      {
+        "dialogue_index": 264,
+        "turn": 5,
+        "input_tokens": 4705,
+        "output_tokens": 230,
+        "usd": 0.0005625
+      },
+      {
+        "dialogue_index": 264,
+        "turn": 6,
+        "input_tokens": 1162,
+        "output_tokens": 83,
+        "usd": 0.0001494
+      },
+      {
+        "dialogue_index": 275,
+        "turn": 1,
+        "input_tokens": 5216,
+        "output_tokens": 214,
+        "usd": 0.0006072
+      },
+      {
+        "dialogue_index": 275,
+        "turn": 2,
+        "input_tokens": 4960,
+        "output_tokens": 298,
+        "usd": 0.0006152
+      },
+      {
+        "dialogue_index": 275,
+        "turn": 3,
+        "input_tokens": 5191,
+        "output_tokens": 348,
+        "usd": 0.0006583000000000001
+      },
+      {
+        "dialogue_index": 279,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 279,
+        "turn": 2,
+        "input_tokens": 1754,
+        "output_tokens": 70,
+        "usd": 0.0002034
+      },
+      {
+        "dialogue_index": 285,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 26,
+        "usd": 0.0001778
+      },
+      {
+        "dialogue_index": 285,
+        "turn": 2,
+        "input_tokens": 1711,
+        "output_tokens": 70,
+        "usd": 0.00019910000000000001
+      },
+      {
+        "dialogue_index": 294,
+        "turn": 1,
+        "input_tokens": 1684,
+        "output_tokens": 44,
+        "usd": 0.000186
+      },
+      {
+        "dialogue_index": 294,
+        "turn": 2,
+        "input_tokens": 4598,
+        "output_tokens": 65,
+        "usd": 0.00048580000000000004
+      },
+      {
+        "dialogue_index": 294,
+        "turn": 3,
+        "input_tokens": 4619,
+        "output_tokens": 330,
+        "usd": 0.0005939000000000001
+      },
+      {
+        "dialogue_index": 297,
+        "turn": 1,
+        "input_tokens": 5175,
+        "output_tokens": 207,
+        "usd": 0.0006003
+      },
+      {
+        "dialogue_index": 297,
+        "turn": 2,
+        "input_tokens": 4707,
+        "output_tokens": 268,
+        "usd": 0.0005779
+      },
+      {
+        "dialogue_index": 297,
+        "turn": 3,
+        "input_tokens": 4800,
+        "output_tokens": 358,
+        "usd": 0.0006232000000000001
+      },
+      {
+        "dialogue_index": 299,
+        "turn": 1,
+        "input_tokens": 5181,
+        "output_tokens": 216,
+        "usd": 0.0006045
+      },
+      {
+        "dialogue_index": 299,
+        "turn": 2,
+        "input_tokens": 4722,
+        "output_tokens": 277,
+        "usd": 0.0005830000000000001
+      },
+      {
+        "dialogue_index": 299,
+        "turn": 3,
+        "input_tokens": 4876,
+        "output_tokens": 347,
+        "usd": 0.0006264
+      },
+      {
+        "dialogue_index": 301,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 42,
+        "usd": 0.00018450000000000004
+      },
+      {
+        "dialogue_index": 301,
+        "turn": 2,
+        "input_tokens": 4657,
+        "output_tokens": 54,
+        "usd": 0.0004873
+      },
+      {
+        "dialogue_index": 301,
+        "turn": 3,
+        "input_tokens": 4324,
+        "output_tokens": 159,
+        "usd": 0.0004960000000000001
+      },
+      {
+        "dialogue_index": 301,
+        "turn": 4,
+        "input_tokens": 4829,
+        "output_tokens": 307,
+        "usd": 0.0006057
+      },
+      {
+        "dialogue_index": 301,
+        "turn": 5,
+        "input_tokens": 4975,
+        "output_tokens": 294,
+        "usd": 0.0006151
+      },
+      {
+        "dialogue_index": 301,
+        "turn": 6,
+        "input_tokens": 2980,
+        "output_tokens": 297,
+        "usd": 0.00041680000000000005
+      },
+      {
+        "dialogue_index": 312,
+        "turn": 1,
+        "input_tokens": 5158,
+        "output_tokens": 111,
+        "usd": 0.0005602000000000001
+      },
+      {
+        "dialogue_index": 312,
+        "turn": 2,
+        "input_tokens": 840,
+        "output_tokens": 27,
+        "usd": 9.48e-05
+      },
+      {
+        "dialogue_index": 312,
+        "turn": 3,
+        "input_tokens": 1729,
+        "output_tokens": 82,
+        "usd": 0.0002057
+      },
+      {
+        "dialogue_index": 315,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 18,
+        "usd": 0.0001746
+      },
+      {
+        "dialogue_index": 315,
+        "turn": 2,
+        "input_tokens": 3406,
+        "output_tokens": 183,
+        "usd": 0.0004138000000000001
+      },
+      {
+        "dialogue_index": 316,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 316,
+        "turn": 2,
+        "input_tokens": 1708,
+        "output_tokens": 75,
+        "usd": 0.0002008
+      },
+      {
+        "dialogue_index": 317,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 19,
+        "usd": 0.0001751
+      },
+      {
+        "dialogue_index": 317,
+        "turn": 2,
+        "input_tokens": 1708,
+        "output_tokens": 88,
+        "usd": 0.000206
+      },
+      {
+        "dialogue_index": 321,
+        "turn": 1,
+        "input_tokens": 1676,
+        "output_tokens": 21,
+        "usd": 0.00017600000000000002
+      },
+      {
+        "dialogue_index": 321,
+        "turn": 2,
+        "input_tokens": 4511,
+        "output_tokens": 57,
+        "usd": 0.00047389999999999997
+      },
+      {
+        "dialogue_index": 321,
+        "turn": 3,
+        "input_tokens": 1121,
+        "output_tokens": 84,
+        "usd": 0.00014570000000000002
+      },
+      {
+        "dialogue_index": 327,
+        "turn": 1,
+        "input_tokens": 5196,
+        "output_tokens": 267,
+        "usd": 0.0006264
+      },
+      {
+        "dialogue_index": 327,
+        "turn": 2,
+        "input_tokens": 4864,
+        "output_tokens": 319,
+        "usd": 0.0006140000000000001
+      },
+      {
+        "dialogue_index": 327,
+        "turn": 3,
+        "input_tokens": 5017,
+        "output_tokens": 436,
+        "usd": 0.0006761
+      },
+      {
+        "dialogue_index": 327,
+        "turn": 4,
+        "input_tokens": 3083,
+        "output_tokens": 126,
+        "usd": 0.0003587
+      },
+      {
+        "dialogue_index": 327,
+        "turn": 5,
+        "input_tokens": 4994,
+        "output_tokens": 570,
+        "usd": 0.0007274
+      },
+      {
+        "dialogue_index": 327,
+        "turn": 6,
+        "input_tokens": 2187,
+        "output_tokens": 286,
+        "usd": 0.0003331
+      },
+      {
+        "dialogue_index": 332,
+        "turn": 1,
+        "input_tokens": 5165,
+        "output_tokens": 114,
+        "usd": 0.0005621
+      },
+      {
+        "dialogue_index": 332,
+        "turn": 2,
+        "input_tokens": 645,
+        "output_tokens": 16,
+        "usd": 7.09e-05
+      },
+      {
+        "dialogue_index": 332,
+        "turn": 3,
+        "input_tokens": 905,
+        "output_tokens": 68,
+        "usd": 0.0001177
+      },
+      {
+        "dialogue_index": 332,
+        "turn": 4,
+        "input_tokens": 1008,
+        "output_tokens": 141,
+        "usd": 0.00015720000000000003
+      },
+      {
+        "dialogue_index": 339,
+        "turn": 1,
+        "input_tokens": 5216,
+        "output_tokens": 308,
+        "usd": 0.0006448000000000001
+      },
+      {
+        "dialogue_index": 339,
+        "turn": 2,
+        "input_tokens": 1183,
+        "output_tokens": 91,
+        "usd": 0.00015470000000000002
+      },
+      {
+        "dialogue_index": 339,
+        "turn": 3,
+        "input_tokens": 4957,
+        "output_tokens": 430,
+        "usd": 0.0006677
+      },
+      {
+        "dialogue_index": 339,
+        "turn": 4,
+        "input_tokens": 2098,
+        "output_tokens": 147,
+        "usd": 0.0002686
+      },
+      {
+        "dialogue_index": 339,
+        "turn": 5,
+        "input_tokens": 2112,
+        "output_tokens": 152,
+        "usd": 0.000272
+      },
+      {
+        "dialogue_index": 348,
+        "turn": 1,
+        "input_tokens": 5149,
+        "output_tokens": 111,
+        "usd": 0.0005593000000000001
+      },
+      {
+        "dialogue_index": 348,
+        "turn": 2,
+        "input_tokens": 821,
+        "output_tokens": 13,
+        "usd": 8.730000000000001e-05
+      },
+      {
+        "dialogue_index": 348,
+        "turn": 3,
+        "input_tokens": 5287,
+        "output_tokens": 384,
+        "usd": 0.0006823
+      },
+      {
+        "dialogue_index": 348,
+        "turn": 4,
+        "input_tokens": 2108,
+        "output_tokens": 49,
+        "usd": 0.00023040000000000002
+      },
+      {
+        "dialogue_index": 348,
+        "turn": 5,
+        "input_tokens": 3912,
+        "output_tokens": 132,
+        "usd": 0.000444
+      },
+      {
+        "dialogue_index": 348,
+        "turn": 6,
+        "input_tokens": 2149,
+        "output_tokens": 52,
+        "usd": 0.0002357
+      },
+      {
+        "dialogue_index": 352,
+        "turn": 1,
+        "input_tokens": 5172,
+        "output_tokens": 145,
+        "usd": 0.0005752
+      },
+      {
+        "dialogue_index": 352,
+        "turn": 2,
+        "input_tokens": 636,
+        "output_tokens": 116,
+        "usd": 0.00011
+      },
+      {
+        "dialogue_index": 354,
+        "turn": 1,
+        "input_tokens": 5158,
+        "output_tokens": 102,
+        "usd": 0.0005566
+      },
+      {
+        "dialogue_index": 354,
+        "turn": 2,
+        "input_tokens": 624,
+        "output_tokens": 99,
+        "usd": 0.000102
+      },
+      {
+        "dialogue_index": 356,
+        "turn": 1,
+        "input_tokens": 1672,
+        "output_tokens": 9,
+        "usd": 0.0001708
+      },
+      {
+        "dialogue_index": 356,
+        "turn": 2,
+        "input_tokens": 4506,
+        "output_tokens": 260,
+        "usd": 0.0005546
+      },
+      {
+        "dialogue_index": 356,
+        "turn": 3,
+        "input_tokens": 5090,
+        "output_tokens": 339,
+        "usd": 0.0006446000000000001
+      },
+      {
+        "dialogue_index": 356,
+        "turn": 4,
+        "input_tokens": 1326,
+        "output_tokens": 107,
+        "usd": 0.0001754
+      },
+      {
+        "dialogue_index": 365,
+        "turn": 1,
+        "input_tokens": 5112,
+        "output_tokens": 45,
+        "usd": 0.0005292000000000001
+      },
+      {
+        "dialogue_index": 365,
+        "turn": 2,
+        "input_tokens": 2429,
+        "output_tokens": 68,
+        "usd": 0.0002701
+      },
+      {
+        "dialogue_index": 365,
+        "turn": 3,
+        "input_tokens": 1039,
+        "output_tokens": 39,
+        "usd": 0.0001195
+      },
+      {
+        "dialogue_index": 365,
+        "turn": 4,
+        "input_tokens": 5473,
+        "output_tokens": 182,
+        "usd": 0.0006201000000000001
+      },
+      {
+        "dialogue_index": 365,
+        "turn": 5,
+        "input_tokens": 1284,
+        "output_tokens": 9,
+        "usd": 0.000132
+      },
+      {
+        "dialogue_index": 365,
+        "turn": 6,
+        "input_tokens": 4842,
+        "output_tokens": 314,
+        "usd": 0.0006098000000000001
+      },
+      {
+        "dialogue_index": 365,
+        "turn": 7,
+        "input_tokens": 1384,
+        "output_tokens": 196,
+        "usd": 0.0002168
+      },
+      {
+        "dialogue_index": 366,
+        "turn": 1,
+        "input_tokens": 1679,
+        "output_tokens": 20,
+        "usd": 0.0001759
+      },
+      {
+        "dialogue_index": 366,
+        "turn": 2,
+        "input_tokens": 835,
+        "output_tokens": 42,
+        "usd": 0.0001003
+      },
+      {
+        "dialogue_index": 366,
+        "turn": 3,
+        "input_tokens": 1113,
+        "output_tokens": 38,
+        "usd": 0.0001265
+      },
+      {
+        "dialogue_index": 366,
+        "turn": 4,
+        "input_tokens": 928,
+        "output_tokens": 38,
+        "usd": 0.00010800000000000001
+      },
+      {
+        "dialogue_index": 366,
+        "turn": 5,
+        "input_tokens": 926,
+        "output_tokens": 82,
+        "usd": 0.0001254
+      },
+      {
+        "dialogue_index": 372,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 26,
+        "usd": 0.00017790000000000001
+      },
+      {
+        "dialogue_index": 372,
+        "turn": 2,
+        "input_tokens": 1834,
+        "output_tokens": 54,
+        "usd": 0.000205
+      },
+      {
+        "dialogue_index": 372,
+        "turn": 3,
+        "input_tokens": 3666,
+        "output_tokens": 249,
+        "usd": 0.00046620000000000006
+      },
+      {
+        "dialogue_index": 372,
+        "turn": 4,
+        "input_tokens": 2070,
+        "output_tokens": 137,
+        "usd": 0.0002618
+      },
+      {
+        "dialogue_index": 372,
+        "turn": 5,
+        "input_tokens": 2104,
+        "output_tokens": 158,
+        "usd": 0.00027360000000000004
+      },
+      {
+        "dialogue_index": 372,
+        "turn": 6,
+        "input_tokens": 2082,
+        "output_tokens": 229,
+        "usd": 0.0002998
+      },
+      {
+        "dialogue_index": 377,
+        "turn": 1,
+        "input_tokens": 1673,
+        "output_tokens": 7,
+        "usd": 0.00017010000000000001
+      },
+      {
+        "dialogue_index": 377,
+        "turn": 2,
+        "input_tokens": 4323,
+        "output_tokens": 170,
+        "usd": 0.0005003
+      },
+      {
+        "dialogue_index": 377,
+        "turn": 3,
+        "input_tokens": 5458,
+        "output_tokens": 273,
+        "usd": 0.000655
+      },
+      {
+        "dialogue_index": 377,
+        "turn": 4,
+        "input_tokens": 5602,
+        "output_tokens": 250,
+        "usd": 0.0006602
+      },
+      {
+        "dialogue_index": 382,
+        "turn": 1,
+        "input_tokens": 5215,
+        "output_tokens": 234,
+        "usd": 0.0006151
+      },
+      {
+        "dialogue_index": 382,
+        "turn": 2,
+        "input_tokens": 863,
+        "output_tokens": 51,
+        "usd": 0.00010670000000000002
+      },
+      {
+        "dialogue_index": 382,
+        "turn": 3,
+        "input_tokens": 963,
+        "output_tokens": 71,
+        "usd": 0.00012470000000000002
+      },
+      {
+        "dialogue_index": 382,
+        "turn": 4,
+        "input_tokens": 2028,
+        "output_tokens": 93,
+        "usd": 0.00024
+      },
+      {
+        "dialogue_index": 382,
+        "turn": 5,
+        "input_tokens": 2012,
+        "output_tokens": 22,
+        "usd": 0.00021000000000000004
+      },
+      {
+        "dialogue_index": 385,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 77,
+        "usd": 0.00019820000000000002
+      },
+      {
+        "dialogue_index": 385,
+        "turn": 2,
+        "input_tokens": 1845,
+        "output_tokens": 95,
+        "usd": 0.0002225
+      },
+      {
+        "dialogue_index": 385,
+        "turn": 3,
+        "input_tokens": 1915,
+        "output_tokens": 115,
+        "usd": 0.0002375
+      },
+      {
+        "dialogue_index": 385,
+        "turn": 4,
+        "input_tokens": 1960,
+        "output_tokens": 102,
+        "usd": 0.0002368
+      },
+      {
+        "dialogue_index": 385,
+        "turn": 5,
+        "input_tokens": 1997,
+        "output_tokens": 96,
+        "usd": 0.00023810000000000001
+      },
+      {
+        "dialogue_index": 385,
+        "turn": 6,
+        "input_tokens": 2014,
+        "output_tokens": 100,
+        "usd": 0.0002414
+      },
+      {
+        "dialogue_index": 385,
+        "turn": 7,
+        "input_tokens": 2000,
+        "output_tokens": 82,
+        "usd": 0.00023280000000000002
+      },
+      {
+        "dialogue_index": 385,
+        "turn": 8,
+        "input_tokens": 5799,
+        "output_tokens": 110,
+        "usd": 0.0006239
+      },
+      {
+        "dialogue_index": 392,
+        "turn": 1,
+        "input_tokens": 5152,
+        "output_tokens": 115,
+        "usd": 0.0005612
+      },
+      {
+        "dialogue_index": 392,
+        "turn": 2,
+        "input_tokens": 729,
+        "output_tokens": 58,
+        "usd": 9.61e-05
+      },
+      {
+        "dialogue_index": 392,
+        "turn": 3,
+        "input_tokens": 3632,
+        "output_tokens": 132,
+        "usd": 0.00041600000000000003
+      },
+      {
+        "dialogue_index": 392,
+        "turn": 4,
+        "input_tokens": 2076,
+        "output_tokens": 61,
+        "usd": 0.00023200000000000003
+      },
+      {
+        "dialogue_index": 392,
+        "turn": 5,
+        "input_tokens": 4103,
+        "output_tokens": 198,
+        "usd": 0.0004895
+      },
+      {
+        "dialogue_index": 392,
+        "turn": 6,
+        "input_tokens": 2330,
+        "output_tokens": 101,
+        "usd": 0.0002734
+      },
+      {
+        "dialogue_index": 392,
+        "turn": 7,
+        "input_tokens": 2182,
+        "output_tokens": 21,
+        "usd": 0.00022660000000000003
+      },
+      {
+        "dialogue_index": 392,
+        "turn": 8,
+        "input_tokens": 2037,
+        "output_tokens": 67,
+        "usd": 0.00023050000000000002
+      },
+      {
+        "dialogue_index": 401,
+        "turn": 1,
+        "input_tokens": 1685,
+        "output_tokens": 82,
+        "usd": 0.00020130000000000001
+      },
+      {
+        "dialogue_index": 401,
+        "turn": 2,
+        "input_tokens": 5500,
+        "output_tokens": 94,
+        "usd": 0.0005876000000000001
+      },
+      {
+        "dialogue_index": 401,
+        "turn": 3,
+        "input_tokens": 5532,
+        "output_tokens": 308,
+        "usd": 0.0006764
+      },
+      {
+        "dialogue_index": 401,
+        "turn": 4,
+        "input_tokens": 5955,
+        "output_tokens": 447,
+        "usd": 0.0007743
+      },
+      {
+        "dialogue_index": 406,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 406,
+        "turn": 2,
+        "input_tokens": 1771,
+        "output_tokens": 110,
+        "usd": 0.00022110000000000003
+      },
+      {
+        "dialogue_index": 406,
+        "turn": 3,
+        "input_tokens": 1996,
+        "output_tokens": 163,
+        "usd": 0.0002648
+      },
+      {
+        "dialogue_index": 407,
+        "turn": 1,
+        "input_tokens": 1683,
+        "output_tokens": 28,
+        "usd": 0.0001795
+      },
+      {
+        "dialogue_index": 407,
+        "turn": 2,
+        "input_tokens": 1802,
+        "output_tokens": 71,
+        "usd": 0.00020860000000000003
+      },
+      {
+        "dialogue_index": 407,
+        "turn": 3,
+        "input_tokens": 1998,
+        "output_tokens": 93,
+        "usd": 0.000237
+      },
+      {
+        "dialogue_index": 408,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 27,
+        "usd": 0.00017830000000000002
+      },
+      {
+        "dialogue_index": 408,
+        "turn": 2,
+        "input_tokens": 3478,
+        "output_tokens": 193,
+        "usd": 0.00042500000000000003
+      },
+      {
+        "dialogue_index": 408,
+        "turn": 3,
+        "input_tokens": 1971,
+        "output_tokens": 140,
+        "usd": 0.0002531
+      },
+      {
+        "dialogue_index": 411,
+        "turn": 1,
+        "input_tokens": 1680,
+        "output_tokens": 43,
+        "usd": 0.00018519999999999998
+      },
+      {
+        "dialogue_index": 411,
+        "turn": 2,
+        "input_tokens": 1748,
+        "output_tokens": 78,
+        "usd": 0.000206
+      },
+      {
+        "dialogue_index": 413,
+        "turn": 1,
+        "input_tokens": 1681,
+        "output_tokens": 28,
+        "usd": 0.00017930000000000002
+      },
+      {
+        "dialogue_index": 413,
+        "turn": 2,
+        "input_tokens": 1736,
+        "output_tokens": 51,
+        "usd": 0.00019400000000000003
+      },
+      {
+        "dialogue_index": 415,
+        "turn": 1,
+        "input_tokens": 1681,
+        "output_tokens": 27,
+        "usd": 0.00017890000000000004
+      },
+      {
+        "dialogue_index": 415,
+        "turn": 2,
+        "input_tokens": 3489,
+        "output_tokens": 37,
+        "usd": 0.0003637
+      },
+      {
+        "dialogue_index": 415,
+        "turn": 3,
+        "input_tokens": 721,
+        "output_tokens": 54,
+        "usd": 9.370000000000001e-05
+      },
+      {
+        "dialogue_index": 423,
+        "turn": 1,
+        "input_tokens": 1676,
+        "output_tokens": 42,
+        "usd": 0.00018440000000000004
+      },
+      {
+        "dialogue_index": 423,
+        "turn": 2,
+        "input_tokens": 4810,
+        "output_tokens": 281,
+        "usd": 0.0005934
+      },
+      {
+        "dialogue_index": 423,
+        "turn": 3,
+        "input_tokens": 5195,
+        "output_tokens": 360,
+        "usd": 0.0006635
+      },
+      {
+        "dialogue_index": 425,
+        "turn": 1,
+        "input_tokens": 1679,
+        "output_tokens": 33,
+        "usd": 0.00018109999999999998
+      },
+      {
+        "dialogue_index": 425,
+        "turn": 2,
+        "input_tokens": 4609,
+        "output_tokens": 116,
+        "usd": 0.0005073
+      },
+      {
+        "dialogue_index": 425,
+        "turn": 3,
+        "input_tokens": 4587,
+        "output_tokens": 376,
+        "usd": 0.0006091
+      },
+      {
+        "dialogue_index": 428,
+        "turn": 1,
+        "input_tokens": 5146,
+        "output_tokens": 86,
+        "usd": 0.000549
+      },
+      {
+        "dialogue_index": 428,
+        "turn": 2,
+        "input_tokens": 837,
+        "output_tokens": 19,
+        "usd": 9.13e-05
+      },
+      {
+        "dialogue_index": 428,
+        "turn": 3,
+        "input_tokens": 1784,
+        "output_tokens": 88,
+        "usd": 0.00021360000000000001
+      },
+      {
+        "dialogue_index": 430,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 19,
+        "usd": 0.0001751
+      },
+      {
+        "dialogue_index": 430,
+        "turn": 2,
+        "input_tokens": 1707,
+        "output_tokens": 70,
+        "usd": 0.0001987
+      },
+      {
+        "dialogue_index": 431,
+        "turn": 1,
+        "input_tokens": 1680,
+        "output_tokens": 27,
+        "usd": 0.0001788
+      },
+      {
+        "dialogue_index": 431,
+        "turn": 2,
+        "input_tokens": 1738,
+        "output_tokens": 63,
+        "usd": 0.000199
+      },
+      {
+        "dialogue_index": 432,
+        "turn": 1,
+        "input_tokens": 1680,
+        "output_tokens": 26,
+        "usd": 0.0001784
+      },
+      {
+        "dialogue_index": 432,
+        "turn": 2,
+        "input_tokens": 1734,
+        "output_tokens": 89,
+        "usd": 0.000209
+      },
+      {
+        "dialogue_index": 435,
+        "turn": 1,
+        "input_tokens": 1676,
+        "output_tokens": 19,
+        "usd": 0.00017520000000000003
+      },
+      {
+        "dialogue_index": 435,
+        "turn": 2,
+        "input_tokens": 1738,
+        "output_tokens": 65,
+        "usd": 0.0001998
+      },
+      {
+        "dialogue_index": 438,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 438,
+        "turn": 2,
+        "input_tokens": 1709,
+        "output_tokens": 150,
+        "usd": 0.0002309
+      },
+      {
+        "dialogue_index": 439,
+        "turn": 1,
+        "input_tokens": 1678,
+        "output_tokens": 42,
+        "usd": 0.00018460000000000001
+      },
+      {
+        "dialogue_index": 439,
+        "turn": 2,
+        "input_tokens": 2867,
+        "output_tokens": 37,
+        "usd": 0.0003015
+      },
+      {
+        "dialogue_index": 439,
+        "turn": 3,
+        "input_tokens": 845,
+        "output_tokens": 91,
+        "usd": 0.00012090000000000001
+      },
+      {
+        "dialogue_index": 443,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 21,
+        "usd": 0.00017610000000000002
+      },
+      {
+        "dialogue_index": 443,
+        "turn": 2,
+        "input_tokens": 1040,
+        "output_tokens": 71,
+        "usd": 0.0001324
+      },
+      {
+        "dialogue_index": 451,
+        "turn": 1,
+        "input_tokens": 5162,
+        "output_tokens": 145,
+        "usd": 0.0005742000000000001
+      },
+      {
+        "dialogue_index": 451,
+        "turn": 2,
+        "input_tokens": 746,
+        "output_tokens": 73,
+        "usd": 0.00010380000000000002
+      },
+      {
+        "dialogue_index": 460,
+        "turn": 1,
+        "input_tokens": 5234,
+        "output_tokens": 330,
+        "usd": 0.0006554
+      },
+      {
+        "dialogue_index": 460,
+        "turn": 2,
+        "input_tokens": 5057,
+        "output_tokens": 327,
+        "usd": 0.0006365000000000001
+      },
+      {
+        "dialogue_index": 460,
+        "turn": 3,
+        "input_tokens": 1255,
+        "output_tokens": 185,
+        "usd": 0.0001995
+      },
+      {
+        "dialogue_index": 462,
+        "turn": 1,
+        "input_tokens": 5221,
+        "output_tokens": 300,
+        "usd": 0.0006421
+      },
+      {
+        "dialogue_index": 462,
+        "turn": 2,
+        "input_tokens": 4871,
+        "output_tokens": 178,
+        "usd": 0.0005583000000000001
+      },
+      {
+        "dialogue_index": 462,
+        "turn": 3,
+        "input_tokens": 1052,
+        "output_tokens": 141,
+        "usd": 0.00016160000000000002
+      },
+      {
+        "dialogue_index": 464,
+        "turn": 1,
+        "input_tokens": 5231,
+        "output_tokens": 330,
+        "usd": 0.0006551
+      },
+      {
+        "dialogue_index": 464,
+        "turn": 2,
+        "input_tokens": 4908,
+        "output_tokens": 202,
+        "usd": 0.0005716
+      },
+      {
+        "dialogue_index": 464,
+        "turn": 3,
+        "input_tokens": 1056,
+        "output_tokens": 127,
+        "usd": 0.0001564
+      },
+      {
+        "dialogue_index": 467,
+        "turn": 1,
+        "input_tokens": 1681,
+        "output_tokens": 93,
+        "usd": 0.0002053
+      },
+      {
+        "dialogue_index": 467,
+        "turn": 2,
+        "input_tokens": 1016,
+        "output_tokens": 184,
+        "usd": 0.00017520000000000003
+      },
+      {
+        "dialogue_index": 468,
+        "turn": 1,
+        "input_tokens": 5255,
+        "output_tokens": 397,
+        "usd": 0.0006843000000000001
+      },
+      {
+        "dialogue_index": 468,
+        "turn": 2,
+        "input_tokens": 6087,
+        "output_tokens": 855,
+        "usd": 0.0009507000000000001
+      },
+      {
+        "dialogue_index": 469,
+        "turn": 1,
+        "input_tokens": 5214,
+        "output_tokens": 333,
+        "usd": 0.0006546000000000001
+      },
+      {
+        "dialogue_index": 469,
+        "turn": 2,
+        "input_tokens": 4832,
+        "output_tokens": 373,
+        "usd": 0.0006324
+      },
+      {
+        "dialogue_index": 471,
+        "turn": 1,
+        "input_tokens": 5241,
+        "output_tokens": 360,
+        "usd": 0.0006681
+      },
+      {
+        "dialogue_index": 471,
+        "turn": 2,
+        "input_tokens": 4946,
+        "output_tokens": 208,
+        "usd": 0.0005778000000000001
+      },
+      {
+        "dialogue_index": 471,
+        "turn": 3,
+        "input_tokens": 4855,
+        "output_tokens": 523,
+        "usd": 0.0006947000000000001
+      },
+      {
+        "dialogue_index": 472,
+        "turn": 1,
+        "input_tokens": 5239,
+        "output_tokens": 345,
+        "usd": 0.0006619000000000001
+      },
+      {
+        "dialogue_index": 472,
+        "turn": 2,
+        "input_tokens": 4932,
+        "output_tokens": 193,
+        "usd": 0.0005704
+      },
+      {
+        "dialogue_index": 472,
+        "turn": 3,
+        "input_tokens": 4765,
+        "output_tokens": 382,
+        "usd": 0.0006293000000000001
+      },
+      {
+        "dialogue_index": 480,
+        "turn": 1,
+        "input_tokens": 5229,
+        "output_tokens": 325,
+        "usd": 0.0006529000000000001
+      },
+      {
+        "dialogue_index": 480,
+        "turn": 2,
+        "input_tokens": 4954,
+        "output_tokens": 196,
+        "usd": 0.0005738
+      },
+      {
+        "dialogue_index": 480,
+        "turn": 3,
+        "input_tokens": 951,
+        "output_tokens": 89,
+        "usd": 0.0001307
+      },
+      {
+        "dialogue_index": 481,
+        "turn": 1,
+        "input_tokens": 5223,
+        "output_tokens": 306,
+        "usd": 0.0006447
+      },
+      {
+        "dialogue_index": 481,
+        "turn": 2,
+        "input_tokens": 4910,
+        "output_tokens": 136,
+        "usd": 0.0005454
+      },
+      {
+        "dialogue_index": 481,
+        "turn": 3,
+        "input_tokens": 4684,
+        "output_tokens": 454,
+        "usd": 0.00065
+      },
+      {
+        "dialogue_index": 490,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 59,
+        "usd": 0.00019130000000000001
+      },
+      {
+        "dialogue_index": 490,
+        "turn": 2,
+        "input_tokens": 1033,
+        "output_tokens": 93,
+        "usd": 0.0001405
+      },
+      {
+        "dialogue_index": 490,
+        "turn": 3,
+        "input_tokens": 1160,
+        "output_tokens": 87,
+        "usd": 0.0001508
+      },
+      {
+        "dialogue_index": 490,
+        "turn": 4,
+        "input_tokens": 1394,
+        "output_tokens": 175,
+        "usd": 0.0002094
+      },
+      {
+        "dialogue_index": 493,
+        "turn": 1,
+        "input_tokens": 5287,
+        "output_tokens": 452,
+        "usd": 0.0007095000000000001
+      },
+      {
+        "dialogue_index": 493,
+        "turn": 2,
+        "input_tokens": 5371,
+        "output_tokens": 430,
+        "usd": 0.0007091
+      },
+      {
+        "dialogue_index": 493,
+        "turn": 3,
+        "input_tokens": 5492,
+        "output_tokens": 689,
+        "usd": 0.0008248000000000001
+      },
+      {
+        "dialogue_index": 501,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 19,
+        "usd": 0.0001751
+      },
+      {
+        "dialogue_index": 501,
+        "turn": 2,
+        "input_tokens": 1765,
+        "output_tokens": 12,
+        "usd": 0.00018130000000000002
+      },
+      {
+        "dialogue_index": 501,
+        "turn": 3,
+        "input_tokens": 2772,
+        "output_tokens": 128,
+        "usd": 0.0003284
+      },
+      {
+        "dialogue_index": 501,
+        "turn": 4,
+        "input_tokens": 1894,
+        "output_tokens": 80,
+        "usd": 0.00022140000000000001
+      },
+      {
+        "dialogue_index": 501,
+        "turn": 5,
+        "input_tokens": 2041,
+        "output_tokens": 109,
+        "usd": 0.0002477
+      },
+      {
+        "dialogue_index": 502,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 502,
+        "turn": 2,
+        "input_tokens": 3522,
+        "output_tokens": 121,
+        "usd": 0.0004006
+      },
+      {
+        "dialogue_index": 502,
+        "turn": 3,
+        "input_tokens": 1913,
+        "output_tokens": 208,
+        "usd": 0.0002745
+      },
+      {
+        "dialogue_index": 502,
+        "turn": 4,
+        "input_tokens": 2131,
+        "output_tokens": 218,
+        "usd": 0.00030030000000000004
+      },
+      {
+        "dialogue_index": 510,
+        "turn": 1,
+        "input_tokens": 1675,
+        "output_tokens": 31,
+        "usd": 0.0001799
+      },
+      {
+        "dialogue_index": 510,
+        "turn": 2,
+        "input_tokens": 1718,
+        "output_tokens": 73,
+        "usd": 0.000201
+      },
+      {
+        "dialogue_index": 510,
+        "turn": 3,
+        "input_tokens": 1900,
+        "output_tokens": 99,
+        "usd": 0.0002296
+      },
+      {
+        "dialogue_index": 512,
+        "turn": 1,
+        "input_tokens": 1682,
+        "output_tokens": 28,
+        "usd": 0.0001794
+      },
+      {
+        "dialogue_index": 512,
+        "turn": 2,
+        "input_tokens": 5334,
+        "output_tokens": 191,
+        "usd": 0.0006098
+      },
+      {
+        "dialogue_index": 512,
+        "turn": 3,
+        "input_tokens": 4717,
+        "output_tokens": 167,
+        "usd": 0.0005385
+      },
+      {
+        "dialogue_index": 513,
+        "turn": 1,
+        "input_tokens": 5167,
+        "output_tokens": 211,
+        "usd": 0.0006011
+      },
+      {
+        "dialogue_index": 513,
+        "turn": 2,
+        "input_tokens": 4717,
+        "output_tokens": 314,
+        "usd": 0.0005973
+      },
+      {
+        "dialogue_index": 514,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 514,
+        "turn": 2,
+        "input_tokens": 1736,
+        "output_tokens": 6,
+        "usd": 0.00017600000000000002
+      },
+      {
+        "dialogue_index": 514,
+        "turn": 3,
+        "input_tokens": 4323,
+        "output_tokens": 161,
+        "usd": 0.0004967
+      },
+      {
+        "dialogue_index": 514,
+        "turn": 4,
+        "input_tokens": 4726,
+        "output_tokens": 147,
+        "usd": 0.0005314
+      },
+      {
+        "dialogue_index": 514,
+        "turn": 5,
+        "input_tokens": 4716,
+        "output_tokens": 183,
+        "usd": 0.0005448
+      },
+      {
+        "dialogue_index": 518,
+        "turn": 1,
+        "input_tokens": 1682,
+        "output_tokens": 28,
+        "usd": 0.0001794
+      },
+      {
+        "dialogue_index": 518,
+        "turn": 2,
+        "input_tokens": 1771,
+        "output_tokens": 11,
+        "usd": 0.00018150000000000002
+      },
+      {
+        "dialogue_index": 518,
+        "turn": 3,
+        "input_tokens": 663,
+        "output_tokens": 39,
+        "usd": 8.190000000000001e-05
+      },
+      {
+        "dialogue_index": 518,
+        "turn": 4,
+        "input_tokens": 893,
+        "output_tokens": 42,
+        "usd": 0.0001061
+      },
+      {
+        "dialogue_index": 524,
+        "turn": 1,
+        "input_tokens": 5178,
+        "output_tokens": 217,
+        "usd": 0.0006046000000000001
+      },
+      {
+        "dialogue_index": 524,
+        "turn": 2,
+        "input_tokens": 4836,
+        "output_tokens": 342,
+        "usd": 0.0006204
+      },
+      {
+        "dialogue_index": 525,
+        "turn": 1,
+        "input_tokens": 1671,
+        "output_tokens": 7,
+        "usd": 0.00016990000000000004
+      },
+      {
+        "dialogue_index": 525,
+        "turn": 2,
+        "input_tokens": 1654,
+        "output_tokens": 43,
+        "usd": 0.0001826
+      },
+      {
+        "dialogue_index": 526,
+        "turn": 1,
+        "input_tokens": 1672,
+        "output_tokens": 7,
+        "usd": 0.00017000000000000004
+      },
+      {
+        "dialogue_index": 526,
+        "turn": 2,
+        "input_tokens": 1649,
+        "output_tokens": 47,
+        "usd": 0.00018370000000000002
+      },
+      {
+        "dialogue_index": 526,
+        "turn": 3,
+        "input_tokens": 1789,
+        "output_tokens": 64,
+        "usd": 0.0002045
+      },
+      {
+        "dialogue_index": 529,
+        "turn": 1,
+        "input_tokens": 1688,
+        "output_tokens": 44,
+        "usd": 0.0001864
+      },
+      {
+        "dialogue_index": 529,
+        "turn": 2,
+        "input_tokens": 865,
+        "output_tokens": 26,
+        "usd": 9.690000000000001e-05
+      },
+      {
+        "dialogue_index": 529,
+        "turn": 3,
+        "input_tokens": 1789,
+        "output_tokens": 11,
+        "usd": 0.0001833
+      },
+      {
+        "dialogue_index": 529,
+        "turn": 4,
+        "input_tokens": 4604,
+        "output_tokens": 246,
+        "usd": 0.0005588
+      },
+      {
+        "dialogue_index": 529,
+        "turn": 5,
+        "input_tokens": 5144,
+        "output_tokens": 365,
+        "usd": 0.0006604000000000001
+      },
+      {
+        "dialogue_index": 529,
+        "turn": 6,
+        "input_tokens": 5485,
+        "output_tokens": 528,
+        "usd": 0.0007597000000000001
+      },
+      {
+        "dialogue_index": 530,
+        "turn": 1,
+        "input_tokens": 5137,
+        "output_tokens": 74,
+        "usd": 0.0005433
+      },
+      {
+        "dialogue_index": 530,
+        "turn": 2,
+        "input_tokens": 830,
+        "output_tokens": 19,
+        "usd": 9.059999999999999e-05
+      },
+      {
+        "dialogue_index": 530,
+        "turn": 3,
+        "input_tokens": 1786,
+        "output_tokens": 15,
+        "usd": 0.00018460000000000001
+      },
+      {
+        "dialogue_index": 530,
+        "turn": 4,
+        "input_tokens": 946,
+        "output_tokens": 46,
+        "usd": 0.00011300000000000001
+      },
+      {
+        "dialogue_index": 530,
+        "turn": 5,
+        "input_tokens": 1135,
+        "output_tokens": 138,
+        "usd": 0.00016869999999999998
+      },
+      {
+        "dialogue_index": 530,
+        "turn": 6,
+        "input_tokens": 3991,
+        "output_tokens": 394,
+        "usd": 0.0005567
+      },
+      {
+        "dialogue_index": 535,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 535,
+        "turn": 2,
+        "input_tokens": 1698,
+        "output_tokens": 10,
+        "usd": 0.00017380000000000002
+      },
+      {
+        "dialogue_index": 535,
+        "turn": 3,
+        "input_tokens": 2595,
+        "output_tokens": 156,
+        "usd": 0.0003219
+      },
+      {
+        "dialogue_index": 535,
+        "turn": 4,
+        "input_tokens": 1852,
+        "output_tokens": 84,
+        "usd": 0.0002188
+      },
+      {
+        "dialogue_index": 536,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 536,
+        "turn": 2,
+        "input_tokens": 1697,
+        "output_tokens": 10,
+        "usd": 0.00017370000000000002
+      },
+      {
+        "dialogue_index": 536,
+        "turn": 3,
+        "input_tokens": 938,
+        "output_tokens": 54,
+        "usd": 0.0001154
+      },
+      {
+        "dialogue_index": 536,
+        "turn": 4,
+        "input_tokens": 5550,
+        "output_tokens": 262,
+        "usd": 0.0006598000000000001
+      },
+      {
+        "dialogue_index": 537,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 537,
+        "turn": 2,
+        "input_tokens": 1699,
+        "output_tokens": 15,
+        "usd": 0.0001759
+      },
+      {
+        "dialogue_index": 537,
+        "turn": 3,
+        "input_tokens": 4481,
+        "output_tokens": 197,
+        "usd": 0.0005269000000000001
+      },
+      {
+        "dialogue_index": 537,
+        "turn": 4,
+        "input_tokens": 4721,
+        "output_tokens": 204,
+        "usd": 0.0005537000000000001
+      },
+      {
+        "dialogue_index": 541,
+        "turn": 1,
+        "input_tokens": 1674,
+        "output_tokens": 19,
+        "usd": 0.000175
+      },
+      {
+        "dialogue_index": 541,
+        "turn": 2,
+        "input_tokens": 1702,
+        "output_tokens": 6,
+        "usd": 0.00017260000000000002
+      },
+      {
+        "dialogue_index": 541,
+        "turn": 3,
+        "input_tokens": 917,
+        "output_tokens": 33,
+        "usd": 0.0001049
+      },
+      {
+        "dialogue_index": 541,
+        "turn": 4,
+        "input_tokens": 969,
+        "output_tokens": 62,
+        "usd": 0.0001217
+      },
+      {
+        "dialogue_index": 550,
+        "turn": 1,
+        "input_tokens": 1677,
+        "output_tokens": 20,
+        "usd": 0.00017570000000000002
+      },
+      {
+        "dialogue_index": 550,
+        "turn": 2,
+        "input_tokens": 4526,
+        "output_tokens": 47,
+        "usd": 0.0004714
+      },
+      {
+        "dialogue_index": 550,
+        "turn": 3,
+        "input_tokens": 747,
+        "output_tokens": 59,
+        "usd": 9.830000000000002e-05
+      },
+      {
+        "dialogue_index": 550,
+        "turn": 4,
+        "input_tokens": 1298,
+        "output_tokens": 116,
+        "usd": 0.00017620000000000003
+      },
+      {
+        "dialogue_index": 550,
+        "turn": 5,
+        "input_tokens": 1344,
+        "output_tokens": 46,
+        "usd": 0.0001528
+      },
+      {
+        "dialogue_index": 550,
+        "turn": 6,
+        "input_tokens": 1355,
+        "output_tokens": 57,
+        "usd": 0.0001583
+      },
+      {
+        "dialogue_index": 554,
+        "turn": 1,
+        "input_tokens": 1672,
+        "output_tokens": 7,
+        "usd": 0.00017000000000000004
+      },
+      {
+        "dialogue_index": 554,
+        "turn": 2,
+        "input_tokens": 5182,
+        "output_tokens": 182,
+        "usd": 0.000591
+      },
+      {
+        "dialogue_index": 555,
+        "turn": 1,
+        "input_tokens": 1671,
+        "output_tokens": 7,
+        "usd": 0.00016990000000000004
+      },
+      {
+        "dialogue_index": 555,
+        "turn": 2,
+        "input_tokens": 5181,
+        "output_tokens": 218,
+        "usd": 0.0006053
+      },
+      {
+        "dialogue_index": 557,
+        "turn": 1,
+        "input_tokens": 5197,
+        "output_tokens": 231,
+        "usd": 0.0006121
+      },
+      {
+        "dialogue_index": 557,
+        "turn": 2,
+        "input_tokens": 4823,
+        "output_tokens": 283,
+        "usd": 0.0005955
+      },
+      {
+        "dialogue_index": 557,
+        "turn": 3,
+        "input_tokens": 4870,
+        "output_tokens": 384,
+        "usd": 0.0006406000000000001
+      },
+      {
+        "dialogue_index": 560,
+        "turn": 1,
+        "input_tokens": 5136,
+        "output_tokens": 45,
+        "usd": 0.0005316
+      },
+      {
+        "dialogue_index": 560,
+        "turn": 2,
+        "input_tokens": 704,
+        "output_tokens": 13,
+        "usd": 7.560000000000001e-05
+      },
+      {
+        "dialogue_index": 560,
+        "turn": 3,
+        "input_tokens": 4394,
+        "output_tokens": 132,
+        "usd": 0.0004921999999999999
+      },
+      {
+        "dialogue_index": 560,
+        "turn": 4,
+        "input_tokens": 928,
+        "output_tokens": 111,
+        "usd": 0.00013720000000000003
+      },
+      {
+        "dialogue_index": 567,
+        "turn": 1,
+        "input_tokens": 5207,
+        "output_tokens": 321,
+        "usd": 0.0006491
+      },
+      {
+        "dialogue_index": 567,
+        "turn": 2,
+        "input_tokens": 4979,
+        "output_tokens": 382,
+        "usd": 0.0006507
+      },
+      {
+        "dialogue_index": 569,
+        "turn": 1,
+        "input_tokens": 5207,
+        "output_tokens": 260,
+        "usd": 0.0006247000000000001
+      },
+      {
+        "dialogue_index": 569,
+        "turn": 2,
+        "input_tokens": 5629,
+        "output_tokens": 230,
+        "usd": 0.0006549
+      },
+      {
+        "dialogue_index": 571,
+        "turn": 1,
+        "input_tokens": 5248,
+        "output_tokens": 350,
+        "usd": 0.0006648000000000001
+      },
+      {
+        "dialogue_index": 571,
+        "turn": 2,
+        "input_tokens": 4856,
+        "output_tokens": 117,
+        "usd": 0.0005324
+      },
+      {
+        "dialogue_index": 571,
+        "turn": 3,
+        "input_tokens": 1197,
+        "output_tokens": 105,
+        "usd": 0.0001617
+      },
+      {
+        "dialogue_index": 571,
+        "turn": 4,
+        "input_tokens": 1184,
+        "output_tokens": 126,
+        "usd": 0.0001688
+      },
+      {
+        "dialogue_index": 571,
+        "turn": 5,
+        "input_tokens": 1356,
+        "output_tokens": 166,
+        "usd": 0.000202
+      },
+      {
+        "dialogue_index": 572,
+        "turn": 1,
+        "input_tokens": 5226,
+        "output_tokens": 306,
+        "usd": 0.000645
+      },
+      {
+        "dialogue_index": 572,
+        "turn": 2,
+        "input_tokens": 4886,
+        "output_tokens": 259,
+        "usd": 0.0005922
+      },
+      {
+        "dialogue_index": 572,
+        "turn": 3,
+        "input_tokens": 4842,
+        "output_tokens": 302,
+        "usd": 0.0006050000000000001
+      },
+      {
+        "dialogue_index": 572,
+        "turn": 4,
+        "input_tokens": 1194,
+        "output_tokens": 271,
+        "usd": 0.0002278
+      },
+      {
+        "dialogue_index": 575,
+        "turn": 1,
+        "input_tokens": 5232,
+        "output_tokens": 349,
+        "usd": 0.0006628000000000001
+      },
+      {
+        "dialogue_index": 575,
+        "turn": 2,
+        "input_tokens": 2008,
+        "output_tokens": 114,
+        "usd": 0.0002464
+      },
+      {
+        "dialogue_index": 579,
+        "turn": 1,
+        "input_tokens": 5218,
+        "output_tokens": 323,
+        "usd": 0.000651
+      },
+      {
+        "dialogue_index": 579,
+        "turn": 2,
+        "input_tokens": 5008,
+        "output_tokens": 316,
+        "usd": 0.0006272000000000001
+      },
+      {
+        "dialogue_index": 579,
+        "turn": 3,
+        "input_tokens": 1216,
+        "output_tokens": 195,
+        "usd": 0.00019960000000000003
+      },
+      {
+        "dialogue_index": 583,
+        "turn": 1,
+        "input_tokens": 5234,
+        "output_tokens": 317,
+        "usd": 0.0006502000000000001
+      },
+      {
+        "dialogue_index": 583,
+        "turn": 2,
+        "input_tokens": 4878,
+        "output_tokens": 280,
+        "usd": 0.0005998
+      },
+      {
+        "dialogue_index": 583,
+        "turn": 3,
+        "input_tokens": 1100,
+        "output_tokens": 102,
+        "usd": 0.0001508
+      },
+      {
+        "dialogue_index": 583,
+        "turn": 4,
+        "input_tokens": 3060,
+        "output_tokens": 369,
+        "usd": 0.0004536
+      },
+      {
+        "dialogue_index": 583,
+        "turn": 5,
+        "input_tokens": 1181,
+        "output_tokens": 242,
+        "usd": 0.00021490000000000005
+      },
+      {
+        "dialogue_index": 585,
+        "turn": 1,
+        "input_tokens": 5215,
+        "output_tokens": 292,
+        "usd": 0.0006383000000000001
+      },
+      {
+        "dialogue_index": 585,
+        "turn": 2,
+        "input_tokens": 1067,
+        "output_tokens": 78,
+        "usd": 0.00013790000000000002
+      },
+      {
+        "dialogue_index": 585,
+        "turn": 3,
+        "input_tokens": 4903,
+        "output_tokens": 283,
+        "usd": 0.0006035000000000001
+      },
+      {
+        "dialogue_index": 585,
+        "turn": 4,
+        "input_tokens": 5148,
+        "output_tokens": 543,
+        "usd": 0.000732
+      },
+      {
+        "dialogue_index": 585,
+        "turn": 5,
+        "input_tokens": 6533,
+        "output_tokens": 835,
+        "usd": 0.0009873
+      },
+      {
+        "dialogue_index": 586,
+        "turn": 1,
+        "input_tokens": 5155,
+        "output_tokens": 102,
+        "usd": 0.0005563
+      },
+      {
+        "dialogue_index": 586,
+        "turn": 2,
+        "input_tokens": 695,
+        "output_tokens": 28,
+        "usd": 8.07e-05
+      },
+      {
+        "dialogue_index": 586,
+        "turn": 3,
+        "input_tokens": 941,
+        "output_tokens": 48,
+        "usd": 0.00011330000000000002
+      },
+      {
+        "dialogue_index": 586,
+        "turn": 4,
+        "input_tokens": 1032,
+        "output_tokens": 31,
+        "usd": 0.0001156
+      },
+      {
+        "dialogue_index": 586,
+        "turn": 5,
+        "input_tokens": 1001,
+        "output_tokens": 88,
+        "usd": 0.0001353
+      },
+      {
+        "dialogue_index": 588,
+        "turn": 1,
+        "input_tokens": 5141,
+        "output_tokens": 80,
+        "usd": 0.0005461
+      },
+      {
+        "dialogue_index": 588,
+        "turn": 2,
+        "input_tokens": 722,
+        "output_tokens": 70,
+        "usd": 0.0001002
+      },
+      {
+        "dialogue_index": 588,
+        "turn": 3,
+        "input_tokens": 5591,
+        "output_tokens": 265,
+        "usd": 0.0006651000000000001
+      },
+      {
+        "dialogue_index": 588,
+        "turn": 4,
+        "input_tokens": 3805,
+        "output_tokens": 197,
+        "usd": 0.00045930000000000005
+      },
+      {
+        "dialogue_index": 588,
+        "turn": 5,
+        "input_tokens": 5980,
+        "output_tokens": 380,
+        "usd": 0.0007500000000000001
+      },
+      {
+        "dialogue_index": 591,
+        "turn": 1,
+        "input_tokens": 5218,
+        "output_tokens": 336,
+        "usd": 0.0006562
+      },
+      {
+        "dialogue_index": 591,
+        "turn": 2,
+        "input_tokens": 4928,
+        "output_tokens": 295,
+        "usd": 0.0006108
+      },
+      {
+        "dialogue_index": 591,
+        "turn": 3,
+        "input_tokens": 906,
+        "output_tokens": 79,
+        "usd": 0.00012220000000000002
+      },
+      {
+        "dialogue_index": 591,
+        "turn": 4,
+        "input_tokens": 5673,
+        "output_tokens": 316,
+        "usd": 0.0006937000000000001
+      },
+      {
+        "dialogue_index": 591,
+        "turn": 5,
+        "input_tokens": 5957,
+        "output_tokens": 608,
+        "usd": 0.0008389000000000001
+      },
+      {
+        "dialogue_index": 592,
+        "turn": 1,
+        "input_tokens": 5238,
+        "output_tokens": 333,
+        "usd": 0.000657
+      },
+      {
+        "dialogue_index": 592,
+        "turn": 2,
+        "input_tokens": 1345,
+        "output_tokens": 72,
+        "usd": 0.0001633
+      },
+      {
+        "dialogue_index": 592,
+        "turn": 3,
+        "input_tokens": 4763,
+        "output_tokens": 224,
+        "usd": 0.0005659
+      },
+      {
+        "dialogue_index": 592,
+        "turn": 4,
+        "input_tokens": 4922,
+        "output_tokens": 433,
+        "usd": 0.0006654
+      },
+      {
+        "dialogue_index": 592,
+        "turn": 5,
+        "input_tokens": 2251,
+        "output_tokens": 136,
+        "usd": 0.0002795
+      },
+      {
+        "dialogue_index": 592,
+        "turn": 6,
+        "input_tokens": 6384,
+        "output_tokens": 497,
+        "usd": 0.0008372
+      },
+      {
+        "dialogue_index": 592,
+        "turn": 7,
+        "input_tokens": 6494,
+        "output_tokens": 673,
+        "usd": 0.0009186000000000001
+      }
+    ]
+  },
+  "run": {
+    "run_id": "20261207-043902_A-min-estado-col_train_s2026",
+    "config": "A-min-estado-col",
+    "config_version": "1",
+    "prompt_sha256": "624bee3ecf4649eefcbae558eecbffb861751d2f83f63f1a937ac523c3c8ac7f",
+    "model": "gemini-2.5-flash-lite",
+    "model_version": "gemini-2.5-flash-lite",
+    "decoding": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "candidate_count": 1,
+      "max_output_tokens": 1024
+    },
+    "sample": {
+      "path": "ehrseqsql_test_s2026_n150.json",
+      "sha256": "be49fb2265bb242abd3fd600040b5d5c3e6ba27f66458d2c12ef9bfe22b803ef",
+      "split": "train",
+      "seed": 2026
+    },
+    "budget_usd": 0.22,
+    "estimated_cost_usd": 0.1207241,
+    "estimated_cost_upper_usd": 0.6535496999999999,
+    "spent_usd": 0.19642820000000003,
+    "started_at": "2026-12-07T04:39:02-05:00",
+    "updated_at": "2026-12-07T05:07:41-05:00",
+    "state": "completed",
+    "eval_code": {
+      "repo": "test-suite-sql-eval",
+      "commit": "e97acc5"
+    },
+    "params_sha256": "1140026310d5cd718535151a18634b19dadf4d38b35693c0b998671a1befaa2c",
+    "prereg": {},
+    "partial_turn_usd": 0.0,
+    "deps": {
+      "langgraph": "1.2.25"
+    },
+    "data": {
+      "level": "",
+      "root": "../datos_externos/ehrseqsql/raiz",
+      "tables_sha256": "f34e8b622c73e1381f0ac9d62b1296f78884c8521ffa947082137c5f6a729c87"
+    }
+  },
+  "counts": {
+    "empty_sql": 0,
+    "context_overflow": 0,
+    "exec_errors": 4,
+    "timeouts": 0,
+    "qm_parse_failed": 31
+  },
+  "limitations": [
+    "Posible contaminación: SParC es público desde 2019 y pudo formar parte de los datos de entrenamiento del modelo; las cifras pueden sobrestimar su desempeño."
+  ]
+}

@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% from "componentes/titular.html" import titular %}
+{% from "componentes/boton.html" import boton %}
+{% from "componentes/diff_sql.html" import diff_sql %}
+{% block title %}Diálogo #{{ meta.index }} · Arnés{% endblock %}
+{% block content %}
+{% set r = v.run %}
+<a class="ar-back" href="/runs/{{ r.run_id }}">← {{ r.config | config_name }} · <span class="ar-mono">{{ r.run_id }}</span></a>
+{% call titular("Diálogo #" ~ meta.index, tag="Base " ~ meta.db_id ~ " · " ~ meta.n_turns ~ " turnos") %}
+  <span class="ar-hero-meta">IM {% if im is none %}—{% elif im %}<strong class="ar-ok">✓</strong>{% else %}<strong class="ar-bad">✗</strong>{% endif %} · el historial de cada turno usa el SQL producido, nunca el de referencia</span>
+  <span class="ar-hero-actions">
+    {{ boton("Anterior", href=("/runs/" ~ r.run_id ~ "/dialogues/" ~ prev) if prev is not none else none, disabled=(prev is none), arrow="←", type="button", before=true) }}
+    {{ boton("Siguiente", href=("/runs/" ~ r.run_id ~ "/dialogues/" ~ next) if next is not none else none, disabled=(next is none), arrow="→", type="button") }}
+  </span>
+{% endcall %}
+<div class="ar-diff-legend">
+  <span><span class="ar-mono ar-diff-pred" aria-hidden="true">abc</span>solo en el SQL producido</span>
+  <span><span class="ar-mono ar-diff-gold" aria-hidden="true">abc</span>solo en el de referencia</span>
+</div>
+<ol class="ar-turns">
+  {% for t in turns %}{% set rec = t.rec %}
+  <li class="ar-turn{% if rec and not (rec.qm and rec.ex) %} ar-turn--bad{% endif %}">
+    <div class="ar-turn-head">
+      <div class="ar-turn-q"><span class="ar-num">{{ "%02d" | format(t.n) }}</span><p>{{ t.question }}</p></div>
+      <div class="ar-turn-scores">{% if rec %}
+        <span>QM <strong class="{{ 'ar-ok' if rec.qm else 'ar-bad' }}">{{ "✓" if rec.qm else "✗" }}</strong></span>
+        <span>EX <strong class="{{ 'ar-ok' if rec.ex else 'ar-bad' }}">{{ "✓" if rec.ex else "✗" }}</strong></span>
+      {% else %}<span class="ar-muted">sin registro</span>{% endif %}</div>
+    </div>
+    {% if rec %}
+    {{ diff_sql(t.pred, t.gold) }}
+    {% if t.context %}{% set cx = t.context %}
+    <details class="ar-context"><summary>Contexto del turno · {% if cx.state_block %}bloque de estado{% else %}sin bloque de estado{% endif %}{% if cx.restricted %} · subesquema: {% if cx.restricted.full_schema %}esquema completo{% else %}{{ cx.restricted.tables | length }} tablas{% endif %}{% endif %}{% if cx.agentic %} · {% if cx.agentic.escalated %}respaldo con el esquema completo{% else %}{{ cx.agentic.reason }}{% endif %}{% endif %}</summary>
+      {% if cx.state_block %}<pre class="ar-mono">{{ cx.state_block }}</pre>{% endif %}
+      {% if cx.restricted and not cx.restricted.full_schema %}<p class="ar-context-tables"><span class="ar-label">Subesquema</span>{% for name, origin in cx.restricted.tables %} <span class="ar-mono">{{ name }}</span> <span class="ar-muted">({{ origin }})</span>{% if not loop.last %} ·{% endif %}{% endfor %}</p>
+      {% elif cx.restricted %}<p class="ar-context-tables"><span class="ar-label">Subesquema</span> <span class="ar-muted">esquema completo (estado vacío)</span></p>{% endif %}
+      {% if cx.agentic and cx.agentic.escalated %}<p class="ar-context-tables"><span class="ar-label">Respaldo</span> {{ cx.agentic.escalated.trigger }} con el subesquema: el turno se responde de nuevo con el esquema completo</p>
+      <p class="ar-context-tables"><span class="ar-label">SQL con el subesquema</span></p><pre class="ar-mono">{{ cx.agentic.escalated.first_sql }}</pre>{% endif %}
+      {% if cx.agentic and cx.agentic.corrected %}<p class="ar-context-tables"><span class="ar-label">Corrección</span> {{ cx.agentic.trigger }}: <span class="ar-mono">{{ cx.agentic.message }}</span> · {{ cx.agentic.reason }}</p>
+      <p class="ar-context-tables"><span class="ar-label">Primer SQL</span></p><pre class="ar-mono">{{ cx.agentic.first_sql }}</pre>{% endif %}
+    </details>
+    {% endif %}
+    <div class="ar-turn-foot">
+      <div class="ar-result">
+        {% if rec.status != "ok" %}<span class="ar-bad">{{ {"empty_sql": "Sin SQL en la respuesta", "context_overflow": "La entrada supera el contexto del modelo"}[rec.status] }}</span>
+        {% elif not rec.execution.ok %}<span class="ar-bad">{{ "Tiempo límite superado" if rec.execution.timed_out else rec.execution.error }}</span>
+        {% else %}<details><summary>Resultado · {{ rec.execution.rows | length }}{% if rec.execution.rows | length == 100 %}+{% endif %} filas</summary>
+          <table>{% for row in rec.execution.rows %}<tr>{% for c in row %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}</table></details>{% endif %}
+      </div>
+      <span class="ar-mono ar-muted">{{ t.tokens_in | num }} → {{ t.tokens_out | num }} tokens · {{ t.cost | usd(6) }} USD{% if t.retries %} · {{ t.retries }} reintentos{% endif %}</span>
+    </div>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ol>
+{% endblock %}

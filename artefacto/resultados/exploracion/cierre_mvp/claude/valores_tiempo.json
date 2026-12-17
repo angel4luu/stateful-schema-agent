@@ -1,0 +1,22 @@
+{
+ "ag": {
+  "mediana_ms": 0.17,
+  "p95_ms": 0.6,
+  "turnos": 780
+ },
+ "base": {
+  "mediana_ms": 0.17,
+  "p95_ms": 0.57,
+  "turnos": 780
+ },
+ "g_ag": {
+  "mediana_ms": 0.2,
+  "p95_ms": 0.9,
+  "turnos": 3087
+ },
+ "g_e2": {
+  "mediana_ms": 0.18,
+  "p95_ms": 0.63,
+  "turnos": 3087
+ }
+}

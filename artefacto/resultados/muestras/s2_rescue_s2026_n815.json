@@ -1,0 +1,4085 @@
+{
+  "split": "train",
+  "seed": 2026,
+  "n": 815,
+  "source_sha256": "788ec4e721a67cc496577b68a10f855873cf4580b576fb90a9c3006be011a8a8",
+  "dialogues": [
+    {
+      "index": 2845,
+      "db_id": "customers_card_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 2016,
+      "db_id": "loan_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2088,
+      "db_id": "party_people",
+      "n_turns": 4
+    },
+    {
+      "index": 1432,
+      "db_id": "party_host",
+      "n_turns": 4
+    },
+    {
+      "index": 2567,
+      "db_id": "coffee_shop",
+      "n_turns": 4
+    },
+    {
+      "index": 2492,
+      "db_id": "flight_4",
+      "n_turns": 4
+    },
+    {
+      "index": 575,
+      "db_id": "swimming",
+      "n_turns": 4
+    },
+    {
+      "index": 2265,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 5
+    },
+    {
+      "index": 1830,
+      "db_id": "department_store",
+      "n_turns": 4
+    },
+    {
+      "index": 661,
+      "db_id": "performance_attendance",
+      "n_turns": 4
+    },
+    {
+      "index": 2873,
+      "db_id": "body_builder",
+      "n_turns": 5
+    },
+    {
+      "index": 2663,
+      "db_id": "workshop_paper",
+      "n_turns": 4
+    },
+    {
+      "index": 1080,
+      "db_id": "phone_market",
+      "n_turns": 4
+    },
+    {
+      "index": 2974,
+      "db_id": "railway",
+      "n_turns": 4
+    },
+    {
+      "index": 3004,
+      "db_id": "device",
+      "n_turns": 4
+    },
+    {
+      "index": 1374,
+      "db_id": "culture_company",
+      "n_turns": 4
+    },
+    {
+      "index": 1981,
+      "db_id": "election",
+      "n_turns": 4
+    },
+    {
+      "index": 2294,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1961,
+      "db_id": "debate",
+      "n_turns": 4
+    },
+    {
+      "index": 1233,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 994,
+      "db_id": "game_injury",
+      "n_turns": 4
+    },
+    {
+      "index": 3022,
+      "db_id": "musical",
+      "n_turns": 4
+    },
+    {
+      "index": 942,
+      "db_id": "shop_membership",
+      "n_turns": 4
+    },
+    {
+      "index": 1895,
+      "db_id": "train_station",
+      "n_turns": 4
+    },
+    {
+      "index": 2403,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1273,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 1629,
+      "db_id": "candidate_poll",
+      "n_turns": 4
+    },
+    {
+      "index": 2380,
+      "db_id": "restaurant_1",
+      "n_turns": 4
+    },
+    {
+      "index": 879,
+      "db_id": "customers_and_invoices",
+      "n_turns": 4
+    },
+    {
+      "index": 2456,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 4
+    },
+    {
+      "index": 2654,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1692,
+      "db_id": "student_assessment",
+      "n_turns": 4
+    },
+    {
+      "index": 2072,
+      "db_id": "flight_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2240,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 4
+    },
+    {
+      "index": 1681,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 828,
+      "db_id": "medicine_enzyme_interaction",
+      "n_turns": 4
+    },
+    {
+      "index": 1615,
+      "db_id": "cre_Theme_park",
+      "n_turns": 5
+    },
+    {
+      "index": 2842,
+      "db_id": "customers_card_transactions",
+      "n_turns": 4
+    },
+    {
+      "index": 2020,
+      "db_id": "loan_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2082,
+      "db_id": "party_people",
+      "n_turns": 4
+    },
+    {
+      "index": 1435,
+      "db_id": "party_host",
+      "n_turns": 4
+    },
+    {
+      "index": 2568,
+      "db_id": "coffee_shop",
+      "n_turns": 4
+    },
+    {
+      "index": 2497,
+      "db_id": "flight_4",
+      "n_turns": 4
+    },
+    {
+      "index": 577,
+      "db_id": "swimming",
+      "n_turns": 5
+    },
+    {
+      "index": 2258,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 4
+    },
+    {
+      "index": 1823,
+      "db_id": "department_store",
+      "n_turns": 4
+    },
+    {
+      "index": 665,
+      "db_id": "performance_attendance",
+      "n_turns": 4
+    },
+    {
+      "index": 2878,
+      "db_id": "body_builder",
+      "n_turns": 4
+    },
+    {
+      "index": 2664,
+      "db_id": "workshop_paper",
+      "n_turns": 4
+    },
+    {
+      "index": 1082,
+      "db_id": "phone_market",
+      "n_turns": 4
+    },
+    {
+      "index": 2960,
+      "db_id": "railway",
+      "n_turns": 4
+    },
+    {
+      "index": 3011,
+      "db_id": "device",
+      "n_turns": 4
+    },
+    {
+      "index": 1373,
+      "db_id": "culture_company",
+      "n_turns": 4
+    },
+    {
+      "index": 1986,
+      "db_id": "election",
+      "n_turns": 4
+    },
+    {
+      "index": 2289,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1959,
+      "db_id": "debate",
+      "n_turns": 4
+    },
+    {
+      "index": 1229,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 991,
+      "db_id": "game_injury",
+      "n_turns": 4
+    },
+    {
+      "index": 3031,
+      "db_id": "musical",
+      "n_turns": 4
+    },
+    {
+      "index": 933,
+      "db_id": "shop_membership",
+      "n_turns": 4
+    },
+    {
+      "index": 1910,
+      "db_id": "train_station",
+      "n_turns": 4
+    },
+    {
+      "index": 2415,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1277,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 1630,
+      "db_id": "candidate_poll",
+      "n_turns": 4
+    },
+    {
+      "index": 873,
+      "db_id": "customers_and_invoices",
+      "n_turns": 4
+    },
+    {
+      "index": 2430,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 4
+    },
+    {
+      "index": 2660,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1698,
+      "db_id": "student_assessment",
+      "n_turns": 4
+    },
+    {
+      "index": 2076,
+      "db_id": "flight_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2234,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 4
+    },
+    {
+      "index": 1676,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 829,
+      "db_id": "medicine_enzyme_interaction",
+      "n_turns": 4
+    },
+    {
+      "index": 1602,
+      "db_id": "cre_Theme_park",
+      "n_turns": 4
+    },
+    {
+      "index": 2021,
+      "db_id": "loan_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2083,
+      "db_id": "party_people",
+      "n_turns": 4
+    },
+    {
+      "index": 1433,
+      "db_id": "party_host",
+      "n_turns": 4
+    },
+    {
+      "index": 2569,
+      "db_id": "coffee_shop",
+      "n_turns": 4
+    },
+    {
+      "index": 2484,
+      "db_id": "flight_4",
+      "n_turns": 4
+    },
+    {
+      "index": 569,
+      "db_id": "swimming",
+      "n_turns": 5
+    },
+    {
+      "index": 2256,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 4
+    },
+    {
+      "index": 2870,
+      "db_id": "body_builder",
+      "n_turns": 4
+    },
+    {
+      "index": 2667,
+      "db_id": "workshop_paper",
+      "n_turns": 4
+    },
+    {
+      "index": 1078,
+      "db_id": "phone_market",
+      "n_turns": 4
+    },
+    {
+      "index": 2964,
+      "db_id": "railway",
+      "n_turns": 4
+    },
+    {
+      "index": 3006,
+      "db_id": "device",
+      "n_turns": 4
+    },
+    {
+      "index": 1366,
+      "db_id": "culture_company",
+      "n_turns": 4
+    },
+    {
+      "index": 1980,
+      "db_id": "election",
+      "n_turns": 4
+    },
+    {
+      "index": 2285,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1958,
+      "db_id": "debate",
+      "n_turns": 4
+    },
+    {
+      "index": 1237,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 988,
+      "db_id": "game_injury",
+      "n_turns": 4
+    },
+    {
+      "index": 935,
+      "db_id": "shop_membership",
+      "n_turns": 4
+    },
+    {
+      "index": 1897,
+      "db_id": "train_station",
+      "n_turns": 4
+    },
+    {
+      "index": 2416,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1278,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 884,
+      "db_id": "customers_and_invoices",
+      "n_turns": 4
+    },
+    {
+      "index": 2451,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 4
+    },
+    {
+      "index": 2661,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1703,
+      "db_id": "student_assessment",
+      "n_turns": 4
+    },
+    {
+      "index": 2074,
+      "db_id": "flight_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1672,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 1617,
+      "db_id": "cre_Theme_park",
+      "n_turns": 4
+    },
+    {
+      "index": 2024,
+      "db_id": "loan_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2078,
+      "db_id": "party_people",
+      "n_turns": 4
+    },
+    {
+      "index": 2571,
+      "db_id": "coffee_shop",
+      "n_turns": 4
+    },
+    {
+      "index": 2494,
+      "db_id": "flight_4",
+      "n_turns": 4
+    },
+    {
+      "index": 579,
+      "db_id": "swimming",
+      "n_turns": 4
+    },
+    {
+      "index": 2255,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 4
+    },
+    {
+      "index": 2877,
+      "db_id": "body_builder",
+      "n_turns": 5
+    },
+    {
+      "index": 2669,
+      "db_id": "workshop_paper",
+      "n_turns": 4
+    },
+    {
+      "index": 1081,
+      "db_id": "phone_market",
+      "n_turns": 4
+    },
+    {
+      "index": 2998,
+      "db_id": "device",
+      "n_turns": 4
+    },
+    {
+      "index": 2296,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1954,
+      "db_id": "debate",
+      "n_turns": 4
+    },
+    {
+      "index": 1236,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 939,
+      "db_id": "shop_membership",
+      "n_turns": 4
+    },
+    {
+      "index": 1894,
+      "db_id": "train_station",
+      "n_turns": 4
+    },
+    {
+      "index": 2413,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1282,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 894,
+      "db_id": "customers_and_invoices",
+      "n_turns": 4
+    },
+    {
+      "index": 2422,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 4
+    },
+    {
+      "index": 2635,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2062,
+      "db_id": "flight_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1673,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 1596,
+      "db_id": "cre_Theme_park",
+      "n_turns": 4
+    },
+    {
+      "index": 2029,
+      "db_id": "loan_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2085,
+      "db_id": "party_people",
+      "n_turns": 4
+    },
+    {
+      "index": 2476,
+      "db_id": "flight_4",
+      "n_turns": 4
+    },
+    {
+      "index": 568,
+      "db_id": "swimming",
+      "n_turns": 4
+    },
+    {
+      "index": 2264,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 4
+    },
+    {
+      "index": 2868,
+      "db_id": "body_builder",
+      "n_turns": 4
+    },
+    {
+      "index": 2665,
+      "db_id": "workshop_paper",
+      "n_turns": 4
+    },
+    {
+      "index": 1085,
+      "db_id": "phone_market",
+      "n_turns": 6
+    },
+    {
+      "index": 2295,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1957,
+      "db_id": "debate",
+      "n_turns": 4
+    },
+    {
+      "index": 1235,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 941,
+      "db_id": "shop_membership",
+      "n_turns": 4
+    },
+    {
+      "index": 2410,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1280,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 867,
+      "db_id": "customers_and_invoices",
+      "n_turns": 4
+    },
+    {
+      "index": 2642,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1682,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 1604,
+      "db_id": "cre_Theme_park",
+      "n_turns": 4
+    },
+    {
+      "index": 2084,
+      "db_id": "party_people",
+      "n_turns": 4
+    },
+    {
+      "index": 2477,
+      "db_id": "flight_4",
+      "n_turns": 4
+    },
+    {
+      "index": 576,
+      "db_id": "swimming",
+      "n_turns": 4
+    },
+    {
+      "index": 2874,
+      "db_id": "body_builder",
+      "n_turns": 4
+    },
+    {
+      "index": 2666,
+      "db_id": "workshop_paper",
+      "n_turns": 4
+    },
+    {
+      "index": 2293,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1234,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 2404,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1272,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 889,
+      "db_id": "customers_and_invoices",
+      "n_turns": 4
+    },
+    {
+      "index": 2658,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1685,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 1611,
+      "db_id": "cre_Theme_park",
+      "n_turns": 4
+    },
+    {
+      "index": 2087,
+      "db_id": "party_people",
+      "n_turns": 4
+    },
+    {
+      "index": 565,
+      "db_id": "swimming",
+      "n_turns": 5
+    },
+    {
+      "index": 2872,
+      "db_id": "body_builder",
+      "n_turns": 5
+    },
+    {
+      "index": 2287,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1230,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 2405,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1284,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 2631,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1679,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 1599,
+      "db_id": "cre_Theme_park",
+      "n_turns": 4
+    },
+    {
+      "index": 2086,
+      "db_id": "party_people",
+      "n_turns": 4
+    },
+    {
+      "index": 578,
+      "db_id": "swimming",
+      "n_turns": 4
+    },
+    {
+      "index": 2883,
+      "db_id": "body_builder",
+      "n_turns": 4
+    },
+    {
+      "index": 2299,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1231,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 2407,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1283,
+      "db_id": "university_basketball",
+      "n_turns": 5
+    },
+    {
+      "index": 2632,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1684,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 1600,
+      "db_id": "cre_Theme_park",
+      "n_turns": 4
+    },
+    {
+      "index": 574,
+      "db_id": "swimming",
+      "n_turns": 4
+    },
+    {
+      "index": 2867,
+      "db_id": "body_builder",
+      "n_turns": 4
+    },
+    {
+      "index": 2290,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1227,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 2406,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1279,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 2662,
+      "db_id": "activity_1",
+      "n_turns": 5
+    },
+    {
+      "index": 1671,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 571,
+      "db_id": "swimming",
+      "n_turns": 4
+    },
+    {
+      "index": 2297,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1223,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 2408,
+      "db_id": "aircraft",
+      "n_turns": 4
+    },
+    {
+      "index": 1274,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 2659,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1674,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 2292,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1224,
+      "db_id": "music_4",
+      "n_turns": 4
+    },
+    {
+      "index": 1276,
+      "db_id": "university_basketball",
+      "n_turns": 4
+    },
+    {
+      "index": 2655,
+      "db_id": "activity_1",
+      "n_turns": 4
+    },
+    {
+      "index": 1686,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 2284,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1678,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 2291,
+      "db_id": "voter_2",
+      "n_turns": 4
+    },
+    {
+      "index": 1683,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 1680,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 1675,
+      "db_id": "tracking_software_problems",
+      "n_turns": 4
+    },
+    {
+      "index": 2848,
+      "db_id": "customers_card_transactions",
+      "n_turns": 3
+    },
+    {
+      "index": 2015,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2081,
+      "db_id": "party_people",
+      "n_turns": 3
+    },
+    {
+      "index": 1436,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1867,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2570,
+      "db_id": "coffee_shop",
+      "n_turns": 3
+    },
+    {
+      "index": 2475,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 563,
+      "db_id": "swimming",
+      "n_turns": 3
+    },
+    {
+      "index": 2262,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 3
+    },
+    {
+      "index": 264,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1882,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 2166,
+      "db_id": "browser_web",
+      "n_turns": 3
+    },
+    {
+      "index": 1826,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 668,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2884,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 2668,
+      "db_id": "workshop_paper",
+      "n_turns": 3
+    },
+    {
+      "index": 25,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1084,
+      "db_id": "phone_market",
+      "n_turns": 3
+    },
+    {
+      "index": 1777,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2976,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 741,
+      "db_id": "document_management",
+      "n_turns": 3
+    },
+    {
+      "index": 3005,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1377,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 1985,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 2298,
+      "db_id": "voter_2",
+      "n_turns": 3
+    },
+    {
+      "index": 1956,
+      "db_id": "debate",
+      "n_turns": 3
+    },
+    {
+      "index": 1225,
+      "db_id": "music_4",
+      "n_turns": 3
+    },
+    {
+      "index": 990,
+      "db_id": "game_injury",
+      "n_turns": 3
+    },
+    {
+      "index": 3033,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 944,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1907,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 2409,
+      "db_id": "aircraft",
+      "n_turns": 3
+    },
+    {
+      "index": 1281,
+      "db_id": "university_basketball",
+      "n_turns": 3
+    },
+    {
+      "index": 1627,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 2376,
+      "db_id": "restaurant_1",
+      "n_turns": 3
+    },
+    {
+      "index": 880,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2433,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 130,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2649,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 37,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 975,
+      "db_id": "ship_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1691,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 843,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2063,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2239,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 1670,
+      "db_id": "tracking_software_problems",
+      "n_turns": 3
+    },
+    {
+      "index": 2812,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 831,
+      "db_id": "medicine_enzyme_interaction",
+      "n_turns": 3
+    },
+    {
+      "index": 1608,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2841,
+      "db_id": "customers_card_transactions",
+      "n_turns": 3
+    },
+    {
+      "index": 2012,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2079,
+      "db_id": "party_people",
+      "n_turns": 3
+    },
+    {
+      "index": 1430,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1864,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2574,
+      "db_id": "coffee_shop",
+      "n_turns": 3
+    },
+    {
+      "index": 2483,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 573,
+      "db_id": "swimming",
+      "n_turns": 3
+    },
+    {
+      "index": 2257,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 3
+    },
+    {
+      "index": 250,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1886,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 2164,
+      "db_id": "browser_web",
+      "n_turns": 3
+    },
+    {
+      "index": 1849,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 663,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2865,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 1,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1083,
+      "db_id": "phone_market",
+      "n_turns": 3
+    },
+    {
+      "index": 1783,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2961,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 740,
+      "db_id": "document_management",
+      "n_turns": 3
+    },
+    {
+      "index": 3010,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1378,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 2000,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 2286,
+      "db_id": "voter_2",
+      "n_turns": 3
+    },
+    {
+      "index": 1960,
+      "db_id": "debate",
+      "n_turns": 3
+    },
+    {
+      "index": 1238,
+      "db_id": "music_4",
+      "n_turns": 3
+    },
+    {
+      "index": 989,
+      "db_id": "game_injury",
+      "n_turns": 3
+    },
+    {
+      "index": 3030,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 948,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1911,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 2411,
+      "db_id": "aircraft",
+      "n_turns": 3
+    },
+    {
+      "index": 1275,
+      "db_id": "university_basketball",
+      "n_turns": 3
+    },
+    {
+      "index": 1624,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 2382,
+      "db_id": "restaurant_1",
+      "n_turns": 3
+    },
+    {
+      "index": 896,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2426,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 106,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2623,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 60,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 972,
+      "db_id": "ship_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1694,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 861,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2057,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2221,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 1677,
+      "db_id": "tracking_software_problems",
+      "n_turns": 3
+    },
+    {
+      "index": 2813,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 827,
+      "db_id": "medicine_enzyme_interaction",
+      "n_turns": 3
+    },
+    {
+      "index": 1597,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2844,
+      "db_id": "customers_card_transactions",
+      "n_turns": 3
+    },
+    {
+      "index": 2022,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2080,
+      "db_id": "party_people",
+      "n_turns": 3
+    },
+    {
+      "index": 1428,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1872,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2573,
+      "db_id": "coffee_shop",
+      "n_turns": 3
+    },
+    {
+      "index": 2500,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 580,
+      "db_id": "swimming",
+      "n_turns": 3
+    },
+    {
+      "index": 2259,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 3
+    },
+    {
+      "index": 273,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1883,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 2170,
+      "db_id": "browser_web",
+      "n_turns": 3
+    },
+    {
+      "index": 1842,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 658,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2885,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 22,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1077,
+      "db_id": "phone_market",
+      "n_turns": 3
+    },
+    {
+      "index": 1789,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2972,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 729,
+      "db_id": "document_management",
+      "n_turns": 3
+    },
+    {
+      "index": 3012,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1376,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 1995,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 2288,
+      "db_id": "voter_2",
+      "n_turns": 3
+    },
+    {
+      "index": 1955,
+      "db_id": "debate",
+      "n_turns": 3
+    },
+    {
+      "index": 1226,
+      "db_id": "music_4",
+      "n_turns": 3
+    },
+    {
+      "index": 986,
+      "db_id": "game_injury",
+      "n_turns": 3
+    },
+    {
+      "index": 3021,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 937,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1896,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 2412,
+      "db_id": "aircraft",
+      "n_turns": 3
+    },
+    {
+      "index": 1623,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 2377,
+      "db_id": "restaurant_1",
+      "n_turns": 3
+    },
+    {
+      "index": 895,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2424,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 131,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2624,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 51,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 970,
+      "db_id": "ship_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1702,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 845,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2045,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2243,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2800,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 825,
+      "db_id": "medicine_enzyme_interaction",
+      "n_turns": 3
+    },
+    {
+      "index": 1610,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2840,
+      "db_id": "customers_card_transactions",
+      "n_turns": 3
+    },
+    {
+      "index": 2008,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2077,
+      "db_id": "party_people",
+      "n_turns": 3
+    },
+    {
+      "index": 1437,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1866,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2566,
+      "db_id": "coffee_shop",
+      "n_turns": 3
+    },
+    {
+      "index": 2482,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 570,
+      "db_id": "swimming",
+      "n_turns": 3
+    },
+    {
+      "index": 2263,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 3
+    },
+    {
+      "index": 262,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1885,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 2171,
+      "db_id": "browser_web",
+      "n_turns": 3
+    },
+    {
+      "index": 1854,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 669,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2881,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 12,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1079,
+      "db_id": "phone_market",
+      "n_turns": 3
+    },
+    {
+      "index": 1774,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2970,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 743,
+      "db_id": "document_management",
+      "n_turns": 3
+    },
+    {
+      "index": 2997,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1375,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 1977,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 2283,
+      "db_id": "voter_2",
+      "n_turns": 3
+    },
+    {
+      "index": 1232,
+      "db_id": "music_4",
+      "n_turns": 3
+    },
+    {
+      "index": 992,
+      "db_id": "game_injury",
+      "n_turns": 3
+    },
+    {
+      "index": 3032,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 943,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1905,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 2414,
+      "db_id": "aircraft",
+      "n_turns": 3
+    },
+    {
+      "index": 1628,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 2384,
+      "db_id": "restaurant_1",
+      "n_turns": 3
+    },
+    {
+      "index": 869,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2441,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 76,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2628,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 33,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 985,
+      "db_id": "ship_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1687,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 838,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2071,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2223,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2811,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 826,
+      "db_id": "medicine_enzyme_interaction",
+      "n_turns": 3
+    },
+    {
+      "index": 1609,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2847,
+      "db_id": "customers_card_transactions",
+      "n_turns": 3
+    },
+    {
+      "index": 2019,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1438,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1865,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2577,
+      "db_id": "coffee_shop",
+      "n_turns": 3
+    },
+    {
+      "index": 2479,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 567,
+      "db_id": "swimming",
+      "n_turns": 3
+    },
+    {
+      "index": 2252,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 3
+    },
+    {
+      "index": 265,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1877,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1847,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 656,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2866,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 26,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1776,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2971,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 737,
+      "db_id": "document_management",
+      "n_turns": 3
+    },
+    {
+      "index": 3014,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1368,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 1975,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 1228,
+      "db_id": "music_4",
+      "n_turns": 3
+    },
+    {
+      "index": 987,
+      "db_id": "game_injury",
+      "n_turns": 3
+    },
+    {
+      "index": 3029,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 945,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1899,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 1618,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 2378,
+      "db_id": "restaurant_1",
+      "n_turns": 3
+    },
+    {
+      "index": 875,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2427,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 89,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2627,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 68,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 980,
+      "db_id": "ship_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1704,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 857,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2075,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2225,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2799,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 830,
+      "db_id": "medicine_enzyme_interaction",
+      "n_turns": 3
+    },
+    {
+      "index": 1607,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2846,
+      "db_id": "customers_card_transactions",
+      "n_turns": 3
+    },
+    {
+      "index": 2007,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1434,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1862,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2575,
+      "db_id": "coffee_shop",
+      "n_turns": 3
+    },
+    {
+      "index": 2480,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 566,
+      "db_id": "swimming",
+      "n_turns": 3
+    },
+    {
+      "index": 2260,
+      "db_id": "customers_and_products_contacts",
+      "n_turns": 3
+    },
+    {
+      "index": 261,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1881,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1839,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 666,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2875,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 2,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1781,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2966,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 728,
+      "db_id": "document_management",
+      "n_turns": 3
+    },
+    {
+      "index": 3013,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1369,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 2004,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 993,
+      "db_id": "game_injury",
+      "n_turns": 3
+    },
+    {
+      "index": 3017,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 938,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1902,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 1632,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 2375,
+      "db_id": "restaurant_1",
+      "n_turns": 3
+    },
+    {
+      "index": 893,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2431,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 133,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2638,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 52,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 977,
+      "db_id": "ship_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1689,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 847,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2048,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2233,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2787,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 835,
+      "db_id": "medicine_enzyme_interaction",
+      "n_turns": 3
+    },
+    {
+      "index": 1603,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2843,
+      "db_id": "customers_card_transactions",
+      "n_turns": 3
+    },
+    {
+      "index": 2011,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1426,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1871,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2488,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 564,
+      "db_id": "swimming",
+      "n_turns": 3
+    },
+    {
+      "index": 242,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1880,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1832,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 660,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2882,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 5,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1779,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2973,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 3007,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1362,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 1992,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 3018,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 940,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1893,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 1622,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 2386,
+      "db_id": "restaurant_1",
+      "n_turns": 3
+    },
+    {
+      "index": 881,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2447,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 83,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2652,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 57,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 978,
+      "db_id": "ship_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1700,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 842,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2073,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2229,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2790,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1598,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2026,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1431,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1870,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2504,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 572,
+      "db_id": "swimming",
+      "n_turns": 3
+    },
+    {
+      "index": 274,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1879,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1845,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 657,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2871,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 16,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1782,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2967,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 3002,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1364,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 1993,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 3020,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 932,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1891,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 1625,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 2379,
+      "db_id": "restaurant_1",
+      "n_turns": 3
+    },
+    {
+      "index": 900,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2435,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 125,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2651,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 45,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1690,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 850,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2056,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2246,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2809,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1606,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2027,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1429,
+      "db_id": "party_host",
+      "n_turns": 3
+    },
+    {
+      "index": 1868,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2487,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 272,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1875,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1838,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 659,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 2869,
+      "db_id": "body_builder",
+      "n_turns": 3
+    },
+    {
+      "index": 9,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1784,
+      "db_id": "e_government",
+      "n_turns": 3
+    },
+    {
+      "index": 2968,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 3003,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1371,
+      "db_id": "culture_company",
+      "n_turns": 3
+    },
+    {
+      "index": 1982,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 3027,
+      "db_id": "musical",
+      "n_turns": 3
+    },
+    {
+      "index": 936,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1906,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 1626,
+      "db_id": "candidate_poll",
+      "n_turns": 3
+    },
+    {
+      "index": 874,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2452,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 142,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2643,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 36,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1697,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 841,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2059,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2237,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2795,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1613,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2028,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1863,
+      "db_id": "mountain_photos",
+      "n_turns": 3
+    },
+    {
+      "index": 2491,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 255,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1889,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1852,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 664,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 15,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2962,
+      "db_id": "railway",
+      "n_turns": 3
+    },
+    {
+      "index": 3008,
+      "db_id": "device",
+      "n_turns": 3
+    },
+    {
+      "index": 1999,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 934,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 1898,
+      "db_id": "train_station",
+      "n_turns": 3
+    },
+    {
+      "index": 870,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2455,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 140,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2639,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 65,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1696,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 860,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2035,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2222,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2806,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1612,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2023,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2502,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 248,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1876,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1851,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 662,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 11,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2001,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 946,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 871,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2453,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 141,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2637,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 43,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1701,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 837,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2070,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2231,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2815,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1601,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2009,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2490,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 243,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1888,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1853,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 667,
+      "db_id": "performance_attendance",
+      "n_turns": 3
+    },
+    {
+      "index": 7,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2003,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 947,
+      "db_id": "shop_membership",
+      "n_turns": 3
+    },
+    {
+      "index": 901,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2425,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 129,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2636,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 56,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1695,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 852,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2055,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2242,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2808,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1616,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2025,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2489,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 275,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1878,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1824,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 24,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1978,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 898,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2417,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 157,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 2626,
+      "db_id": "activity_1",
+      "n_turns": 3
+    },
+    {
+      "index": 40,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1699,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 839,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2036,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2220,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2804,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1614,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2006,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2478,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 256,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1887,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1857,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 8,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1979,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 891,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2434,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 78,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 35,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1688,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 848,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2068,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2224,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2793,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1605,
+      "db_id": "cre_Theme_park",
+      "n_turns": 3
+    },
+    {
+      "index": 2018,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2495,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 277,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1884,
+      "db_id": "insurance_policies",
+      "n_turns": 3
+    },
+    {
+      "index": 1833,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 30,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1996,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 866,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2454,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 137,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 53,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1693,
+      "db_id": "student_assessment",
+      "n_turns": 3
+    },
+    {
+      "index": 863,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2050,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2238,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2786,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 2005,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2485,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 257,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1840,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 13,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1974,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 885,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2428,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 121,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 46,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 865,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2046,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2245,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2792,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 2013,
+      "db_id": "loan_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2505,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 247,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1835,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 21,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1994,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 883,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2442,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 84,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 44,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 859,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2058,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2244,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2789,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 2481,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 271,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1828,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 4,
+      "db_id": "hospital_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1989,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 886,
+      "db_id": "customers_and_invoices",
+      "n_turns": 3
+    },
+    {
+      "index": 2449,
+      "db_id": "cre_Docs_and_Epenses",
+      "n_turns": 3
+    },
+    {
+      "index": 138,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 64,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 862,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2047,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2232,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2798,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 2501,
+      "db_id": "flight_4",
+      "n_turns": 3
+    },
+    {
+      "index": 267,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1817,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1990,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 98,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 58,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 851,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2053,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2251,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2805,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 251,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1818,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1998,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 87,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 67,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 849,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2040,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2249,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2802,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 269,
+      "db_id": "inn_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1841,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1997,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 135,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 69,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 855,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2037,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2236,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2794,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1819,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 2002,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 92,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 39,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 856,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2034,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2248,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2810,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1816,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1976,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 113,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 41,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 854,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2067,
+      "db_id": "flight_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2235,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2803,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1846,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1987,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 124,
+      "db_id": "college_2",
+      "n_turns": 3
+    },
+    {
+      "index": 73,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 846,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2250,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2788,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1822,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1973,
+      "db_id": "election",
+      "n_turns": 3
+    },
+    {
+      "index": 54,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 840,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2247,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2791,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1858,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 72,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 864,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2241,
+      "db_id": "cre_Doc_Control_Systems",
+      "n_turns": 3
+    },
+    {
+      "index": 2797,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1820,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 63,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 858,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2814,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1843,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 49,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 853,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2807,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1829,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 47,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 844,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2796,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1831,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 62,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 836,
+      "db_id": "sakila_1",
+      "n_turns": 3
+    },
+    {
+      "index": 2801,
+      "db_id": "tracking_grants_for_research",
+      "n_turns": 3
+    },
+    {
+      "index": 1834,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 61,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1837,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 59,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1856,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 50,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1827,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 66,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1844,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 48,
+      "db_id": "game_1",
+      "n_turns": 3
+    },
+    {
+      "index": 1821,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1836,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1850,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1825,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1855,
+      "db_id": "department_store",
+      "n_turns": 3
+    },
+    {
+      "index": 1848,
+      "db_id": "department_store",
+      "n_turns": 3
+    }
+  ],
+  "group": "rescue",
+  "criteria": "Diálogos de train de las bases del grupo, por rondas sobre las bases en el orden barajado con la semilla: un diálogo por base y ronda, primero los de 4 o más turnos y después los de 3 (R6)."
+}

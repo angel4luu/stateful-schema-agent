@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "componentes/titular.html" import titular %}
+{% block title %}{{ code }} · Arnés{% endblock %}
+{% block content %}
+<a class="ar-back" href="/">← Ejecuciones</a>
+{% call titular(code ~ (" · No encontrado" if code == 404 else " · En curso" if code == 409 else "")) %}
+  <p>{{ message }}</p>
+  {% if run_id %}<a class="ar-mono" href="/runs/{{ run_id }}">{{ run_id }}</a>{% endif %}
+{% endcall %}
+{% endblock %}

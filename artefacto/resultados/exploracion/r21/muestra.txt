@@ -1,0 +1,1 @@
+r21_cosql_s2026_n900.json 900 bases 140 turnos 3087 t>=2 2187

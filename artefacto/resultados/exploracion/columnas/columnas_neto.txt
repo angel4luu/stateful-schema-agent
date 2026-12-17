@@ -1,0 +1,5 @@
+turnos t>=2 perdidos/ganados frente a A-min en los que el SQL con estado tiene menos columnas que la referencia y el de A-min no (y al revés)
+ ajuste emb     n=555: perdidos 29 (de ellos por menos columnas 13), ganados 27 (A-min con menos columnas 2); neto por columnas -11 = -1.98 pp; neto total -2 = -0.36 pp
+ ajuste estado  n=555: perdidos 27 (de ellos por menos columnas 13), ganados 34 (A-min con menos columnas 2); neto por columnas -11 = -1.98 pp; neto total +7 = +1.26 pp
+ confirmación   n=1674: perdidos 120 (de ellos por menos columnas 21), ganados 98 (A-min con menos columnas 2); neto por columnas -19 = -1.14 pp; neto total -22 = -1.31 pp
+ rescate        n=1844: perdidos 109 (de ellos por menos columnas 21), ganados 89 (A-min con menos columnas 1); neto por columnas -20 = -1.08 pp; neto total -20 = -1.08 pp

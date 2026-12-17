@@ -1,0 +1,13 @@
+You are given the schema of a SQLite database and a conversation in which a user asks questions about it.
+Write one SQLite query that answers the user's current question, interpreted in the context of the previous questions.
+
+Database schema:
+{schema}
+
+Previous questions:
+{previous_questions}
+
+Current question: {question}
+
+Answer only with the SQL query, with no explanation.
+Write it in Spider style: use JOIN (not INNER JOIN) and do not alias the selected columns.

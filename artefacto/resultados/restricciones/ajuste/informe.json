@@ -1,0 +1,249 @@
+{
+  "data": {
+    "level": "n100",
+    "tables_sha256": "d063ea1bc78323958d50f869a46dea03988d0c7a4f8534c463dc430335127056"
+  },
+  "exploratory": true,
+  "metrics": {
+    "A-min-estado-col": {
+      "application_rate_pct": 0.0,
+      "calls_per_turn": 1.1705,
+      "cost_per_turn_usd": 0.00042865,
+      "dialogues": 225,
+      "ex_by_turn": {
+        "1": {
+          "n": 225,
+          "pct": 79.5556
+        },
+        "2": {
+          "n": 225,
+          "pct": 69.7778
+        },
+        "3": {
+          "n": 225,
+          "pct": 67.1111
+        },
+        "4": {
+          "n": 103,
+          "pct": 56.3107
+        },
+        "≥5": {
+          "n": 2,
+          "pct": 0.0
+        }
+      },
+      "ex_t2_pct": 65.9459,
+      "failure_rate_pct": 0.0,
+      "heritage_counts": {
+        "over": 53,
+        "turns_t2": 555,
+        "under": 22,
+        "union": 63
+      },
+      "heritage_over_pct": 9.5495,
+      "heritage_under_pct": 3.964,
+      "heritage_union_pct": 11.3514,
+      "im_pct": 22.22222222222222,
+      "input_tokens_per_turn": 4120.9269,
+      "latency_s_per_turn": 0.75968,
+      "output_tokens_per_turn": 41.3846,
+      "qm_t2_pct": 49.369369369369366,
+      "turns": 780
+    },
+    "A-min-estado-col-r1": {
+      "application_rate_pct": 94.7748,
+      "calls_per_turn": 1.8936,
+      "cost_per_turn_usd": 0.00046842,
+      "dialogues": 225,
+      "ex_by_turn": {
+        "1": {
+          "n": 225,
+          "pct": 79.5556
+        },
+        "2": {
+          "n": 225,
+          "pct": 64.0
+        },
+        "3": {
+          "n": 225,
+          "pct": 62.6667
+        },
+        "4": {
+          "n": 103,
+          "pct": 57.2816
+        },
+        "≥5": {
+          "n": 2,
+          "pct": 0.0
+        }
+      },
+      "ex_t2_pct": 61.982,
+      "failure_rate_pct": 4.8649,
+      "heritage_counts": {
+        "over": 52,
+        "turns_t2": 555,
+        "under": 23,
+        "union": 61
+      },
+      "heritage_over_pct": 9.3694,
+      "heritage_under_pct": 4.1441,
+      "heritage_union_pct": 10.991,
+      "im_pct": 20.444444444444443,
+      "input_tokens_per_turn": 4434.3192,
+      "latency_s_per_turn": 1.043861,
+      "output_tokens_per_turn": 62.4795,
+      "qm_t2_pct": 46.486486486486484,
+      "turns": 780
+    },
+    "A-min-estado-col-r2": {
+      "application_rate_pct": 96.3964,
+      "calls_per_turn": 1.3372,
+      "cost_per_turn_usd": 0.00066691,
+      "dialogues": 225,
+      "ex_by_turn": {
+        "1": {
+          "n": 225,
+          "pct": 79.5556
+        },
+        "2": {
+          "n": 225,
+          "pct": 57.7778
+        },
+        "3": {
+          "n": 225,
+          "pct": 48.8889
+        },
+        "4": {
+          "n": 103,
+          "pct": 39.8058
+        },
+        "≥5": {
+          "n": 2,
+          "pct": 0.0
+        }
+      },
+      "ex_t2_pct": 50.6306,
+      "failure_rate_pct": 48.2883,
+      "heritage_counts": {
+        "over": 53,
+        "turns_t2": 555,
+        "under": 27,
+        "union": 68
+      },
+      "heritage_over_pct": 9.5495,
+      "heritage_under_pct": 4.8649,
+      "heritage_union_pct": 12.2523,
+      "im_pct": 15.11111111111111,
+      "input_tokens_per_turn": 5601.8346,
+      "latency_s_per_turn": 1.336717,
+      "output_tokens_per_turn": 266.8128,
+      "qm_t2_pct": 36.75675675675676,
+      "turns": 780
+    },
+    "A-min-estado-col-r3": {
+      "application_rate_pct": 96.036,
+      "calls_per_turn": 1.891,
+      "cost_per_turn_usd": 0.00046414,
+      "dialogues": 225,
+      "ex_by_turn": {
+        "1": {
+          "n": 225,
+          "pct": 79.5556
+        },
+        "2": {
+          "n": 225,
+          "pct": 65.3333
+        },
+        "3": {
+          "n": 225,
+          "pct": 63.1111
+        },
+        "4": {
+          "n": 103,
+          "pct": 54.3689
+        },
+        "≥5": {
+          "n": 2,
+          "pct": 0.0
+        }
+      },
+      "ex_t2_pct": 62.1622,
+      "failure_rate_pct": 3.6036,
+      "heritage_counts": {
+        "over": 52,
+        "turns_t2": 555,
+        "under": 26,
+        "union": 64
+      },
+      "heritage_over_pct": 9.3694,
+      "heritage_under_pct": 4.6847,
+      "heritage_union_pct": 11.5315,
+      "im_pct": 19.555555555555557,
+      "input_tokens_per_turn": 4392.0603,
+      "latency_s_per_turn": 1.152918,
+      "output_tokens_per_turn": 62.3244,
+      "qm_t2_pct": 46.486486486486484,
+      "turns": 780
+    }
+  },
+  "model": "gemini-2.5-flash-lite",
+  "pairs": {
+    "A-min-estado-col:r1": {
+      "delta_ex": {
+        "diff_pp": -3.964,
+        "high_pp": -0.5464,
+        "level": 0.95,
+        "low_pp": -7.554,
+        "n_dialogues": 225,
+        "se_pp": 1.774
+      },
+      "variant": "V1",
+      "with": "20261209-002631_A-min-estado-col-r1_train_s2026",
+      "without": "20261203-234615_A-min-estado-col_train_s2026"
+    },
+    "A-min-estado-col:r2": {
+      "delta_ex": {
+        "diff_pp": -15.3153,
+        "high_pp": -10.3074,
+        "level": 0.95,
+        "low_pp": -20.4007,
+        "n_dialogues": 225,
+        "se_pp": 2.5679
+      },
+      "variant": "V2",
+      "with": "20261208-234111_A-min-estado-col-r2_train_s2026",
+      "without": "20261203-234615_A-min-estado-col_train_s2026"
+    },
+    "A-min-estado-col:r3": {
+      "delta_ex": {
+        "diff_pp": -3.7838,
+        "high_pp": -0.1767,
+        "level": 0.95,
+        "low_pp": -7.6923,
+        "n_dialogues": 225,
+        "se_pp": 1.9348
+      },
+      "variant": "V3",
+      "with": "20261209-015007_A-min-estado-col-r3_train_s2026",
+      "without": "20261203-234615_A-min-estado-col_train_s2026"
+    }
+  },
+  "runs": {
+    "A-min-estado-col": "20261203-234615_A-min-estado-col_train_s2026",
+    "A-min-estado-col-r1": "20261209-002631_A-min-estado-col-r1_train_s2026",
+    "A-min-estado-col-r2": "20261208-234111_A-min-estado-col-r2_train_s2026",
+    "A-min-estado-col-r3": "20261209-015007_A-min-estado-col-r3_train_s2026"
+  },
+  "sample": {
+    "path": "s2_tuning_s2026_n225.json",
+    "seed": 2026,
+    "sha256": "99f65b186e83922a3f43c444b232402110423492ca635a38ab5741aff0db482b",
+    "split": "train"
+  },
+  "selected_variant": {
+    "config": "A-min-estado-col-r3",
+    "ex_t2_pct": 62.1622,
+    "variant": "V3"
+  },
+  "token_ratio_ag_e2_over_ag": {}
+}

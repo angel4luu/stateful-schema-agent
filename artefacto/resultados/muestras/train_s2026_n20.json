@@ -1,0 +1,108 @@
+{
+  "split": "train",
+  "seed": 2026,
+  "n": 20,
+  "source_sha256": "788ec4e721a67cc496577b68a10f855873cf4580b576fb90a9c3006be011a8a8",
+  "dialogues": [
+    {
+      "index": 1506,
+      "db_id": "storm_record",
+      "n_turns": 3
+    },
+    {
+      "index": 1797,
+      "db_id": "products_for_hire",
+      "n_turns": 3
+    },
+    {
+      "index": 2513,
+      "db_id": "store_1",
+      "n_turns": 4
+    },
+    {
+      "index": 2606,
+      "db_id": "csu_1",
+      "n_turns": 3
+    },
+    {
+      "index": 969,
+      "db_id": "company_1",
+      "n_turns": 4
+    },
+    {
+      "index": 649,
+      "db_id": "book_2",
+      "n_turns": 2
+    },
+    {
+      "index": 559,
+      "db_id": "program_share",
+      "n_turns": 4
+    },
+    {
+      "index": 1738,
+      "db_id": "entertainment_awards",
+      "n_turns": 4
+    },
+    {
+      "index": 430,
+      "db_id": "college_3",
+      "n_turns": 2
+    },
+    {
+      "index": 1446,
+      "db_id": "company_employee",
+      "n_turns": 3
+    },
+    {
+      "index": 1409,
+      "db_id": "school_finance",
+      "n_turns": 3
+    },
+    {
+      "index": 1065,
+      "db_id": "farm",
+      "n_turns": 4
+    },
+    {
+      "index": 1325,
+      "db_id": "assets_maintenance",
+      "n_turns": 2
+    },
+    {
+      "index": 2092,
+      "db_id": "architecture",
+      "n_turns": 4
+    },
+    {
+      "index": 1809,
+      "db_id": "journal_committee",
+      "n_turns": 3
+    },
+    {
+      "index": 2123,
+      "db_id": "store_product",
+      "n_turns": 4
+    },
+    {
+      "index": 2460,
+      "db_id": "manufactory_1",
+      "n_turns": 3
+    },
+    {
+      "index": 968,
+      "db_id": "perpetrator",
+      "n_turns": 3
+    },
+    {
+      "index": 998,
+      "db_id": "small_bank_1",
+      "n_turns": 4
+    },
+    {
+      "index": 551,
+      "db_id": "products_gen_characteristics",
+      "n_turns": 4
+    }
+  ]
+}

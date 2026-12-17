@@ -1,0 +1,25 @@
+{
+  "source": "runs/20261130-160312_P_train_s2026/turns.jsonl (input.schema_sha256, ejecución oficial de S1)",
+  "ddl_sha256": {
+    "architecture": "209de16bdb66a30279349db54354940c67e625981bb45b907ad6375b769ec4a5",
+    "assets_maintenance": "d85820567e50a5ee579f1369d9a76d2d0d87cae437a044f3691148e5f4213c6c",
+    "book_2": "23375155821c16a462a6da258539246b500d759584505cf3923ff7e627d89b4c",
+    "college_3": "47db804cc307323cd4a8556dacd35f5312c96f185468c00e70be339b052e5e3c",
+    "company_1": "1f9f889f4771e16f725482ba36a65b72669b28f7c444457552356bc7d1f60b19",
+    "company_employee": "74b4eea23f991c831d7ea812edefc5ff795a822914ba1ebd61cf7b9bd82a70b0",
+    "csu_1": "2c8f18c0e07dcd9e622669e5d96aa0bfde7cdc3cd02f0fa8127149eeb510c279",
+    "entertainment_awards": "c14c11cb613d7ec4bcd0ec06ae898fc05e59b776dddbef1a038849ecfdc82c02",
+    "farm": "bacbcfeb7098a8f745d84b66d1e07a467fdc73eb0fcf1065f8f1187282b5b66f",
+    "journal_committee": "93bd83217a19eb64a669382867063ea3880698c919758d2becf89ba4e08c32e7",
+    "manufactory_1": "fdd9431e9e59c79f8804ca71525e815ec4dbb0a7654adbaebaf0db15d4bc0cfd",
+    "perpetrator": "530ac9d43de23821f0b9f296dd1fa3ca63d3520d43c41fb82b29cd8dfc90463f",
+    "products_for_hire": "253706a738c360ea7a8e4ed5e8e75065585e971a43d188a7e6776077e8368bed",
+    "products_gen_characteristics": "a5a00d6040aaeadc45dde1fc843293cbbd6d20dfa7c1aac3852dfa3a60006301",
+    "program_share": "5afe9b0238b3e03774699ff94c0e95ebf47691f2e46f6854ec61af980e6f785f",
+    "school_finance": "1894d093455010df34b364fd693375ec820cb232cdc3e723d0a72e698cc8625b",
+    "small_bank_1": "2e605c4b72c8c011563e2e49413d67c4bec1d92e458dc16f501063f0ccdfa130",
+    "store_1": "afa895cb500b7f63a3d7281b6839f8f1739aa6455b4cf92e8cab7e7716efd61a",
+    "store_product": "2c5b22e728658fcfa9fc996eb5198eb285362155771e84fe95044ba0c449fb84",
+    "storm_record": "dc0dac903c52cbaff47593da8926e766eb10ce96215be3f0651656bacb1e40fa"
+  }
+}

@@ -1,0 +1,4 @@
+Inherited constraints from the previous SQL:
+{constraints}
+Decide keep, drop, or change for each constraint, then edit the previous SQL to answer the current question.
+FINAL INSTRUCTION: Output one decision line per ID (Cn: keep, Cn: drop, or Cn: change: <new text>), followed by the SQL in a ```sql code block. Do not add explanations.

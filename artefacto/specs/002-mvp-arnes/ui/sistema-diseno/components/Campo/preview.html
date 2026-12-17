@@ -1,0 +1,14 @@
+<!-- @dsCard group="Formularios" height=300 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Campo</title>
+<style>body{margin:0;padding:20px;background:var(--bg)}</style></head>
+<body class="ar">
+<form style="display: flex; flex-direction: column; gap: 18px; max-width: 520px">
+<div class="ar-step"><span class="ar-num">01</span>Qué evaluar</div>
+<label class="ar-field" for="cfg">Configuración<select id="cfg"><option>P · piso: una llamada por turno</option></select></label>
+<label class="ar-field" for="budget">Límite en USD (obligatorio)<input id="budget" type="number" min="0" step="0.01" value="0.50"><span class="ar-hint">Por encima de la cota superior, la ejecución no se detendrá por coste.</span></label>
+<label class="ar-check" for="ok"><input id="ok" type="checkbox">Confirmo gastar hasta 0,50 USD en esta ejecución</label>
+</form>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!-- @dsCard group="Datos" height=120 -->
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Estado</title>
+<style>body{margin:0;padding:20px;background:var(--bg)}</style></head>
+<body class="ar">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; gap: 20px; flex-wrap: wrap"><span class="ar-status ar-status--running"><span class="ar-dot"></span>En curso</span><span class="ar-status ar-status--stopped"><span class="ar-dot"></span>Detenida por límite</span><span class="ar-status ar-status--error"><span class="ar-dot"></span>Error</span><span class="ar-status"><span class="ar-dot"></span>Completada</span></div>
+<div style="display: flex; gap: 6px"><span class="ar-mark" title="correcto">✓</span><span class="ar-mark" title="correcto">✓</span><span class="ar-mark ar-mark--bad" title="incorrecto">✗</span><span class="ar-mark" title="correcto">✓</span></div>
+<div class="ar-progress" aria-hidden="true"><span style="width: 38%"></span></div>
+</div>
+</body>
+</html>

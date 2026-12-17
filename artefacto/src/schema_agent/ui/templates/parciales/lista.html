@@ -1,0 +1,6 @@
+{% from "componentes/fila_ejecucion.html" import fila_ejecucion %}
+<div class="ar-rows" id="ar-runs">
+  {% for v in views %}{{ fila_ejecucion(v) }}{% else %}
+  <p class="ar-empty">Sin ejecuciones{% if config %} de la configuración {{ config }}{% endif %}.</p>
+  {% endfor %}
+</div>
